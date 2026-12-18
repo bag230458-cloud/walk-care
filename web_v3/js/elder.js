@@ -45,6 +45,10 @@
       let reportMessage = "";
       let reportTone = "ok";
       let destroyed = false;
+      let fallState = { active: null, items: [], error: "", unavailable: false, busy: false, actionError: "", loading: false, initialized: false, lastHash: "" };
+      let notifState = { items: [], unread: 0, error: "", open: false, loading: false, initialized: false, lastHash: "" };
+      let fallPoll = null;
+      let fallTimer = null;
 
       root.innerHTML = `
         <div class="app-shell elder-app">
@@ -52,10 +56,14 @@
             <div class="app-brand"><span class="logo-mark xs">${HY.icon("logo", 20)}</span><span class="app-brand-name">효자신</span></div>
             <div class="app-top-right">
               <span class="badge badge-soft">v3 연동</span>
+              <button type="button" class="icon-btn" id="elder-bell" aria-label="알림 보기" style="position:relative">${HY.icon("bell", 19)}<span class="notif-count" id="elder-bell-count" hidden></span></button>
               <button type="button" class="icon-btn ghost" data-action="logout" aria-label="로그아웃">${HY.icon("logout", 19)}</button>
             </div>
+            <div class="notif-panel" id="elder-notif-panel" hidden></div>
           </header>
+          <div id="elder-fall-layer"></div>
           <main class="elder-main">
+            <div id="elder-fall-banner"></div>
             <section class="elder-greeting">
               <h1>안녕하세요, <strong id="elder-alias">어르신</strong>님</h1>
               <p class="elder-date">${esc(todayLabel())}</p>
@@ -67,6 +75,12 @@
           <footer class="app-foot">신규 백엔드(v3) 실서버 연동 화면 · 오늘의 상태 선택·긴급 도움 요청은 담당 복지사에게 전달돼요 · 안부 확인 응답은 준비 중이에요</footer>
         </div>`;
 
+      const fallLayer = root.querySelector("#elder-fall-layer");
+      const fallBanner = root.querySelector("#elder-fall-banner");
+      const bellBtn = root.querySelector("#elder-bell");
+      const bellCount = root.querySelector("#elder-bell-count");
+      const notifPanel = root.querySelector("#elder-notif-panel");
+      HY.fall.bindSoundToggle(root);
       root.querySelector('[data-action="logout"]').addEventListener("click", () => HY.logout());
 
       function renderToday() {
@@ -315,6 +329,183 @@
         void btn;
       }
 
+      /* ------------------------------------------- 실시간 낙상 의심 대응 */
+      function updateElderBell() {
+        if (bellCount) {
+          bellCount.hidden = !notifState.unread;
+          bellCount.textContent = String(notifState.unread || 0);
+        }
+        if (bellBtn) bellBtn.setAttribute("aria-label", notifState.unread ? `알림 ${notifState.unread}개 읽지 않음` : "알림 보기");
+        if (notifState.open) renderElderNotifPanel();
+        else if (notifPanel) notifPanel.hidden = true;
+      }
+
+      function renderElderNotifPanel() {
+        if (!notifPanel) return;
+        if (!notifState.open) {
+          notifPanel.hidden = true;
+          return;
+        }
+        notifPanel.hidden = false;
+        notifPanel.innerHTML = `<div class="notif-panel-head" style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span>실시간 인앱 알림</span>${notifState.unread ? `<button type="button" class="btn btn-ghost btn-sm" data-elder-notif-read-all>모두 읽음</button>` : ""}</div>${HY.fall.notificationsHTML(notifState.items, notifState.unread, { id: "elder-notif-list", error: notifState.error, showCaseButton: false })}`;
+        HY.qsa("[data-fall-notif-read]", notifPanel).forEach((btn) => btn.addEventListener("click", () => markElderNotificationsRead([Number(btn.dataset.fallNotifRead)])));
+        const allBtn = notifPanel.querySelector("[data-elder-notif-read-all]");
+        if (allBtn) allBtn.addEventListener("click", () => markElderNotificationsRead(notifState.items.filter((i) => !i.read_at).map((i) => i.id)));
+      }
+
+      async function markElderNotificationsRead(ids) {
+        const clean = (ids || []).map(Number).filter((n) => Number.isInteger(n) && n > 0);
+        if (!clean.length) return;
+        try {
+          await HY.api("/notifications/read", { method: "POST", body: { ids: clean } });
+          await loadFallEvents(true);
+        } catch (err) {
+          HY.toast(HY.errorText(err), "error");
+        }
+      }
+
+      function renderFall() {
+        if (!fallLayer || !fallBanner) return;
+        const active = fallState.active;
+        const awaiting = active && active.status === "awaiting_elder" && !active.elder_response;
+        if (awaiting) {
+          fallLayer.innerHTML = HY.fall.elderOverlayHTML(active, { busy: fallState.busy, error: fallState.actionError, soundHTML: HY.fall.soundToggleHTML() });
+          fallBanner.innerHTML = "";
+          document.body.classList.add("fall-modal-open");
+          HY.fall.bindSoundToggle(fallLayer);
+          HY.qsa("[data-fall-elder-response]", fallLayer).forEach((btn) => btn.addEventListener("click", () => respondFall(btn.dataset.fallElderResponse)));
+        } else {
+          fallLayer.innerHTML = "";
+          document.body.classList.remove("fall-modal-open");
+          fallBanner.innerHTML = active ? HY.fall.elderBannerHTML(active) : "";
+        }
+      }
+
+      async function respondFall(response) {
+        if (fallState.busy || !fallState.active) return;
+        fallState.busy = true;
+        fallState.actionError = "";
+        renderFall();
+        try {
+          const res = await HY.api(`/fall-events/${encodeURIComponent(fallState.active.id)}/elder-response`, { method: "POST", body: { response } });
+          fallState.active = res;
+          fallState.lastHash = "";
+          HY.toast(response === "help" ? "도움이 필요하다고 전달했어요. 담당 복지사에게 인계돼요." : "괜찮다고 전달했어요. 보호자 확인을 기다려요.", response === "help" ? "warn" : "success");
+        } catch (err) {
+          fallState.actionError = HY.errorText(err);
+          HY.toast(fallState.actionError, "error");
+          await loadFallEvents(true);
+        } finally {
+          fallState.busy = false;
+          if (!destroyed) renderFall();
+        }
+      }
+
+      async function loadFallEvents(silent) {
+        if (!elderId || fallState.loading) return;
+        fallState.loading = true;
+        const [fRes, nRes] = await Promise.allSettled([HY.api(`/elders/${encodeURIComponent(elderId)}/fall-events`), HY.api("/notifications")]);
+        fallState.loading = false;
+        if (destroyed) return;
+        let fallChanged = false;
+        let notifChanged = false;
+        if (fRes.status === "fulfilled") {
+          const active = fRes.value && fRes.value.active ? fRes.value.active : null;
+          const items = (fRes.value && fRes.value.items) || [];
+          const hash = JSON.stringify({ active, items });
+          if (hash !== fallState.lastHash) {
+            fallState.active = active;
+            fallState.items = items;
+            fallState.error = "";
+            fallState.unavailable = false;
+            fallState.lastHash = hash;
+            fallChanged = true;
+          }
+          if (active && active.status === "awaiting_elder" && !active.elder_response) {
+            const key = HY.fall.seenKey("fall-elder", active.id, "awaiting_elder");
+            if (!HY.fall.hasSeen(key)) {
+              HY.fall.markSeen(key);
+              if (fallState.initialized) {
+                HY.fall.beep();
+                HY.toast("낙상 의심 신호가 감지되었어요. 괜찮으세요?", "error");
+              }
+            }
+          }
+          fallState.initialized = true;
+        } else {
+          const err = fRes.reason;
+          if (err && (err.status === 404 || err.code === "NOT_FOUND")) {
+            if (!fallState.unavailable) {
+              fallState.unavailable = true;
+              fallChanged = true;
+            }
+          } else {
+            const msg = HY.errorText(err);
+            if (fallState.error !== msg) {
+              fallState.error = msg;
+              fallChanged = true;
+            }
+          }
+        }
+        if (nRes.status === "fulfilled") {
+          const items = (nRes.value && nRes.value.items) || [];
+          const unread = Number((nRes.value && nRes.value.unread) || 0);
+          const hash = JSON.stringify({ items, unread });
+          if (hash !== notifState.lastHash) {
+            notifState.items = items;
+            notifState.unread = unread;
+            notifState.error = "";
+            notifState.lastHash = hash;
+            notifChanged = true;
+          }
+          const first = !notifState.initialized;
+          items.forEach((item) => {
+            const key = HY.fall.seenKey("notif", item.id);
+            if (!HY.fall.hasSeen(key)) {
+              HY.fall.markSeen(key);
+              if (!first && !item.read_at) {
+                const isFall = /낙상/.test(item.title || "") || /낙상/.test(item.body || "");
+                if (!isFall) {
+                  HY.fall.beep();
+                  HY.toast(item.title || "새 알림이 도착했어요.", item.kind === "checkin_request" ? "warn" : "info");
+                }
+              }
+            }
+          });
+          notifState.initialized = true;
+        } else {
+          const err = HY.errorText(nRes.reason);
+          if (notifState.error !== err) {
+            notifState.error = err;
+            notifChanged = true;
+          }
+        }
+        if (fallChanged) renderFall();
+        if (fallChanged || notifChanged) updateElderBell();
+        if (notifChanged && notifState.open) renderElderNotifPanel();
+        void silent;
+      }
+
+      function updateFallTimer() {
+        if (!fallState.active || !fallLayer) return;
+        const el = fallLayer.querySelector("[data-fall-timer]");
+        if (el) el.textContent = HY.fall.remainingText(fallState.active);
+      }
+
+      function onElderDocumentClick(ev) {
+        if (!notifState.open) return;
+        if (notifPanel && notifPanel.contains(ev.target)) return;
+        if (bellBtn && bellBtn.contains(ev.target)) return;
+        notifState.open = false;
+        updateElderBell();
+      }
+      if (bellBtn) bellBtn.addEventListener("click", () => {
+        notifState.open = !notifState.open;
+        updateElderBell();
+        if (notifState.open) loadFallEvents(true);
+      });
+      document.addEventListener("click", onElderDocumentClick);
+
       try {
         today = await HY.api("/me/today", { skipAuthRedirect: true });
       } catch (err) {
@@ -327,10 +518,17 @@
       renderCheckin();
       renderLocation();
       loadLocation();
+      renderFall();
+      fallPoll = HY.fall.startPoll(() => loadFallEvents(true), 1000);
+      fallTimer = window.setInterval(updateFallTimer, 1000);
 
       return {
         destroy() {
           destroyed = true;
+          if (fallPoll) fallPoll.stop();
+          if (fallTimer) window.clearInterval(fallTimer);
+          document.body.classList.remove("fall-modal-open");
+          document.removeEventListener("click", onElderDocumentClick);
         },
       };
     },

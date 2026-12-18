@@ -389,6 +389,23 @@
       let toolsStatus = null;
       let refreshTimer = null;
       let lastHash = {};
+      const FALL_LOCAL_KEY = "hyojasin_fall_worker_local_v1";
+      let fallState = { items: [], urgentCount: 0, error: "", unavailable: false, loading: false, lastHash: "", initialized: false };
+      let fallRag = {};
+      let fallBusy = {};
+      let fallLocal = loadFallLocal();
+      let notifState = { items: [], unread: 0, error: "", open: false, loading: false, initialized: false, lastHash: "" };
+      let fallPoll = null;
+
+      function loadFallLocal() {
+        try {
+          const raw = JSON.parse(localStorage.getItem(FALL_LOCAL_KEY) || "{}");
+          return raw && typeof raw === "object" ? raw : {};
+        } catch (e) { return {}; }
+      }
+      function saveFallLocal() {
+        try { localStorage.setItem(FALL_LOCAL_KEY, JSON.stringify(fallLocal)); } catch (e) { /* ignore */ }
+      }
 
       root.innerHTML = `
         <div class="worker-shell worker-v3">
@@ -399,7 +416,7 @@
             </div>
             <nav class="side-nav" aria-label="복지사 메뉴">
               <p class="side-label">업무</p>
-              <button type="button" class="side-link" data-nav="today">${icon("home", 19)}<span>오늘</span></button>
+              <button type="button" class="side-link" data-nav="today">${icon("home", 19)}<span>오늘</span><span class="nav-count" id="nav-fall-count" hidden></span></button>
               <button type="button" class="side-link" data-nav="review">${icon("spark", 19)}<span>AI 추천 검토</span><span class="nav-count" id="nav-review-count" hidden></span></button>
               <button type="button" class="side-link" data-nav="requests">${icon("handHeart", 19)}<span>신청 도움 요청</span><span class="nav-count" id="nav-request-count" hidden></span></button>
               <button type="button" class="side-link" data-nav="cases">${icon("folder", 19)}<span>케이스</span></button>
@@ -418,9 +435,15 @@
             <header class="worker-topbar">
               <div class="topbar-title"><h1 id="worker-title">오늘</h1><p id="worker-sub"></p></div>
               <div class="topbar-right">
+                <span class="worker-fall-topbar">
+                  <button type="button" class="btn btn-danger btn-sm" id="worker-fall-jump" hidden>${icon("siren", 15)}낙상 의심 <span id="worker-fall-count">0</span></button>
+                  ${HY.fall.soundToggleHTML()}
+                  <button type="button" class="icon-btn" id="worker-bell" aria-label="알림 보기" style="position:relative">${icon("bell", 19)}<span class="notif-count" id="worker-bell-count" hidden></span></button>
+                </span>
                 <span class="badge badge-demo" id="worker-mode-badge">실서버 연동</span>
                 <button type="button" class="icon-btn" id="worker-refresh" aria-label="새로고침">${icon("refresh", 19)}</button>
               </div>
+              <div class="notif-panel" id="worker-notif-panel" hidden></div>
             </header>
             <main id="worker-main" class="worker-main"></main>
           </div>
@@ -431,6 +454,13 @@
       const subEl = root.querySelector("#worker-sub");
       const navReviewCount = root.querySelector("#nav-review-count");
       const navRequestCount = root.querySelector("#nav-request-count");
+      const navFallCount = root.querySelector("#nav-fall-count");
+      const fallJumpBtn = root.querySelector("#worker-fall-jump");
+      const fallCountEl = root.querySelector("#worker-fall-count");
+      const bellBtn = root.querySelector("#worker-bell");
+      const bellCount = root.querySelector("#worker-bell-count");
+      const notifPanel = root.querySelector("#worker-notif-panel");
+      HY.fall.bindSoundToggle(root);
       root.querySelector('[data-action="logout"]').addEventListener("click", () => HY.logout());
       HY.qsa("[data-nav]", root).forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -442,8 +472,23 @@
       root.querySelector("#worker-refresh").addEventListener("click", () => {
         lastHash = {};
         refreshCurrent(true);
+        loadFallEvents(true);
         HY.toast("화면을 새로고침했어요.", "info");
       });
+      if (fallJumpBtn) fallJumpBtn.addEventListener("click", scrollToFallCard);
+      if (bellBtn) bellBtn.addEventListener("click", () => {
+        notifState.open = !notifState.open;
+        updateFallChrome();
+        if (notifState.open) loadFallEvents(true);
+      });
+      function onDocumentClick(ev) {
+        if (!notifState.open) return;
+        if (notifPanel && notifPanel.contains(ev.target)) return;
+        if (bellBtn && bellBtn.contains(ev.target)) return;
+        notifState.open = false;
+        updateFallChrome();
+      }
+      document.addEventListener("click", onDocumentClick);
 
       function pageOf() {
         return (currentRoute.params && currentRoute.params.page) || "today";
@@ -498,6 +543,224 @@
         } else {
           navRequestCount.hidden = true;
         }
+      }
+
+      /* ------------------------------------------- 실시간 낙상 의심·알림 */
+      function updateFallChrome() {
+        const urgent = fallState.urgentCount || (fallState.items || []).filter((e) => e.status !== "resolved").length;
+        if (fallJumpBtn) fallJumpBtn.hidden = urgent === 0;
+        if (fallCountEl) fallCountEl.textContent = String(urgent);
+        if (navFallCount) {
+          navFallCount.hidden = urgent === 0;
+          navFallCount.textContent = String(urgent);
+        }
+        if (bellCount) {
+          bellCount.hidden = !notifState.unread;
+          bellCount.textContent = String(notifState.unread || 0);
+        }
+        if (bellBtn) bellBtn.setAttribute("aria-label", notifState.unread ? `알림 ${notifState.unread}개 읽지 않음` : "알림 보기");
+        if (notifState.open) renderNotifPanel();
+        else if (notifPanel) notifPanel.hidden = true;
+      }
+
+      function renderNotifPanel() {
+        if (!notifPanel) return;
+        if (!notifState.open) {
+          notifPanel.hidden = true;
+          return;
+        }
+        notifPanel.hidden = false;
+        notifPanel.innerHTML = `<div class="notif-panel-head" style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span>실시간 인앱 알림</span>${notifState.unread ? `<button type="button" class="btn btn-ghost btn-sm" data-fall-notif-read-all>모두 읽음</button>` : ""}</div>${HY.fall.notificationsHTML(notifState.items, notifState.unread, { id: "worker-notif-list", error: notifState.error })}`;
+        HY.qsa("[data-fall-notif-read]", notifPanel).forEach((btn) => btn.addEventListener("click", () => markNotificationsRead([Number(btn.dataset.fallNotifRead)])));
+        const allBtn = notifPanel.querySelector("[data-fall-notif-read-all]");
+        if (allBtn) allBtn.addEventListener("click", () => markNotificationsRead(notifState.items.filter((i) => !i.read_at).map((i) => i.id)));
+        HY.qsa("[data-fall-notif-case]", notifPanel).forEach((btn) => btn.addEventListener("click", () => {
+          notifState.open = false;
+          updateFallChrome();
+          HY.go(`#/worker/case/${btn.dataset.fallNotifCase}`);
+        }));
+      }
+
+      async function loadFallEvents(silent) {
+        if (fallState.loading) return;
+        fallState.loading = true;
+        const [fRes, nRes] = await Promise.allSettled([HY.api("/fall-events?active=true"), HY.api("/notifications")]);
+        fallState.loading = false;
+        if (destroyed) return;
+        let fallChanged = false;
+        let notifChanged = false;
+        if (fRes.status === "fulfilled") {
+          const items = (fRes.value && fRes.value.items) || [];
+          const urgent = Number((fRes.value && fRes.value.urgent_count) || 0);
+          const hash = JSON.stringify({ items, urgent });
+          if (hash !== fallState.lastHash) {
+            fallState.items = items;
+            fallState.urgentCount = urgent;
+            fallState.error = "";
+            fallState.unavailable = false;
+            fallState.lastHash = hash;
+            fallChanged = true;
+          }
+          const first = !fallState.initialized;
+          items.forEach((ev) => {
+            const key = HY.fall.seenKey("fall", ev.id, ev.status);
+            if (!HY.fall.hasSeen(key)) {
+              HY.fall.markSeen(key);
+              if (!first) {
+                HY.fall.beep();
+                HY.toast(`낙상 의심 · ${ev.alias || "대상자"} 님 확인 필요`, "error");
+              }
+            }
+          });
+          fallState.initialized = true;
+        } else {
+          const reason = fRes.reason;
+          if (reason && (reason.status === 404 || reason.code === "NOT_FOUND")) {
+            if (!fallState.unavailable) {
+              fallState.unavailable = true;
+              fallState.error = "";
+              fallChanged = true;
+            }
+          } else {
+            const err = HY.errorText(reason);
+            if (fallState.error !== err) {
+              fallState.error = err;
+              fallChanged = true;
+            }
+          }
+        }
+        if (nRes.status === "fulfilled") {
+          const items = (nRes.value && nRes.value.items) || [];
+          const unread = Number((nRes.value && nRes.value.unread) || 0);
+          const hash = JSON.stringify({ items, unread });
+          if (hash !== notifState.lastHash) {
+            notifState.items = items;
+            notifState.unread = unread;
+            notifState.error = "";
+            notifState.lastHash = hash;
+            notifChanged = true;
+          }
+          const first = !notifState.initialized;
+          items.forEach((item) => {
+            const key = HY.fall.seenKey("notif", item.id);
+            if (!HY.fall.hasSeen(key)) {
+              HY.fall.markSeen(key);
+              if (!first && !item.read_at) {
+                const isFall = /낙상/.test(item.title || "") || /낙상/.test(item.body || "");
+                if (!isFall) {
+                  HY.fall.beep();
+                  HY.toast(item.title || "새 알림이 도착했어요.", item.kind === "checkin_request" ? "warn" : "info");
+                }
+              }
+            }
+          });
+          notifState.initialized = true;
+        } else {
+          const err = HY.errorText(nRes.reason);
+          if (notifState.error !== err) {
+            notifState.error = err;
+            notifChanged = true;
+          }
+        }
+        if (fallChanged || notifChanged) {
+          updateFallChrome();
+          if (fallChanged && pageOf() === "today") renderToday();
+        }
+        void silent;
+      }
+
+      async function markNotificationsRead(ids) {
+        const clean = (ids || []).map(Number).filter((n) => Number.isInteger(n) && n > 0);
+        if (!clean.length) return;
+        try {
+          await HY.api("/notifications/read", { method: "POST", body: { ids: clean } });
+          await loadFallEvents(true);
+        } catch (err) {
+          HY.toast(HY.errorText(err), "error");
+        }
+      }
+
+      async function requestFallRag(eventId) {
+        if (fallBusy[eventId] && fallBusy[eventId].rag) return;
+        fallBusy[eventId] = Object.assign({}, fallBusy[eventId], { rag: true });
+        if (pageOf() === "today") renderToday();
+        try {
+          const res = await HY.api(`/fall-events/${encodeURIComponent(eventId)}/rag-candidates`, { method: "POST", body: {} });
+          fallRag[eventId] = res;
+          HY.toast(res && res.rag_status === "ok" ? "관련 복지서비스 후보를 찾았어요." : "추천 후보 생성에 실패했어요. 알림 상태는 유지돼요.", res && res.rag_status === "ok" ? "success" : "warn");
+        } catch (err) {
+          fallRag[eventId] = { rag_status: "failed", error: HY.errorText(err) };
+          HY.toast(HY.errorText(err), "error");
+        } finally {
+          fallBusy[eventId] = Object.assign({}, fallBusy[eventId], { rag: false });
+          if (!destroyed) {
+            if (pageOf() === "today") renderToday();
+            await loadFallEvents(true);
+          }
+        }
+      }
+
+      async function resolveFallEvent(eventId) {
+        if (fallBusy[eventId] && fallBusy[eventId].resolve) return;
+        let note = "";
+        const modalPromise = HY.modal({
+          title: "낙상 의심 건을 처리 완료할까요?",
+          body: `<p>처리 완료로 저장하면 활성 긴급 목록에서 사라져요.</p><label class="field"><span>처리 메모 (선택)</span><textarea class="input textarea" id="fall-resolve-note" rows="2" maxlength="500" placeholder="예: 보호자 통화 확인, 이상 없음"></textarea></label>`,
+          confirmLabel: "처리 완료",
+          cancelLabel: "취소",
+          tone: "primary",
+        });
+        const ta = document.getElementById("fall-resolve-note");
+        if (ta) ta.addEventListener("input", () => { note = ta.value; });
+        const ok = await modalPromise;
+        if (!ok) return;
+        fallBusy[eventId] = Object.assign({}, fallBusy[eventId], { resolve: true });
+        if (pageOf() === "today") renderToday();
+        try {
+          await HY.api(`/fall-events/${encodeURIComponent(eventId)}/resolve`, { method: "POST", body: note.trim() ? { note: note.trim() } : {} });
+          HY.toast("처리 완료로 저장했어요.", "success");
+          await loadFallEvents(true);
+        } catch (err) {
+          HY.toast(HY.errorText(err), "error");
+        } finally {
+          fallBusy[eventId] = Object.assign({}, fallBusy[eventId], { resolve: false });
+          if (!destroyed && pageOf() === "today") renderToday();
+        }
+      }
+
+      function bindFallEvents() {
+        HY.qsa("[data-fall-ack]", main).forEach((btn) => btn.addEventListener("click", () => {
+          const id = btn.dataset.fallAck;
+          fallLocal[id] = Object.assign({}, fallLocal[id], { ack: !(fallLocal[id] && fallLocal[id].ack) });
+          saveFallLocal();
+          render();
+        }));
+        HY.qsa("[data-fall-contact]", main).forEach((btn) => btn.addEventListener("click", () => {
+          const id = btn.dataset.fallContact;
+          fallLocal[id] = Object.assign({}, fallLocal[id], { contact: !(fallLocal[id] && fallLocal[id].contact) });
+          saveFallLocal();
+          render();
+        }));
+        HY.qsa("[data-fall-rag]", main).forEach((btn) => btn.addEventListener("click", () => requestFallRag(btn.dataset.fallRag)));
+        HY.qsa("[data-fall-resolve]", main).forEach((btn) => btn.addEventListener("click", () => resolveFallEvent(btn.dataset.fallResolve)));
+        HY.qsa("[data-fall-map]", main).forEach((btn) => btn.addEventListener("click", () => {
+          const ev = (fallState.items || []).find((e) => String(e.id) === String(btn.dataset.fallMap));
+          if (ev) HY.fall.openMap(ev.location);
+        }));
+        HY.qsa("[data-fall-open-case]", main).forEach((btn) => btn.addEventListener("click", () => HY.go(`#/worker/case/${btn.dataset.fallOpenCase}`)));
+      }
+
+      function scrollToFallCard() {
+        if (pageOf() !== "today") {
+          HY.go("#/worker");
+          window.setTimeout(() => {
+            const el = root.querySelector(".fall-urgent-card");
+            if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+          }, 140);
+          return;
+        }
+        const el = root.querySelector(".fall-urgent-card");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
       }
 
       /* ------------------------------------------------------ today */
@@ -589,8 +852,17 @@
         const formingCount = rows.filter((r) => r.p.group >= 5).length;
         const riskItems = today.risk || [];
         const activeCases = today.cases || [];
+        const fallItems = (fallState.items || []).filter((ev) => ev.status !== "resolved");
+        const fallHTML = fallState.error
+          ? `<div class="blocked-card" role="alert"><strong>${icon("alert", 18)}낙상 의심 알림을 불러오지 못했어요</strong><p>${esc(fallState.error)}</p></div>`
+          : fallItems.length
+            ? `<div class="fall-section">${fallItems.map((ev) => HY.fall.workerCardHTML(ev, { local: fallLocal[ev.id] || {}, busy: fallBusy[ev.id] || {}, ragResult: fallRag[ev.id] || null })).join("")}</div>`
+            : fallState.unavailable
+              ? `<div class="callout callout-soft" role="note">${icon("info", 16)}<div><strong>낙상 의심 알림</strong><p>이 서버에는 낙상 의심 API가 아직 반영되지 않았어요. 백엔드 재기동 후 표시돼요.</p></div></div>`
+              : "";
         main.innerHTML = `
           <div class="today-page">
+            ${fallHTML}
             <div class="callout callout-soft">${icon("info", 16)}<div><strong>실서버 연동 데이터</strong><p>대상자·지역 위험도·케이스·돌봄 필요도·실시간 수신은 신규 백엔드(v3) 실서버 응답이에요. 활동 데이터가 가상 일별 기록인 경우 ‘가상 일별 기록’ 배지로 구분해요.</p></div></div>
             <div class="kpi-row v3-kpi-row">
               <div class="kpi"><span class="kpi-ico">${icon("users", 22)}</span><div class="kpi-text"><span>전체 대상자</span><strong>${list.length}<small>명</small></strong></div></div>
@@ -631,6 +903,7 @@
         HY.qsa("[data-open-case]", main).forEach((btn) => btn.addEventListener("click", () => HY.go(`#/worker/case/${btn.dataset.openCase}`)));
         const retry = main.querySelector("[data-retry-today]");
         if (retry) retry.addEventListener("click", () => { today.elders = null; loadToday(false); });
+        bindFallEvents();
       }
 
       /* ------------------------------------------------------ elder detail */
@@ -1588,6 +1861,7 @@
         if (destroyed) return;
         const focus = captureFocus();
         updateChrome();
+        updateFallChrome();
         const page = pageOf();
         if (page === "today") renderToday();
         else if (page === "elder") renderElder(currentRoute.params.elderId);
@@ -1615,6 +1889,7 @@
 
       render();
       refreshTimer = window.setInterval(() => refreshCurrent(false), 5000);
+      fallPoll = HY.fall.startPoll(() => loadFallEvents(true), 1000);
 
       return {
         update(nextRoute) {
@@ -1645,6 +1920,8 @@
         destroy() {
           destroyed = true;
           if (refreshTimer) window.clearInterval(refreshTimer);
+          if (fallPoll) fallPoll.stop();
+          document.removeEventListener("click", onDocumentClick);
         },
       };
     },

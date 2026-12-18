@@ -87,6 +87,9 @@
       let destroyed = false;
       let refreshTimer = null;
       let lastHash = {};
+      let fallState = { items: [], error: "", unavailable: false, loading: false, initialized: false, lastHash: "", busy: {}, errors: {} };
+      let notifState = { items: [], unread: 0, error: "", loading: false, initialized: false, lastHash: "" };
+      let fallPoll = null;
 
       root.innerHTML = `
         <div class="app-shell guardian-app guardian-v3">
@@ -94,7 +97,9 @@
             <div class="app-brand"><span class="logo-mark xs">${icon("logo", 20)}</span><span class="app-brand-name">효자신</span></div>
             <div class="app-top-right">
               <span class="badge badge-soft">실서버 연동</span>
-              <button type="button" class="icon-btn" id="guardian-bell" aria-label="알림 보기">${icon("bell", 19)}<span class="notif-count" id="guardian-bell-count" hidden></span></button>
+              <button type="button" class="btn btn-danger btn-sm" id="guardian-fall-jump" hidden>${icon("siren", 14)}낙상 의심 <span id="guardian-fall-count">0</span></button>
+              ${HY.fall.soundToggleHTML()}
+              <button type="button" class="icon-btn" id="guardian-bell" aria-label="알림 보기" style="position:relative">${icon("bell", 19)}<span class="notif-count" id="guardian-bell-count" hidden></span></button>
               <button type="button" class="icon-btn ghost" data-action="logout" aria-label="로그아웃">${icon("logout", 19)}</button>
             </div>
           </header>
@@ -105,6 +110,9 @@
       const main = root.querySelector("#guardian-main");
       const bellBtn = root.querySelector("#guardian-bell");
       const bellCount = root.querySelector("#guardian-bell-count");
+      const fallJumpBtn = root.querySelector("#guardian-fall-jump");
+      const fallCountEl = root.querySelector("#guardian-fall-count");
+      HY.fall.bindSoundToggle(root);
       root.querySelector('[data-action="logout"]').addEventListener("click", () => HY.logout());
 
       function captureFocus() {
@@ -183,24 +191,189 @@
         return recs.filter((r) => !readSet.has(String(r.id)));
       }
       function updateBell() {
-        const n = unreadItems().length;
+        const n = unreadItems().length + (notifState.unread || 0);
         bellCount.hidden = n === 0;
         bellCount.textContent = String(n);
         bellBtn.setAttribute("aria-label", n ? `알림 ${n}개 읽지 않음` : "알림 보기");
+        const fallN = (fallState.items || []).length;
+        if (fallJumpBtn) fallJumpBtn.hidden = fallN === 0;
+        if (fallCountEl) fallCountEl.textContent = String(fallN);
+      }
+
+      function fallCardsHTML() {
+        if (fallState.error) {
+          return `<div class="blocked-card" role="alert"><strong>${icon("alert", 18)}낙상 의심 알림을 불러오지 못했어요</strong><p>${esc(fallState.error)}</p></div>`;
+        }
+        const items = fallState.items || [];
+        if (!items.length) return "";
+        return `<div class="fall-section">${items.map((ev) => HY.fall.guardianCardHTML(ev, { busy: !!fallState.busy[ev.id], error: fallState.errors[ev.id] || "" })).join("")}</div>`;
+      }
+
+      function serverNotificationsHTML() {
+        return `<div class="guardian-server-notif-wrap">
+          ${notifState.unread ? `<div style="display:flex;justify-content:flex-end;margin-bottom:6px"><button type="button" class="btn btn-ghost btn-sm" data-fall-notif-read-all>${icon("check", 14)}모두 읽음</button></div>` : ""}
+          ${HY.fall.notificationsHTML(notifState.items, notifState.unread, { id: "guardian-server-notifications", error: notifState.error, showCaseButton: false })}
+        </div>`;
       }
 
       function priorityHTML() {
+        const fallHTML = fallCardsHTML();
         const list = elders || [];
         const sosElder = list.find((e) => e.sos);
         const reportElder = list.find((e) => e.last_report);
+        let existing = "";
         if (sosElder) {
-          return `<section class="urgent-card guardian-priority" aria-label="긴급 안내"><div class="urgent-head"><span class="urgent-ico">${icon("siren", 26)}</span><div><h2>긴급 도움 요청이 접수되어 있어요</h2><p>${esc(sosElder.alias)} · ${esc(HY.fmtDateTime(sosElder.sos.created_at || sosElder.sos.at || sosElder.sos))}</p></div></div></section>`;
-        }
-        if (reportElder) {
+          existing = `<section class="urgent-card guardian-priority" aria-label="긴급 안내"><div class="urgent-head"><span class="urgent-ico">${icon("siren", 26)}</span><div><h2>긴급 도움 요청이 접수되어 있어요</h2><p>${esc(sosElder.alias)} · ${esc(HY.fmtDateTime(sosElder.sos.created_at || sosElder.sos.at || sosElder.sos))}</p></div></div></section>`;
+        } else if (reportElder) {
           const r = reportElder.last_report;
-          return `<section class="priority-card tone-warn guardian-priority" aria-label="최근 상태 보고"><div class="priority-card-head"><span class="priority-ico">${icon("heart", 22)}</span><div><h2>${esc(reportElder.alias)}의 최근 상태 보고</h2><p>${esc(HY.REPORT_LABELS[r.type] || r.label || "상태 보고")} · ${esc(HY.fmtDateTime(r.created_at || r.at))}</p></div></div></section>`;
+          existing = `<section class="priority-card tone-warn guardian-priority" aria-label="최근 상태 보고"><div class="priority-card-head"><span class="priority-ico">${icon("heart", 22)}</span><div><h2>${esc(reportElder.alias)}의 최근 상태 보고</h2><p>${esc(HY.REPORT_LABELS[r.type] || r.label || "상태 보고")} · ${esc(HY.fmtDateTime(r.created_at || r.at))}</p></div></div></section>`;
+        } else if (!fallHTML) {
+          existing = `<section class="priority-card tone-info guardian-priority" aria-label="안부 확인 및 긴급 안내"><div class="priority-card-head"><span class="priority-ico">${icon("shield", 22)}</span><div><h2>안부 확인·긴급 안내</h2><p>신규 백엔드에서 안부 확인과 긴급 안내 기능을 준비 중이에요. 준비되면 이곳에 가장 먼저 표시돼요.</p></div></div></section>`;
         }
-        return `<section class="priority-card tone-info guardian-priority" aria-label="안부 확인 및 긴급 안내"><div class="priority-card-head"><span class="priority-ico">${icon("shield", 22)}</span><div><h2>안부 확인·긴급 안내</h2><p>신규 백엔드에서 안부 확인과 긴급 안내 기능을 준비 중이에요. 준비되면 이곳에 가장 먼저 표시돼요.</p></div></div></section>`;
+        return `${fallHTML}${existing}`;
+      }
+
+      async function loadFallEvents(silent) {
+        if (fallState.loading) return;
+        fallState.loading = true;
+        const elderList = elders && elders.length ? elders : (account.elders || []);
+        const ids = elderList.map((e) => e.id).filter((id) => id !== undefined && id !== null);
+        const results = await Promise.allSettled([HY.api("/notifications")].concat(ids.map((id) => HY.api(`/elders/${encodeURIComponent(id)}/fall-events`))));
+        fallState.loading = false;
+        if (destroyed) return;
+        let fallChanged = false;
+        let notifChanged = false;
+        const nRes = results[0];
+        const fResults = results.slice(1);
+        const activeItems = [];
+        let any404 = false;
+        let firstError = "";
+        fResults.forEach((res) => {
+          if (res.status === "fulfilled") {
+            const active = res.value && res.value.active ? res.value.active : null;
+            if (active) activeItems.push(active);
+          } else {
+            const err = res.reason;
+            if (err && (err.status === 404 || err.code === "NOT_FOUND")) any404 = true;
+            else if (!firstError) firstError = HY.errorText(err);
+          }
+        });
+        activeItems.sort((a, b) => String(b.detected_at || "").localeCompare(String(a.detected_at || "")) || Number(b.id) - Number(a.id));
+        const fHash = JSON.stringify(activeItems);
+        if (fHash !== fallState.lastHash) {
+          fallState.items = activeItems;
+          fallState.lastHash = fHash;
+          fallState.error = firstError;
+          fallState.unavailable = any404 && !activeItems.length;
+          fallChanged = true;
+        } else if (firstError && fallState.error !== firstError) {
+          fallState.error = firstError;
+          fallChanged = true;
+        }
+        const firstFall = !fallState.initialized;
+        activeItems.forEach((ev) => {
+          const key = HY.fall.seenKey("fall-guardian", ev.id, ev.status);
+          if (!HY.fall.hasSeen(key)) {
+            HY.fall.markSeen(key);
+            if (!firstFall) {
+              HY.fall.beep();
+              HY.toast(`낙상 의심 · ${ev.alias || "어르신"} 님 확인 필요`, "error");
+            }
+          }
+        });
+        fallState.initialized = true;
+        if (nRes.status === "fulfilled") {
+          const items = (nRes.value && nRes.value.items) || [];
+          const unread = Number((nRes.value && nRes.value.unread) || 0);
+          const hash = JSON.stringify({ items, unread });
+          if (hash !== notifState.lastHash) {
+            notifState.items = items;
+            notifState.unread = unread;
+            notifState.error = "";
+            notifState.lastHash = hash;
+            notifChanged = true;
+          }
+          const first = !notifState.initialized;
+          items.forEach((item) => {
+            const key = HY.fall.seenKey("notif", item.id);
+            if (!HY.fall.hasSeen(key)) {
+              HY.fall.markSeen(key);
+              if (!first && !item.read_at) {
+                const isFall = /낙상/.test(item.title || "") || /낙상/.test(item.body || "");
+                if (!isFall) {
+                  HY.fall.beep();
+                  HY.toast(item.title || "새 알림이 도착했어요.", item.kind === "checkin_request" ? "warn" : "info");
+                }
+              }
+            }
+          });
+          notifState.initialized = true;
+        } else {
+          const err = HY.errorText(nRes.reason);
+          if (notifState.error !== err) {
+            notifState.error = err;
+            notifChanged = true;
+          }
+        }
+        if (fallChanged || notifChanged) {
+          if (!destroyed) render();
+        }
+        void silent;
+      }
+
+      async function respondGuardianFall(eventId, response) {
+        if (fallState.busy[eventId]) return;
+        fallState.busy[eventId] = true;
+        fallState.errors[eventId] = "";
+        render();
+        try {
+          const res = await HY.api(`/fall-events/${encodeURIComponent(eventId)}/guardian-response`, { method: "POST", body: { response } });
+          fallState.items = (fallState.items || []).map((ev) => (String(ev.id) === String(eventId) ? res : ev));
+          fallState.lastHash = "";
+          HY.toast(response === "ok" ? "직접 확인으로 기록했어요. 담당 복지사에게 인계돼요." : response === "help" ? "복지사 도움 요청을 전달했어요." : "연락이 닿지 않음으로 기록했어요. 담당 복지사에게 인계돼요.", response === "help" ? "warn" : "success");
+        } catch (err) {
+          fallState.errors[eventId] = HY.errorText(err);
+          HY.toast(fallState.errors[eventId], "error");
+          await loadFallEvents(true);
+        } finally {
+          fallState.busy[eventId] = false;
+          if (!destroyed) render();
+        }
+      }
+
+      async function markGuardianNotificationsRead(ids) {
+        const clean = (ids || []).map(Number).filter((n) => Number.isInteger(n) && n > 0);
+        if (!clean.length) return;
+        try {
+          await HY.api("/notifications/read", { method: "POST", body: { ids: clean } });
+          await loadFallEvents(true);
+        } catch (err) {
+          HY.toast(HY.errorText(err), "error");
+        }
+      }
+
+      function bindFallEvents() {
+        HY.qsa("[data-fall-guardian-response]", main).forEach((btn) => btn.addEventListener("click", () => respondGuardianFall(btn.dataset.fallEventId, btn.dataset.fallGuardianResponse)));
+        HY.qsa("[data-fall-map]", main).forEach((btn) => btn.addEventListener("click", () => {
+          const ev = (fallState.items || []).find((e) => String(e.id) === String(btn.dataset.fallMap));
+          if (ev) HY.fall.openMap(ev.location);
+        }));
+        HY.qsa("[data-fall-notif-read]", main).forEach((btn) => btn.addEventListener("click", () => markGuardianNotificationsRead([Number(btn.dataset.fallNotifRead)])));
+        const allBtn = main.querySelector("[data-fall-notif-read-all]");
+        if (allBtn) allBtn.addEventListener("click", () => markGuardianNotificationsRead(notifState.items.filter((i) => !i.read_at).map((i) => i.id)));
+      }
+
+      function scrollToFallCard() {
+        if (currentRoute.params.view === "detail") {
+          HY.go("#/guardian");
+          window.setTimeout(() => {
+            const el = root.querySelector(".guardian-fall-card");
+            if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+          }, 80);
+          return;
+        }
+        const el = root.querySelector(".guardian-fall-card");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
       }
 
       function notificationsHTML() {
@@ -279,7 +452,7 @@
       }
 
       function renderList() {
-        main.innerHTML = `${priorityHTML()}${notificationsHTML()}${servicesHTML()}${eldersHTML()}`;
+        main.innerHTML = `${priorityHTML()}${serverNotificationsHTML()}${notificationsHTML()}${servicesHTML()}${eldersHTML()}`;
         bindListEvents();
       }
 
@@ -290,6 +463,7 @@
             await loadList(false);
           });
         }));
+        bindFallEvents();
       }
 
       async function openService(itemId) {
@@ -391,6 +565,7 @@
         if (officialBtn) officialBtn.addEventListener("click", () => openOfficial(officialBtn));
         const helpBtn = main.querySelector("[data-request-help]");
         if (helpBtn) helpBtn.addEventListener("click", () => requestHelp(helpBtn));
+        bindFallEvents();
       }
 
       function openOfficial(btn) {
@@ -493,22 +668,24 @@
       }
 
       bellBtn.addEventListener("click", () => {
+        const targetId = notifState.unread > 0 ? "#guardian-server-notifications" : "#guardian-notifications";
         if (currentRoute.params.view === "detail") {
           HY.go("#/guardian");
           window.setTimeout(() => {
-            const el = root.querySelector("#guardian-notifications");
+            const el = root.querySelector(targetId);
             if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
           }, 60);
           return;
         }
-        const n = unreadItems().length;
+        const n = unreadItems().length + (notifState.unread || 0);
         if (!n) {
           HY.toast("새 알림이 없어요.", "info");
           return;
         }
-        const el = root.querySelector("#guardian-notifications");
+        const el = root.querySelector(targetId);
         if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
       });
+      if (fallJumpBtn) fallJumpBtn.addEventListener("click", scrollToFallCard);
 
       async function refreshCurrent(force) {
         if (destroyed || document.hidden) return;
@@ -533,6 +710,7 @@
         await loadDetail(currentRoute.params.itemId, false);
       }
       refreshTimer = window.setInterval(() => refreshCurrent(false), 5000);
+      fallPoll = HY.fall.startPoll(() => loadFallEvents(true), 1000);
 
       return {
         update(nextRoute) {
@@ -553,6 +731,7 @@
         destroy() {
           destroyed = true;
           if (refreshTimer) window.clearInterval(refreshTimer);
+          if (fallPoll) fallPoll.stop();
         },
       };
     },
