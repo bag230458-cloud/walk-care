@@ -317,7 +317,7 @@ telescopefish-backend-v3/server/.venv/bin/python deploy/seed_render.py
 # 접속: http://127.0.0.1:8100/
 ```
 
-- **시연 통합 로그인**: 역할(어르신/보호자/담당 복지사/시연 관리자)을 선택하고 아이디 `admin` + 시연 비밀번호를 입력하면 선택한 역할의 대표 시연 계정으로 로그인됩니다(어르신→`elder2`, 보호자→`guardian1`, 담당 복지사→`worker1`, 시연 관리자→`admin1`). 로컬에서는 `LOCAL_UNIFIED_LOGIN=1` + localhost 요청일 때 비밀번호 `admin`을 사용하고, 공개 Render에서는 `UNIFIED_DEMO_LOGIN=1` + `UNIFIED_DEMO_PASSWORD`(미설정 시 `DEMO_PASSWORD`)로 동작합니다. 공개 환경에서 `admin`/`admin`은 거부됩니다. 기존 빠른 로그인 버튼은 로컬에서만 동작합니다.
+- 로컬에서는 `LOCAL_UNIFIED_LOGIN=1`과 localhost 요청 조건에서 통합 로그인과 빠른 로그인을 사용할 수 있습니다.
 - **검증용 사본 환경**: `./v3_runtime/start_verify_env.sh` → `http://127.0.0.1:8110/` (발표용 DB는 읽기만 하고 `hyojasin_v3_verify` 사본에서 승인·신청 검증). 종료 `./v3_runtime/stop_verify_env.sh`.
 - **발표 전 초기화**: `./v3_runtime/reset_demo_state.sh` (케이스 6의 검토 이력·요청만 삭제, 추천 pending).
 
@@ -325,7 +325,7 @@ telescopefish-backend-v3/server/.venv/bin/python deploy/seed_render.py
 
 - `render.yaml` + `deploy/start_render.sh` + `deploy/seed_render.py` + `deploy/requirements-render.txt`가 준비되어 있습니다.
 - 절차·환경변수·아두이노 수신 주소·주의사항은 [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md)를 참고하세요.
-- **현재 상태**: Render 서비스 `https://hyojasin.onrender.com`이 배포되어 `/api/v1/health`가 정상 응답합니다. 시연 통합 로그인은 Render 환경변수 `UNIFIED_DEMO_LOGIN=1`과 강한 공통 비밀번호(`UNIFIED_DEMO_PASSWORD`, 미설정 시 `DEMO_PASSWORD`)로 동작하며, 공개 환경에서 `admin`/`admin`은 거부됩니다. 실제 환경변수 값은 저장소·문서에 기록하지 않습니다.
+- [효자신](https://hyojasin.onrender.com/)에서 역할을 고르고 아이디와 비밀번호에 각각 `admin`을 입력하면 별도 시연 환경에 접속합니다. 시연 계정의 사용 기한은 없지만 세션이 끝나면 다시 로그인해야 합니다. 시연 기록은 다른 방문자에게도 보입니다. 개인 정보는 입력하지 마세요. 실제 슬리퍼 수신 내역은 실측 계정으로 로그인해 확인합니다.
 
 ## 20. 실제 시연 시나리오
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for the temporary Render demo entrypoint.
+"""Tests for the Render demo entrypoint.
 
 Uses fake values and in-process mock upstreams only; no real env files, DB, or keys.
 Run: python -m unittest deploy/test_demo_entry.py -v
@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import contextlib
 import http.client
+import io
 import json
 import os
 import sys
@@ -44,21 +45,21 @@ class GateAndEnvTests(unittest.TestCase):
         self.assertTrue(issubclass(demo_entry.DemoV3WebServer, web.V3WebServer))
         self.assertTrue(issubclass(demo_entry.DemoV3WebHandler, web.V3WebHandler))
 
-    def test_gate_allows_only_render_expected_host_before_expiry(self) -> None:
+    def test_gate_allows_only_render_expected_host_without_expiry(self) -> None:
+        self.assertFalse(hasattr(demo_entry, "DEMO_EXPIRES_AT"))
         render = {"RENDER": "true"}
-        self.assertTrue(demo_entry.demo_gate_allowed(DEMO_HOST, render, BEFORE))
-        self.assertTrue(demo_entry.demo_gate_allowed(f"{DEMO_HOST}:443", render, BEFORE))
-        self.assertFalse(demo_entry.demo_gate_allowed("other.onrender.com", render, BEFORE))
-        self.assertFalse(demo_entry.demo_gate_allowed("localhost:8100", render, BEFORE))
-        self.assertFalse(demo_entry.demo_gate_allowed(DEMO_HOST, {}, BEFORE))
-        self.assertFalse(demo_entry.demo_gate_allowed(DEMO_HOST, {"RENDER": "false"}, BEFORE))
+        for moment in (BEFORE, AT_EXPIRY, AFTER, datetime(2035, 1, 1, tzinfo=timezone.utc)):
+            self.assertTrue(demo_entry.demo_gate_allowed(DEMO_HOST, render, moment))
+            self.assertTrue(demo_entry.demo_gate_allowed(f"{DEMO_HOST}:443", render, moment))
+        self.assertFalse(demo_entry.demo_gate_allowed("other.onrender.com", render, AFTER))
+        self.assertFalse(demo_entry.demo_gate_allowed("localhost:8100", render, AFTER))
+        self.assertFalse(demo_entry.demo_gate_allowed(DEMO_HOST, {}, AFTER))
+        self.assertFalse(demo_entry.demo_gate_allowed(DEMO_HOST, {"RENDER": "false"}, AFTER))
         self.assertFalse(
             demo_entry.demo_gate_allowed(
-                DEMO_HOST, {"RENDER": "true", "RENDER_EXTERNAL_HOSTNAME": "other.onrender.com"}, BEFORE
+                DEMO_HOST, {"RENDER": "true", "RENDER_EXTERNAL_HOSTNAME": "other.onrender.com"}, AFTER
             )
         )
-        self.assertFalse(demo_entry.demo_gate_allowed(DEMO_HOST, render, AT_EXPIRY))
-        self.assertFalse(demo_entry.demo_gate_allowed(DEMO_HOST, render, AFTER))
 
     def test_demo_login_role_detection(self) -> None:
         for role in demo_entry.DEMO_ROLE_ACCOUNTS:
@@ -75,6 +76,16 @@ class GateAndEnvTests(unittest.TestCase):
             None,
         ):
             self.assertIsNone(demo_entry.demo_login_role(body))
+
+    def test_login_helpers_handle_korean_wrong_input_without_type_error(self) -> None:
+        for body in (
+            _json_body(username="admin", password="한글비밀번호", role="worker"),
+            _json_body(username="관리자", password="admin", role="worker"),
+            _json_body(username="관리자", password="한글비밀번호", role="worker"),
+        ):
+            self.assertIsNone(demo_entry.demo_login_role(body))
+        self.assertFalse(demo_entry._has_admin_password(_json_body(username="admin", password="한글비밀번호")))
+        self.assertFalse(demo_entry._has_admin_password(_json_body(username="admin", password="관리자")))
 
     def test_build_demo_env_isolated_schema_random_secrets_and_disabled_externals(self) -> None:
         base = {
@@ -139,6 +150,40 @@ class GateAndEnvTests(unittest.TestCase):
         self.assertEqual(uvicorn_args[uvicorn_args.index("--host") + 1], "127.0.0.1")
         self.assertEqual(uvicorn_args[uvicorn_args.index("--port") + 1], "8112")
         self.assertEqual(popen_calls[0]["kwargs"]["env"], runtime.env)
+
+    def test_main_starts_demo_runtime_on_render_without_expiry(self) -> None:
+        started: list[object] = []
+
+        class FakeRuntime:
+            def __init__(self, env):
+                started.append(env)
+
+            def start(self) -> None:
+                pass
+
+        class FakeServer:
+            def __init__(self, addr, handler, demo_runtime=None):
+                self.demo_runtime = demo_runtime
+
+            def serve_forever(self) -> None:
+                raise KeyboardInterrupt
+
+            def server_close(self) -> None:
+                pass
+
+        old_backend = web.BACKEND_URL
+        output = io.StringIO()
+        try:
+            with patch.dict(os.environ, {"RENDER": "true"}, clear=True), patch.object(
+                demo_entry, "DemoRuntime", FakeRuntime
+            ), patch.object(demo_entry, "DemoV3WebServer", FakeServer), patch.object(
+                demo_entry, "_utcnow", return_value=AFTER
+            ), contextlib.redirect_stdout(output):
+                self.assertEqual(demo_entry.main(["--backend", "http://127.0.0.1:1"]), 0)
+        finally:
+            web.BACKEND_URL = old_backend
+        self.assertEqual(len(started), 1)
+        self.assertNotIn("admin/admin", output.getvalue())
 
     def test_start_runs_preparation_in_daemon_background_thread(self) -> None:
         runtime = demo_entry.DemoRuntime({"DATABASE_URL": FAKE_DB_URL})
@@ -270,8 +315,10 @@ class ProxyIntegrationTests(unittest.TestCase):
         _DemoBackend.received.clear()
 
     @contextlib.contextmanager
-    def _gate(self, *, render: bool = True, now: datetime = BEFORE):
+    def _gate(self, *, render: bool = True, now: datetime = AFTER, extra: dict[str, str] | None = None):
         env = {"RENDER": "true"} if render else {}
+        if extra:
+            env.update(extra)
         with patch.dict(os.environ, env, clear=True), patch.object(
             demo_entry, "_utcnow", return_value=now
         ):
@@ -374,11 +421,11 @@ class ProxyIntegrationTests(unittest.TestCase):
             self.assertEqual(data["backend"], "main")
             self.assertEqual(_DemoBackend.received, [])
 
-    def test_outside_gate_admin_admin_not_routed_and_existing_demo_session_blocked(self) -> None:
+    def test_admin_admin_rejected_for_bad_host_or_role_without_main_fallback(self) -> None:
         for gate_kwargs, host in (
-            ({"render": True, "now": AT_EXPIRY}, DEMO_HOST),
-            ({"render": True, "now": BEFORE}, "other.onrender.com"),
-            ({"render": False, "now": BEFORE}, DEMO_HOST),
+            ({"render": True, "now": AFTER}, "other.onrender.com"),
+            ({"render": False, "now": AFTER}, DEMO_HOST),
+            ({"render": True, "now": AFTER, "extra": {"RENDER_EXTERNAL_HOSTNAME": "other.onrender.com"}}, DEMO_HOST),
         ):
             with self.subTest(gate=gate_kwargs, host=host), self._gate(**gate_kwargs):
                 _MainBackend.received.clear()
@@ -389,10 +436,138 @@ class ProxyIntegrationTests(unittest.TestCase):
                     body=_json_body(username="admin", password="admin", role="worker"),
                     host=host,
                 )
-                self.assertEqual(status, 200, data)
-                self.assertEqual(data["backend"], "main")
+                self.assertEqual(status, 403, data)
+                self.assertEqual(data["error"]["code"], "FORBIDDEN")
+                self.assertEqual(_MainBackend.received, [])
                 self.assertEqual(_DemoBackend.received, [])
 
+        with self._gate(now=AFTER):
+            for body in (
+                _json_body(username="admin", password="admin"),
+                _json_body(username="admin", password="admin", role="unknown"),
+                _json_body(username="admin", password="admin", role=["worker"]),
+            ):
+                _MainBackend.received.clear()
+                _DemoBackend.received.clear()
+                status, data = self._request("POST", "/api/v1/auth/login", body=body)
+                self.assertEqual(status, 400, data)
+                self.assertEqual(data["error"]["code"], "VALIDATION")
+                self.assertEqual(_MainBackend.received, [])
+                self.assertEqual(_DemoBackend.received, [])
+
+    def test_korean_wrong_login_returns_auth_error_without_type_error(self) -> None:
+        with self._gate(now=AFTER):
+            _MainBackend.received.clear()
+            _DemoBackend.received.clear()
+            status, data = self._request(
+                "POST",
+                "/api/v1/auth/login",
+                body=_json_body(username="admin", password="한글비밀번호", role="worker"),
+            )
+            self.assertEqual(status, 401, data)
+            self.assertEqual(data["error"]["code"], "UNAUTHORIZED")
+            self.assertEqual(_MainBackend.received, [])
+            self.assertEqual(_DemoBackend.received, [])
+
+    def test_render_admin_alias_with_strong_password_rejected_not_sent_to_main(self) -> None:
+        env = {
+            "RENDER": "true",
+            "UNIFIED_DEMO_LOGIN": "1",
+            "UNIFIED_DEMO_PASSWORD": "FAKE_STRONG_COMMON_PW_1234",
+            "DEMO_PASSWORD": "FAKE_ACTUAL_PW_5678",
+            "LOCAL_UNIFIED_LOGIN": "1",
+        }
+        with patch.dict(os.environ, env, clear=True), patch.object(demo_entry, "_utcnow", return_value=AFTER):
+            _MainBackend.received.clear()
+            _DemoBackend.received.clear()
+            for body in (
+                _json_body(username="admin", password="FAKE_STRONG_COMMON_PW_1234", role="worker"),
+                _json_body(username="admin", password="FAKE_ACTUAL_PW_5678", role="worker"),
+                _json_body(username="admin", password="wrong", role="worker"),
+            ):
+                status, data = self._request("POST", "/api/v1/auth/login", body=body)
+                self.assertEqual(status, 401, data)
+                self.assertEqual(data["error"]["code"], "UNAUTHORIZED")
+            self.assertEqual(_MainBackend.received, [])
+            self.assertEqual(_DemoBackend.received, [])
+
+    def test_demo_token_blocks_real_location_consent_and_sensor_writes(self) -> None:
+        with self._gate(now=AFTER):
+            for method, path, body in (
+                ("POST", "/api/v1/elders/2/location", _json_body(lat=37.5, lng=127.0)),
+                ("POST", "/api/v1/elders/2/location/", _json_body(lat=37.5, lng=127.0)),
+                ("POST", "/api/v1/elders/2/%6cocation", _json_body(lat=37.5, lng=127.0)),
+                ("POST", "/api/v1/elders/%32/location", _json_body(lat=37.5, lng=127.0)),
+                ("POST", "/api/v1/elders/2%2Flocation", _json_body(lat=37.5, lng=127.0)),
+                ("POST", "/api/v1/./elders/2/location", _json_body(lat=37.5, lng=127.0)),
+                ("POST", "/api/v1/x/../elders/2/location", _json_body(lat=37.5, lng=127.0)),
+                ("PUT", "/api/v1/elders/2/location-consent", _json_body(granted=True)),
+                ("PUT", "/api/v1/elders/2/location%2Dconsent", _json_body(granted=True)),
+                ("POST", "/api/v1/ingest/batch", _json_body(device_id="SL01-L")),
+                ("POST", "/api/v1/ingest/batch/", _json_body(device_id="SL01-L")),
+                ("POST", "/api/v1/ingest/%62atch", _json_body(device_id="SL01-L")),
+                ("POST", "//api/v1/ingest/batch", _json_body(device_id="SL01-L")),
+            ):
+                _MainBackend.received.clear()
+                _DemoBackend.received.clear()
+                status, data = self._request(
+                    method,
+                    path,
+                    body=body,
+                    headers={"Authorization": "Bearer demo:raw.demo.token", "X-Device-Key": "fake-device-key"},
+                )
+                self.assertEqual(status, 403, data)
+                self.assertEqual(data["error"]["code"], "FORBIDDEN")
+                self.assertEqual(_MainBackend.received, [])
+                self.assertEqual(_DemoBackend.received, [])
+
+            status, data = self._request(
+                "GET",
+                "/api/v1/elders/2/location",
+                headers={"Authorization": "Bearer demo:raw.demo.token"},
+            )
+            self.assertEqual(status, 200, data)
+            self.assertEqual(data["backend"], "demo")
+            self.assertEqual(_MainBackend.received, [])
+
+    def test_local_admin_alias_and_quick_login_keep_existing_main_rewrite(self) -> None:
+        env = {"LOCAL_UNIFIED_LOGIN": "1", "DEMO_PASSWORD": "FAKE_LOCAL_DEMO_PW"}
+        with patch.dict(os.environ, env, clear=True):
+            status, data = self._request(
+                "POST",
+                "/api/v1/auth/login",
+                body=_json_body(username="admin", password="admin", role="worker"),
+                host="localhost:8100",
+            )
+            self.assertEqual(status, 200, data)
+            self.assertEqual(data["backend"], "main")
+            self.assertEqual(
+                json.loads(_MainBackend.received[-1]["body"]),
+                {"username": "worker1", "password": "FAKE_LOCAL_DEMO_PW"},
+            )
+            self.assertEqual(_DemoBackend.received, [])
+
+            _MainBackend.received.clear()
+            status, data = self._request(
+                "POST",
+                "/api/v1/auth/login",
+                body=_json_body(username="elder2", local_demo=True),
+                host="127.0.0.1:8100",
+            )
+            self.assertEqual(status, 200, data)
+            self.assertEqual(data["backend"], "main")
+            self.assertEqual(
+                json.loads(_MainBackend.received[-1]["body"]),
+                {"username": "elder2", "password": "FAKE_LOCAL_DEMO_PW"},
+            )
+            self.assertEqual(_DemoBackend.received, [])
+
+    def test_outside_gate_existing_demo_session_blocked(self) -> None:
+        for gate_kwargs, host in (
+            ({"render": True, "now": AFTER}, "other.onrender.com"),
+            ({"render": False, "now": AFTER}, DEMO_HOST),
+        ):
+            with self.subTest(gate=gate_kwargs, host=host), self._gate(**gate_kwargs):
                 _MainBackend.received.clear()
                 _DemoBackend.received.clear()
                 status, data = self._request(

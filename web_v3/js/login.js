@@ -47,7 +47,8 @@
                 <span class="badge badge-demo">로컬 시연 전용</span>
               </div>
               <div class="demo-account-list" id="demo-account-list"></div>
-              <p class="login-hint">${isLocalDemo ? "로컬 시연: 위 역할을 고른 뒤 아이디 <code>admin</code> · 비밀번호 <code>admin</code>으로 로그인하거나, 아래 시연 계정을 누르면 바로 로그인돼요." : "시연 참여자는 위 역할을 고른 뒤 아이디 <code>admin</code>과 시연용 공통 비밀번호로 로그인해 주세요. 일반 계정은 아이디·비밀번호로 직접 로그인할 수 있어요."}</p>
+              <p class="login-hint">${isLocalDemo ? "로컬 시연: 위 역할을 고른 뒤 아이디 <code>admin</code> · 비밀번호 <code>admin</code>으로 로그인하거나, 아래 시연 계정을 누르면 바로 로그인돼요." : "위 역할을 고른 뒤 아이디 <code>admin</code> · 비밀번호 <code>admin</code>으로 시연에 로그인해요. 실제 계정은 아이디·비밀번호로 직접 로그인해 주세요."}</p>
+              <p class="login-hint">공개 시연 데이터는 다른 방문자와 공유되니 개인정보는 입력하지 마세요. 실측 데이터는 실제 계정으로 로그인해 주세요.</p>
             </div>
 
             <form class="v3-login-form" id="v3-login-form" novalidate>

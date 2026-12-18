@@ -33,8 +33,7 @@
    - `DATABASE_URL`, `MIGRATION_DATABASE_URL`: Supabase PostgreSQL 연결 문자열(예: `...pooler.supabase.com:6543/postgres?sslmode=require`). Supabase가 IPv6 전용이면 Session/Transaction pooler 주소를 사용합니다.
    - `SECRET_KEY`: 새로 만든 긴 무작위 문자열(로컬 값 재사용 금지).
    - `DEMO_PASSWORD`: 새로 만든 시연 계정 비밀번호(로컬 시연 비밀번호 재사용 금지).
-   - `UNIFIED_DEMO_LOGIN`: 시연 통합 로그인 활성화 여부. `1`이면 활성화, `0` 또는 미설정이면 비활성화. `render.yaml` 기본값은 `1`.
-   - `UNIFIED_DEMO_PASSWORD`: 공개 배포용 강한 시연 공통 비밀번호(12자 이상, `admin` 금지). 미설정 시 `DEMO_PASSWORD`를 공통 비밀번호로 사용합니다. 계정 비밀번호와 분리하려면 별도 값으로 설정합니다.
+   - `UNIFIED_DEMO_LOGIN`과 `UNIFIED_DEMO_PASSWORD`는 기존 프록시 옵션입니다. 격리된 공개 시연에는 필요하지 않습니다.
    - `DEVICE_KEYS`: 새로 만든 좌우 기기 키 `SL01-L:<new-left-key>,SL01-R:<new-right-key>`.
    - `DATA_GO_KR_KEY`(선택): 공공데이터포털 인증키. 없으면 포함된 샘플 데이터로 RAG가 동작합니다.
    - `OPENROUTER_API_KEY`, `AGENT_MODEL`(선택): 없으면 규칙 기반 추천으로 동작합니다.
@@ -59,8 +58,8 @@
 ## 4. 배포 환경에서의 로그인
 
 - **로컬 시연 통합 로그인**: `LOCAL_UNIFIED_LOGIN=1`이고 요청 Host가 localhost/127.0.0.1/::1일 때만 아이디 `admin` · 비밀번호 `admin` + 선택한 역할을 해당 대표 계정으로 매핑합니다. 로컬 빠른 로그인 버튼도 이 조건에서만 동작합니다.
-- **공개 Render 시연 통합 로그인**: `UNIFIED_DEMO_LOGIN=1`이면 요청 Host와 무관하게 아이디 `admin` + 시연용 공통 비밀번호 + 선택한 역할을 해당 대표 계정으로 매핑합니다. 공통 비밀번호는 `UNIFIED_DEMO_PASSWORD`(12자 이상, `admin` 금지)이며, 미설정 시 `DEMO_PASSWORD`를 사용합니다. `UNIFIED_DEMO_LOGIN=0` 또는 미설정이면 공개 통합 로그인은 비활성화됩니다.
-- **공개 환경에서 `admin`/`admin`은 항상 거부됩니다.** 로컬 통합 로그인은 localhost Host에서만 동작하고, 공개 통합 로그인은 `admin` 비밀번호와 약한 공통 비밀번호를 거부합니다. `v3_web_server.py`는 비밀번호를 프론트엔드에 넣지 않으며, 잘못된 비밀번호는 백엔드의 일반 401 응답으로 처리합니다.
+- [효자신](https://hyojasin.onrender.com/)에서 역할을 고르고 아이디와 비밀번호에 각각 `admin`을 입력하면 별도 시연 환경에 접속합니다. 시연 계정의 사용 기한은 없지만 세션이 끝나면 다시 로그인해야 합니다. 시연 기록은 다른 방문자에게도 보입니다. 개인 정보는 입력하지 마세요. 실제 슬리퍼 수신 내역은 실측 계정으로 로그인해 확인합니다.
+- Render에서는 `deploy/demo_entry.py`가 지정된 호스트에서 시연 토큰을 별도 백엔드로 전송합니다. 실측 로그인에는 등록된 계정 ID와 기존 비밀번호를 사용합니다.
 - 역할별 매핑: 어르신→`elder2`, 보호자→`guardian1`, 담당 복지사→`worker1`, 시연 관리자→`admin1`. 실제 계정과 역할별 API 권한은 그대로 유지됩니다.
 - 기존 시연 계정 아이디(`worker1`, `guardian1~3`, `elder1~2`, `admin1`)와 `DEMO_PASSWORD`를 이용한 직접 로그인도 계속 동작합니다.
 - 로컬 시연에서 통합 로그인을 사용하려면 `v3_runtime/env.sh`를 만들고 `./v3_runtime/start_v3_env.sh`로 실행합니다.

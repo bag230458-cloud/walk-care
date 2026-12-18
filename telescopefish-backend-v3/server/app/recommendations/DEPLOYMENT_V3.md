@@ -22,8 +22,8 @@
 
 ### 웹
 - `V3_WEB_HOST`, `V3_WEB_PORT`, `V3_BACKEND_URL`, `apiBase`
-- 시연 통합 로그인: 로컬은 `LOCAL_UNIFIED_LOGIN=1`(localhost Host에서만 `admin`/`admin` 허용), 공개 배포는 `UNIFIED_DEMO_LOGIN=1` + 강한 `UNIFIED_DEMO_PASSWORD`(미설정 시 `DEMO_PASSWORD`). `UNIFIED_DEMO_LOGIN=0` 또는 미설정이면 공개 통합 로그인이 비활성화된다.
-- **주의**: `web_v3/js/config.js`에는 비밀번호가 없으며 계정 목록만 있다. 공개 배포에서도 `admin`/`admin`은 거부되고, 시연 통합 로그인은 환경변수로 설정한 강한 공통 비밀번호를 입력한 참여자만 사용할 수 있다.
+- [효자신](https://hyojasin.onrender.com/)에서 역할을 고르고 아이디와 비밀번호에 각각 `admin`을 입력하면 별도 시연 환경에 접속합니다. 시연 계정의 사용 기한은 없지만 세션이 끝나면 다시 로그인해야 합니다.
+- 시연 기록은 다른 방문자에게도 보입니다. 개인 정보는 입력하지 마세요. 실제 슬리퍼 수신 내역은 실측 계정으로 로그인해 확인합니다. Render에서는 `deploy/demo_entry.py`가 지정된 호스트에서 시연 토큰을 별도 백엔드로 전송합니다. 실측 로그인에는 등록된 계정 ID와 기존 비밀번호를 사용합니다.
 
 ## 3. DB 연결·권한
 

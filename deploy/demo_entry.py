@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
-"""임시 시연용 웹 엔트리포인트.
+"""시연용 웹 엔트리포인트.
 
 - 기존 `v3_web_server.V3WebHandler`/`V3WebServer`를 그대로 상속해 실행한다.
-- Render의 `hyojasin.onrender.com` Host에서만, 2026-12-18T22:54:00Z 만료 전까지
-  역할 선택 + `admin/admin` 로그인을 별도 스키마(`care_demo_1219`)를 쓰는
-  합성 데이터 FastAPI 백엔드(127.0.0.1:8112)로만 라우팅한다.
+- Render의 `hyojasin.onrender.com` Host에서만 역할 선택 + `admin/admin` 로그인을
+  별도 스키마(`care_demo_1219`)를 쓰는 합성 데이터 FastAPI 백엔드(127.0.0.1:8112)로만
+  라우팅한다. 시연 로그인에는 만료 시각이 없고 세션 토큰 만료는 기존 정책을 유지한다.
 - 일반 로그인과 실기기 요청은 기존 백엔드로 그대로 전달한다.
-- 시연 토큰은 `demo:` 접두사로 표시하며, 이 표시가 있는 요청만 (만료 전까지)
-  시연 백엔드로 전달한다. 만료 후에는 기존 시연 세션도 차단한다.
+- 시연 토큰은 `demo:` 접두사로 표시하며, 이 표시가 있는 요청만 시연 백엔드로 전달한다.
+  시연 토큰 경로에서는 실제 위치 업로드·위치 동의 변경·실센서 전송을 차단한다.
 - 비밀값(DB URL, 생성한 키/비밀번호)은 로그로 출력하지 않는다.
 """
 from __future__ import annotations
 
 import argparse
-import hmac
 import json
 import os
+import posixpath
 import re
 import secrets
 import subprocess
@@ -26,7 +26,7 @@ import urllib.request
 from collections.abc import Mapping
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 SERVER_DIR = ROOT / "telescopefish-backend-v3" / "server"
@@ -36,7 +36,6 @@ if str(ROOT) not in sys.path:
 import v3_web_server as web  # noqa: E402
 
 DEMO_HOST = "hyojasin.onrender.com"
-DEMO_EXPIRES_AT = datetime(2026, 12, 18, 22, 54, 0, tzinfo=timezone.utc)
 DEMO_SCHEMA = "care_demo_1219"
 DEMO_BACKEND_HOST = "127.0.0.1"
 DEMO_BACKEND_PORT = 8112
@@ -59,6 +58,8 @@ _DISABLED_DEMO_ENV_KEYS = (
     "LOCAL_UNIFIED_LOGIN",
 )
 _BEARER_RE = re.compile(r"^Bearer\s+(\S+)$", re.IGNORECASE)
+_DEMO_LOCATION_RE = re.compile(r"^/api/v1/elders/\d+/location$")
+_DEMO_CONSENT_RE = re.compile(r"^/api/v1/elders/\d+/location-consent$")
 
 
 def _utcnow() -> datetime:
@@ -81,12 +82,8 @@ def demo_gate_allowed(
     environ: Mapping[str, str] | None = None,
     now: datetime | None = None,
 ) -> bool:
-    """Render 환경 + 지정 Host + 절대 만료 전일 때만 시연 라우팅을 허용한다."""
-    moment = _utcnow() if now is None else now
-    if moment.tzinfo is None:
-        moment = moment.replace(tzinfo=timezone.utc)
-    if moment >= DEMO_EXPIRES_AT:
-        return False
+    """Render 환경 + 지정 Host일 때만 시연 라우팅을 허용한다(만료 없음)."""
+    del now  # 기존 호출 호환용이며 만료 조건은 없다.
     if web._host_name(host) != DEMO_HOST:
         return False
     env = os.environ if environ is None else environ
@@ -96,26 +93,72 @@ def demo_gate_allowed(
     return _is_render_environment(env)
 
 
-def demo_login_role(body: bytes | None) -> str | None:
-    """`admin/admin` + 유효한 역할의 통합 로그인 본문이면 역할을 반환한다."""
+def _login_payload(body: bytes | None) -> dict | None:
     if not body:
         return None
     try:
         data = json.loads(body.decode("utf-8"))
     except (UnicodeDecodeError, json.JSONDecodeError):
         return None
-    if not isinstance(data, dict):
+    return data if isinstance(data, dict) else None
+
+
+def _is_admin_alias(body: bytes | None) -> bool:
+    data = _login_payload(body)
+    return data is not None and isinstance(data.get("username"), str) and data.get("username") == "admin"
+
+
+def _has_admin_password(body: bytes | None) -> bool:
+    data = _login_payload(body)
+    password = data.get("password") if data is not None else None
+    return isinstance(password, str) and web._safe_equals(password, "admin")
+
+
+def demo_login_role(body: bytes | None) -> str | None:
+    """`admin/admin` + 유효한 역할의 통합 로그인 본문이면 역할을 반환한다."""
+    data = _login_payload(body)
+    if data is None:
         return None
     username = data.get("username")
     password = data.get("password")
     role = data.get("role")
     if not isinstance(username, str) or not isinstance(password, str) or not isinstance(role, str):
         return None
-    if not (hmac.compare_digest(username, "admin") and hmac.compare_digest(password, "admin")):
+    if not (web._safe_equals(username, "admin") and web._safe_equals(password, "admin")):
         return None
     if role not in DEMO_ROLE_ACCOUNTS:
         return None
     return role
+
+
+def _normalize_request_path(path: str) -> str:
+    raw = path
+    if raw.startswith(("http://", "https://")):
+        raw = urlparse(raw).path
+    else:
+        raw = raw.split("?", 1)[0].split("#", 1)[0]
+    for _ in range(5):
+        decoded = unquote(raw)
+        if decoded == raw:
+            break
+        raw = decoded
+    raw = re.sub(r"/+", "/", raw.replace("\\", "/"))
+    normalized = posixpath.normpath(raw) if raw else "/"
+    if normalized == ".":
+        normalized = "/"
+    if not normalized.startswith("/"):
+        normalized = "/" + normalized
+    return normalized.rstrip("/") or "/"
+
+
+def _is_demo_write_blocked(method: str, path: str) -> bool:
+    """시연 토큰으로 실제 위치·동의·실센서 쓰기 요청을 보내지 못하게 막는다."""
+    normalized = _normalize_request_path(path)
+    if normalized == "/api/v1/ingest/batch":
+        return True
+    if method.upper() == "POST" and _DEMO_LOCATION_RE.fullmatch(normalized):
+        return True
+    return method.upper() == "PUT" and bool(_DEMO_CONSENT_RE.fullmatch(normalized))
 
 
 def build_demo_env(
@@ -323,7 +366,7 @@ class DemoV3WebHandler(web.V3WebHandler):
             self._json_error(413, "VALIDATION", "요청 본문이 너무 큽니다.")
             return
         body = self.rfile.read(length) if length else None
-        path = urlparse(self.path).path
+        path = _normalize_request_path(self.path)
         host = self.headers.get("Host") or ""
         gate = demo_gate_allowed(host, os.environ)
         authorization = self.headers.get("Authorization")
@@ -333,15 +376,27 @@ class DemoV3WebHandler(web.V3WebHandler):
             if role is not None and gate:
                 self._proxy_demo_login(role)
                 return
+            # Render/비로컬 호스트의 admin 별칭은 시연 전용이며 운영 로그인으로 넘기지 않는다.
+            if _is_admin_alias(body) and (_is_render_environment(os.environ) or not web._is_local_host(host)):
+                if not gate:
+                    self._json_error(403, "FORBIDDEN", "시연 로그인은 지정된 Render 호스트에서만 사용할 수 있습니다.")
+                elif role is None and _has_admin_password(body):
+                    self._json_error(400, "VALIDATION", "시연 로그인에는 올바른 역할이 필요합니다.")
+                else:
+                    self._json_error(401, "UNAUTHORIZED", "아이디 또는 비밀번호가 올바르지 않습니다.")
+                return
 
         token = _authorization_token(authorization)
         if token is not None and token.startswith(DEMO_TOKEN_PREFIX):
             if not gate:
-                self._json_error(401, "UNAUTHORIZED", "시연 로그인이 만료되었습니다.")
+                self._json_error(401, "UNAUTHORIZED", "시연 로그인을 사용할 수 없습니다.")
                 return
             raw_token = token[len(DEMO_TOKEN_PREFIX):]
             if not raw_token:
                 self._json_error(401, "UNAUTHORIZED", "인증 토큰이 유효하지 않습니다.")
+                return
+            if _is_demo_write_blocked(method, path):
+                self._json_error(403, "FORBIDDEN", "시연 모드에서는 위치 전송·동의 변경·실센서 전송을 사용할 수 없습니다.")
                 return
             result = self._forward(
                 DEMO_BACKEND_URL,
@@ -358,10 +413,11 @@ class DemoV3WebHandler(web.V3WebHandler):
 
         # 일반 로그인/일반 토큰/실기기 요청은 기존 서버 동작을 유지한다.
         if method == "POST" and path == "/api/v1/auth/login":
-            body, demo_error = self._unified_login_rewrite(body)
-            if demo_error:
-                self._json_error(503, "DEMO_LOGIN_UNAVAILABLE", demo_error)
-                return
+            if not _is_render_environment(os.environ):
+                body, demo_error = self._unified_login_rewrite(body)
+                if demo_error:
+                    self._json_error(503, "DEMO_LOGIN_UNAVAILABLE", demo_error)
+                    return
         device_key = None
         if method == "POST" and path == "/api/v1/ingest/batch":
             device_key = self.headers.get("X-Device-Key")
@@ -386,7 +442,7 @@ class DemoV3WebServer(web.V3WebServer):
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="효자신 v3 임시 시연 엔트리포인트")
+    parser = argparse.ArgumentParser(description="효자신 v3 시연 엔트리포인트")
     parser.add_argument("--host", default=os.environ.get("V3_WEB_HOST", "127.0.0.1"))
     parser.add_argument("--port", type=int, default=int(os.environ.get("V3_WEB_PORT", "8100")))
     parser.add_argument("--backend", default=web.BACKEND_URL)
@@ -394,14 +450,14 @@ def main(argv: list[str] | None = None) -> int:
     web.BACKEND_URL = args.backend.rstrip("/")
 
     runtime: DemoRuntime | None = None
-    if _is_render_environment(os.environ) and _utcnow() < DEMO_EXPIRES_AT:
+    if _is_render_environment(os.environ):
         runtime = DemoRuntime(os.environ)
         runtime.start()
 
     server = DemoV3WebServer((args.host, args.port), DemoV3WebHandler, demo_runtime=runtime)
     print(
         f"Hyojasin v3 demo entry: http://{args.host}:{args.port}  "
-        f"(main /api/* -> {web.BACKEND_URL}, demo expires {DEMO_EXPIRES_AT.isoformat()})",
+        f"(main /api/* -> {web.BACKEND_URL}, demo login enabled)",
         flush=True,
     )
     try:
