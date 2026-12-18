@@ -25,6 +25,7 @@ if str(SERVER_DIR) not in sys.path:
     sys.path.insert(0, str(SERVER_DIR))
 
 from app.agent import service as agent_service  # noqa: E402
+from app.core.db_url import DbUrlError, validate_postgres_url  # noqa: E402
 from app.analysis import service as analysis_service  # noqa: E402
 from app.core.time import iso, now_kst  # noqa: E402
 
@@ -202,7 +203,7 @@ def seed_demo(conn) -> dict:
     }
 
 
-def main() -> int:
+def _run_main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--schema", default=os.environ.get("CARE_APP_SCHEMA", "care_app"))
     args = parser.parse_args()
@@ -215,6 +216,26 @@ def main() -> int:
         conn.commit()
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0
+
+
+def main() -> int:
+    try:
+        validate_postgres_url(os.environ.get("DATABASE_URL", ""), "DATABASE_URL")
+    except DbUrlError as exc:
+        print(f"seed configuration error: {exc}", file=sys.stderr)
+        return 2
+    try:
+        return _run_main()
+    except DbUrlError as exc:
+        print(f"seed configuration error: {exc}", file=sys.stderr)
+        return 2
+    except Exception as exc:  # noqa: BLE001 - never print connection exception text or traceback
+        print(
+            f"seed failed: {type(exc).__name__} "
+            "(database connection or seed error; check DATABASE_URL and database availability)",
+            file=sys.stderr,
+        )
+        return 1
 
 
 if __name__ == "__main__":

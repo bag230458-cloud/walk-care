@@ -9,6 +9,7 @@ from psycopg.types.json import Jsonb
 from app.core.auth import hash_device_key, hash_password, verify_password
 from app.core.config import ConfigError
 from app.core.db import tx
+from app.core.db_url import DbUrlError, validate_postgres_url
 from app.core.time import now_kst
 
 # (role, username, display_name)
@@ -193,13 +194,22 @@ def seed(conn: Any, *, demo_password: str | None = None, device_keys: str | None
 
 def main(argv: Iterable[str] | None = None) -> int:
     try:
+        validate_postgres_url(os.environ.get("DATABASE_URL", ""), "DATABASE_URL")
+    except DbUrlError as exc:
+        print(f"seed configuration error: {exc}", file=sys.stderr)
+        return 2
+    try:
         with tx() as conn:
             seed(conn)
     except ConfigError as exc:
         print(f"seed configuration error: {exc}", file=sys.stderr)
         return 2
-    except Exception as exc:  # noqa: BLE001 - CLI reports class only, never connection values
-        print(f"seed failed: {type(exc).__name__}: {exc}", file=sys.stderr)
+    except Exception as exc:  # noqa: BLE001 - CLI reports class only, never connection values or traceback
+        print(
+            f"seed failed: {type(exc).__name__} "
+            "(database connection or seed error; check DATABASE_URL and database availability)",
+            file=sys.stderr,
+        )
         return 1
     print("seed complete")
     return 0

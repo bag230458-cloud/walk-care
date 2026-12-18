@@ -16,6 +16,8 @@ from pathlib import Path
 import psycopg
 from psycopg import sql
 
+from app.core.db_url import DbUrlError, validate_postgres_url
+
 DEFAULT_SCHEMA = "care_app"
 DEFAULT_MIGRATIONS_DIR = Path(__file__).resolve().parents[2] / "migrations"
 ADVISORY_LOCK_NAMESPACE = 20261219
@@ -114,6 +116,7 @@ def migrate(
     schema_migrations. A changed checksum aborts before any pending version runs.
     """
     validate_schema_name(schema)
+    database_url = validate_postgres_url(database_url, "DATABASE_URL")
     files = discover_migrations(migrations_dir)
     checksums = {path.name: migration_checksum(path) for path in files}
 
@@ -200,9 +203,20 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--migrations-dir", type=Path, default=DEFAULT_MIGRATIONS_DIR)
     args = parser.parse_args(argv)
 
-    database_url = os.environ.get("MIGRATION_DATABASE_URL") or os.environ.get("DATABASE_URL")
-    if not database_url:
-        print("MIGRATION_DATABASE_URL or DATABASE_URL is required", file=sys.stderr)
+    migration_raw = os.environ.get("MIGRATION_DATABASE_URL", "")
+    if migration_raw and migration_raw.strip():
+        var_name = "MIGRATION_DATABASE_URL"
+        raw_url = migration_raw
+    else:
+        var_name = "DATABASE_URL"
+        raw_url = os.environ.get("DATABASE_URL", "")
+    if not raw_url:
+        print(f"{var_name} is required: set a full PostgreSQL URI", file=sys.stderr)
+        return 2
+    try:
+        database_url = validate_postgres_url(raw_url, var_name)
+    except DbUrlError as exc:
+        print(f"migration configuration error: {exc}", file=sys.stderr)
         return 2
     try:
         applied = migrate(
@@ -210,8 +224,18 @@ def main(argv: list[str] | None = None) -> int:
             schema=args.schema,
             migrations_dir=args.migrations_dir,
         )
-    except Exception as exc:  # noqa: BLE001 - CLI reports class and message, never the URL
+    except DbUrlError as exc:
+        print(f"migration configuration error: {exc}", file=sys.stderr)
+        return 2
+    except (MigrationError, SchemaNameError) as exc:
         print(f"migration failed: {type(exc).__name__}: {exc}", file=sys.stderr)
+        return 1
+    except Exception as exc:  # noqa: BLE001 - never print connection exception text or traceback
+        print(
+            f"migration failed: {type(exc).__name__} "
+            "(database connection or SQL error; check MIGRATION_DATABASE_URL/DATABASE_URL and database availability)",
+            file=sys.stderr,
+        )
         return 1
     print(f"applied={len(applied)} versions={','.join(applied) if applied else 'none'}")
     return 0

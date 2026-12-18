@@ -4,6 +4,8 @@ import os
 import re
 from dataclasses import dataclass
 
+from app.core.db_url import DbUrlError, validate_postgres_url
+
 _SCHEMA_RE = re.compile(r"^[a-z_][a-z0-9_]{0,62}$")
 
 
@@ -43,8 +45,13 @@ def get_settings() -> Settings:
     if not _SCHEMA_RE.fullmatch(schema):
         raise ConfigError("CARE_APP_SCHEMA 값이 올바르지 않습니다")
 
+    try:
+        database_url = validate_postgres_url(required["DATABASE_URL"], "DATABASE_URL")
+    except DbUrlError as exc:
+        raise ConfigError(str(exc)) from exc
+
     return Settings(
-        database_url=required["DATABASE_URL"],
+        database_url=database_url,
         secret_key=required["SECRET_KEY"],
         demo_password=required["DEMO_PASSWORD"],
         device_keys=os.environ.get("DEVICE_KEYS", ""),

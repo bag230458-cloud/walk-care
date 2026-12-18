@@ -11,6 +11,9 @@ PUBLIC_PORT="${PORT:-8100}"
 BACKEND_PORT="${BACKEND_PORT:-8101}"
 SCHEMA="${CARE_APP_SCHEMA:-care_app}"
 
+echo "[render] validate database environment"
+"$PYTHON_BIN" "$ROOT/deploy/check_db_env.py"
+
 echo "[render] migrate schema=$SCHEMA"
 (cd "$ROOT/telescopefish-backend-v3/server" && "$PYTHON_BIN" -m app.core.migrate --schema "$SCHEMA")
 

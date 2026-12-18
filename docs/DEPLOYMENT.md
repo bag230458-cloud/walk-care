@@ -38,7 +38,10 @@
    - `OPENROUTER_API_KEY`, `AGENT_MODEL`(선택): 없으면 규칙 기반 추천으로 동작합니다.
    - `REFRESH_PUBLIC_DATA`: 기본 `0`. 배포 후 실공공데이터 캐시를 갱신하려면 `1`로 두고 재배포하거나 Render Shell에서 갱신합니다.
    - `CARE_APP_SCHEMA=care_app`, `V3_LEGACY_MODEL_DIR=/opt/render/project/src/ml`은 `render.yaml`에 기본값이 있습니다.
-3. 배포 로그에서 `[render] migrate`, `[render] seed initial data`, `[render] start backend`, `[render] start public web proxy`가 순서대로 성공하고 `GET /api/v1/health`가 `{"ok":true,"db":true}`인지 확인합니다.
+3. 배포 로그에서 `[render] validate database environment`, `[render] migrate`, `[render] seed initial data`, `[render] start backend`, `[render] start public web proxy`가 순서대로 성공하고 `GET /api/v1/health`가 `{"ok":true,"db":true}`인지 확인합니다.
+   - `deploy/start_render.sh`는 마이그레이션 전에 `deploy/check_db_env.py`로 `DATABASE_URL`과 `MIGRATION_DATABASE_URL`이 **전체 PostgreSQL URI**(`postgresql://...`)이고 미치환 자리표시자(`[YOUR-DATABASE-PASSWORD]`, `<project-ref>` 등)가 없는지 검사합니다. 잘못된 경우 변수 이름과 안전한 안내만 출력하고 즉시 종료합니다.
+   - 마이그레이션 CLI(`app.core.migrate`)와 시드(`app.seed`, `deploy/seed_render.py`, `tools/seed_virtual_demo.py`)는 DB 접속 예외 원문·traceback·비밀값을 출력하지 않고 예외 클래스와 안전한 안내만 출력합니다.
+   - 회귀시험: `telescopefish-backend-v3/server/.venv/bin/python -m unittest deploy/test_db_env_safety.py -v` (가짜 값만 사용, 16 tests).
 4. 배포 주소 예: `https://<service-name>.onrender.com/` — 첫 화면은 `web_v3/index.html`이어야 합니다. (과거 `web/`·`static/`이 아닙니다.)
 5. Render Shell에서 필요 시 초기 데이터를 다시 확인:
    ```bash

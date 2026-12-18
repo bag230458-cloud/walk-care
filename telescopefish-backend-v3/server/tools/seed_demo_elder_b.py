@@ -18,6 +18,7 @@ from psycopg.types.json import Jsonb
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1]))
 
 from app.agent import service as agent_service  # noqa: E402
+from app.core.db_url import DbUrlError, validate_postgres_url  # noqa: E402
 from app.core.time import now_kst  # noqa: E402
 from app.recommendations import service as recommendation_service  # noqa: E402
 
@@ -27,7 +28,7 @@ NOTE = "평소 4,000걸음·최근 1,900/1,850걸음 수동 예시 입력(자동
 REVIEWABLE_IDS = ("WLF00001155", "WLF00006237", "WLF00005567")
 
 
-def main() -> int:
+def _run_main() -> int:
     url = os.environ.get("DATABASE_URL", "")
     schema = os.environ.get("CARE_APP_SCHEMA", "care_app")
     if not url:
@@ -140,6 +141,26 @@ def main() -> int:
             "llm": run["llm"],
         }, ensure_ascii=False, indent=2))
         return 0
+
+
+def main() -> int:
+    try:
+        validate_postgres_url(os.environ.get("DATABASE_URL", ""), "DATABASE_URL")
+    except DbUrlError as exc:
+        print(f"seed configuration error: {exc}", file=sys.stderr)
+        return 2
+    try:
+        return _run_main()
+    except DbUrlError as exc:
+        print(f"seed configuration error: {exc}", file=sys.stderr)
+        return 2
+    except Exception as exc:  # noqa: BLE001 - never print connection exception text or traceback
+        print(
+            f"seed failed: {type(exc).__name__} "
+            "(database connection or seed error; check DATABASE_URL and database availability)",
+            file=sys.stderr,
+        )
+        return 1
 
 
 if __name__ == "__main__":
