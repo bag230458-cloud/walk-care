@@ -46,7 +46,7 @@ for _ in $(seq 1 60); do
 done
 
 echo "[render] start public web proxy on 0.0.0.0:$PUBLIC_PORT"
-"$PYTHON_BIN" "$ROOT/v3_web_server.py" --host 0.0.0.0 --port "$PUBLIC_PORT" --backend "http://127.0.0.1:$BACKEND_PORT" &
+"$PYTHON_BIN" "$ROOT/deploy/demo_entry.py" --host 0.0.0.0 --port "$PUBLIC_PORT" --backend "http://127.0.0.1:$BACKEND_PORT" &
 WEB_PID=$!
 trap 'kill "$WEB_PID" "$BACKEND_PID" 2>/dev/null || true; wait "$WEB_PID" 2>/dev/null || true; wait "$BACKEND_PID" 2>/dev/null || true' EXIT TERM INT
 wait "$WEB_PID"

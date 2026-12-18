@@ -1,4 +1,4 @@
-/* 효자신 v3 연동 웹 — 로그인 (실서버 /auth/login + 로컬 시연 전용 통합/빠른 로그인) */
+/* 효자신 v3 연동 웹 — 로그인 (실서버 /auth/login + 시연 통합/로컬 빠른 로그인) */
 (function () {
   "use strict";
   const HY = window.HY;
@@ -10,8 +10,8 @@
     { key: "worker", label: "담당 복지사", desc: "대상자·지역 위험도·AI 추천 검토를 확인해요", icon: "shield" },
     { key: "admin", label: "시연 관리자", desc: "시연 초기화·기기 관리용 대상자 조회", icon: "sliders" },
   ];
-  // 로컬 시연 전용 통합 로그인(admin/admin + 선택한 역할) → 역할별 대표 시연 계정
-  const LOCAL_ROLE_ACCOUNTS = { elder: "elder2", guardian: "guardian1", worker: "worker1", admin: "admin1" };
+  // 시연 통합 로그인(아이디 admin + 선택한 역할) → 역할별 대표 시연 계정
+  const ROLE_ACCOUNTS = { elder: "elder2", guardian: "guardian1", worker: "worker1", admin: "admin1" };
   const isLocalDemo = ["127.0.0.1", "localhost", "::1"].includes(location.hostname);
 
   HY.views.login = {
@@ -47,7 +47,7 @@
                 <span class="badge badge-demo">로컬 시연 전용</span>
               </div>
               <div class="demo-account-list" id="demo-account-list"></div>
-              <p class="login-hint">${isLocalDemo ? "로컬 시연: 위 역할을 고른 뒤 아이디 <code>admin</code> · 비밀번호 <code>admin</code>으로 로그인하거나, 아래 시연 계정을 누르면 바로 로그인돼요." : "시연 계정 비밀번호는 운영 환경에서 설정한 값을 입력해 주세요."}</p>
+              <p class="login-hint">${isLocalDemo ? "로컬 시연: 위 역할을 고른 뒤 아이디 <code>admin</code> · 비밀번호 <code>admin</code>으로 로그인하거나, 아래 시연 계정을 누르면 바로 로그인돼요." : "시연 참여자는 위 역할을 고른 뒤 아이디 <code>admin</code>과 시연용 공통 비밀번호로 로그인해 주세요. 일반 계정은 아이디·비밀번호로 직접 로그인할 수 있어요."}</p>
             </div>
 
             <form class="v3-login-form" id="v3-login-form" novalidate>
@@ -124,10 +124,10 @@
             let mappedUsername = sessionUsername || u;
             if (localQuick) {
               body = { username: u, local_demo: true };
-            } else if (isLocalDemo && u === "admin" && p === "admin") {
-              // 로컬 시연 전용: 선택한 역할의 대표 시연 계정으로 매핑 (프록시가 실제 자격증명으로 변환)
-              body = { username: "admin", password: "admin", role: activeRole };
-              mappedUsername = LOCAL_ROLE_ACCOUNTS[activeRole] || u;
+            } else if (u === "admin") {
+              // 시연 통합 로그인: 선택한 역할의 대표 시연 계정으로 매핑 (프록시가 실제 자격증명으로 변환)
+              body = { username: "admin", password: p, role: activeRole };
+              mappedUsername = ROLE_ACCOUNTS[activeRole] || u;
             } else {
               body = { username: u, password: p };
             }

@@ -12,12 +12,14 @@
 from __future__ import annotations
 
 import argparse
+import hmac
 import json
 import mimetypes
 import os
 import sys
 import urllib.error
 import urllib.request
+from collections.abc import Mapping
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse
@@ -26,10 +28,94 @@ BASE_DIR = Path(__file__).resolve().parent
 WEB_DIR = BASE_DIR / "web_v3"
 BACKEND_URL = os.environ.get("V3_BACKEND_URL", "http://127.0.0.1:8101").rstrip("/")
 MAX_PROXY_BODY = 2_000_000
-# 로컬 시연 전용 통합 로그인: admin/admin + 선택한 역할 → 역할별 대표 시연 계정으로 매핑한다.
-# LOCAL_UNIFIED_LOGIN=1이고 요청 Host가 localhost/127.0.0.1일 때만 동작한다. (Render 등 공개 배포에서는 비활성)
-LOCAL_ROLE_ACCOUNTS = {"elder": "elder2", "guardian": "guardian1", "worker": "worker1", "admin": "admin1"}
-LOCAL_DEMO_ACCOUNTS = {"elder1", "elder2", "guardian1", "guardian2", "guardian3", "worker1", "admin1"}
+# 시연 통합 로그인: 아이디 admin + 선택한 역할 → 역할별 대표 시연 계정으로 매핑한다.
+ROLE_ACCOUNTS = {"elder": "elder2", "guardian": "guardian1", "worker": "worker1", "admin": "admin1"}
+DEMO_ACCOUNTS = {"elder1", "elder2", "guardian1", "guardian2", "guardian3", "worker1", "admin1"}
+_LOCAL_HOSTS = {"127.0.0.1", "localhost", "::1"}
+_MIN_DEMO_PASSWORD_LEN = 12
+
+
+def _host_name(host_header: str) -> str:
+    raw = (host_header or "").strip().lower()
+    if raw.startswith("["):
+        end = raw.find("]")
+        return raw[1:end] if end != -1 else raw
+    return raw.split(":", 1)[0]
+
+
+def _is_local_host(host_header: str) -> bool:
+    return _host_name(host_header) in _LOCAL_HOSTS
+
+
+def _safe_equals(left: str, right: str) -> bool:
+    return hmac.compare_digest(left.encode("utf-8"), right.encode("utf-8"))
+
+
+def _demo_password_problem(password: str) -> str | None:
+    if len(password) < _MIN_DEMO_PASSWORD_LEN:
+        return f"시연용 공통 비밀번호는 {_MIN_DEMO_PASSWORD_LEN}자 이상이어야 합니다."
+    if password.strip().lower() in {"admin", "password", "123456789012"}:
+        return "시연용 공통 비밀번호가 너무 단순합니다."
+    return None
+
+
+def rewrite_unified_login(
+    body: bytes | None, host: str, environ: Mapping[str, str]
+) -> tuple[bytes | None, str | None]:
+    """Rewrite a demo unified-login request to the mapped account's real credentials.
+
+    - Local: LOCAL_UNIFIED_LOGIN=1 and localhost Host -> admin/admin accepted.
+    - Public/demo: UNIFIED_DEMO_LOGIN=1 -> admin + strong common password accepted.
+      The common password comes from UNIFIED_DEMO_PASSWORD, falling back to DEMO_PASSWORD.
+      admin/admin is never accepted in public mode.
+    Error messages contain only safe guidance, never supplied values or passwords.
+    """
+    if not body:
+        return body, None
+    local_enabled = environ.get("LOCAL_UNIFIED_LOGIN") == "1" and _is_local_host(host)
+    public_enabled = environ.get("UNIFIED_DEMO_LOGIN") == "1"
+    if not local_enabled and not public_enabled:
+        return body, None
+    try:
+        data = json.loads(body.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        return body, None
+    if not isinstance(data, dict):
+        return body, None
+    actual_password = environ.get("DEMO_PASSWORD", "")
+    username = data.get("username")
+    if local_enabled and data.get("local_demo") is True and isinstance(username, str) and username in DEMO_ACCOUNTS:
+        if not actual_password:
+            return body, "로컬 시연 로그인이 설정되지 않았습니다. DEMO_PASSWORD 환경변수를 확인해 주세요."
+        return json.dumps({"username": username, "password": actual_password}).encode("utf-8"), None
+    if username != "admin":
+        return body, None
+    role = data.get("role")
+    if not isinstance(role, str):
+        return body, None
+    mapped = ROLE_ACCOUNTS.get(role)
+    if not mapped:
+        return body, None
+    password = data.get("password")
+    if not isinstance(password, str):
+        return body, None
+    accepted = local_enabled and _safe_equals(password, "admin")
+    if not accepted and public_enabled:
+        common_password = environ.get("UNIFIED_DEMO_PASSWORD") or actual_password
+        if not common_password:
+            return body, "시연 로그인이 설정되지 않았습니다. Render 환경변수 UNIFIED_DEMO_PASSWORD 또는 DEMO_PASSWORD를 확인해 주세요."
+        problem = _demo_password_problem(common_password)
+        if problem:
+            return body, problem
+        if _safe_equals(password, "admin"):
+            return body, None
+        if _safe_equals(password, common_password):
+            accepted = True
+    if not accepted:
+        return body, None
+    if not actual_password:
+        return body, "시연 로그인이 설정되지 않았습니다. DEMO_PASSWORD 환경변수를 확인해 주세요."
+    return json.dumps({"username": mapped, "password": actual_password}).encode("utf-8"), None
 
 
 class V3WebHandler(BaseHTTPRequestHandler):
@@ -63,35 +149,9 @@ class V3WebHandler(BaseHTTPRequestHandler):
         self._send(status, payload, "application/json; charset=utf-8", {"Cache-Control": "no-store"})
 
     # -------------------------------------------------------------- proxying
-    def _local_login_rewrite(self, body: bytes | None) -> tuple[bytes | None, str | None]:
-        """로컬 시연 전용 통합/빠른 로그인 요청을 실제 시연 계정 자격증명으로 바꾼다."""
-        if os.environ.get("LOCAL_UNIFIED_LOGIN") != "1":
-            return body, None
-        host = (self.headers.get("Host") or "").split(":")[0].strip("[]").lower()
-        if host not in ("127.0.0.1", "localhost", "::1"):
-            return body, None
-        if not body:
-            return body, None
-        try:
-            data = json.loads(body.decode("utf-8"))
-        except (UnicodeDecodeError, json.JSONDecodeError):
-            return body, None
-        if not isinstance(data, dict):
-            return body, None
-        wants_local = data.get("local_demo") is True or (data.get("username") == "admin" and data.get("password") == "admin")
-        if not wants_local:
-            return body, None
-        demo_password = os.environ.get("DEMO_PASSWORD", "")
-        if not demo_password:
-            return body, "로컬 시연 로그인이 설정되지 않았습니다. v3_runtime/env.sh의 DEMO_PASSWORD를 확인해 주세요."
-        mapped = None
-        if data.get("local_demo") is True and data.get("username") in LOCAL_DEMO_ACCOUNTS:
-            mapped = data.get("username")
-        elif data.get("username") == "admin" and data.get("password") == "admin":
-            mapped = LOCAL_ROLE_ACCOUNTS.get(data.get("role"))
-        if not mapped:
-            return body, None
-        return json.dumps({"username": mapped, "password": demo_password}).encode("utf-8"), None
+    def _unified_login_rewrite(self, body: bytes | None) -> tuple[bytes | None, str | None]:
+        """시연 통합/빠른 로그인 요청을 실제 시연 계정 자격증명으로 바꾼다."""
+        return rewrite_unified_login(body, self.headers.get("Host") or "", os.environ)
 
     def _proxy(self, method: str) -> None:
         length_raw = self.headers.get("Content-Length", "0") or "0"
@@ -105,9 +165,9 @@ class V3WebHandler(BaseHTTPRequestHandler):
             return
         body = self.rfile.read(length) if length else None
         if method == "POST" and urlparse(self.path).path == "/api/v1/auth/login":
-            body, local_error = self._local_login_rewrite(body)
-            if local_error:
-                self._json_error(503, "LOCAL_LOGIN_UNAVAILABLE", local_error)
+            body, demo_error = self._unified_login_rewrite(body)
+            if demo_error:
+                self._json_error(503, "DEMO_LOGIN_UNAVAILABLE", demo_error)
                 return
         target = BACKEND_URL + self.path
         request = urllib.request.Request(target, data=body, method=method)
