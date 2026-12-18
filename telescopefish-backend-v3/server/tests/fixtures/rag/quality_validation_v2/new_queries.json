@@ -1,0 +1,53 @@
+{
+  "note": "기존 expected_queries.json과 별개의 추가 검색 질의 fixture. 정답은 공공데이터 원문 서비스명 기준으로 사전 고정했다.",
+  "queries": [
+    {
+      "name": "기초연금",
+      "query": "기초연금 노인 소득 지원",
+      "expected": {
+        "service_id": "WLF00001164",
+        "section": "summary"
+      }
+    },
+    {
+      "name": "에너지바우처",
+      "query": "에너지바우처 냉난방비",
+      "expected": {
+        "service_id": "WLF00000072",
+        "section": "summary"
+      }
+    },
+    {
+      "name": "독거노인 응급안전",
+      "query": "독거노인 응급안전 안심 장비",
+      "expected": {
+        "service_id": "WLF00001093",
+        "section": "summary"
+      }
+    },
+    {
+      "name": "안부살핌 우편",
+      "query": "안부살핌 우편 사회적 고립",
+      "expected": {
+        "service_id": "WLF00006237",
+        "section": "summary"
+      }
+    },
+    {
+      "name": "노인일자리",
+      "query": "노인일자리 및 사회활동 지원사업",
+      "expected": {
+        "service_id": "WLF00001155",
+        "section": "summary"
+      }
+    },
+    {
+      "name": "재가급여",
+      "query": "재가급여 방문 돌봄 장기요양",
+      "expected": {
+        "service_id": "WLF00003248",
+        "section": "summary"
+      }
+    }
+  ]
+}

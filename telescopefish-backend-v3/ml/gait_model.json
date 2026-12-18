@@ -1,0 +1,75 @@
+{
+ "version": "gait-lr-1",
+ "features": [
+  "stride_s",
+  "stance_pct",
+  "stride_cv_pct",
+  "stance_cv_pct",
+  "stance_diff_pct",
+  "stride_diff_pct",
+  "heel_to_ball_pct"
+ ],
+ "hz": 50,
+ "window_s": 30,
+ "fill": [
+  1.0921,
+  63.0482,
+  3.6433,
+  4.0218,
+  2.0494,
+  0.3503,
+  11.3978
+ ],
+ "mean": [
+  1.1128,
+  63.6189,
+  3.7226,
+  4.0648,
+  2.8279,
+  0.4471,
+  13.1586
+ ],
+ "scale": [
+  0.1199,
+  2.9199,
+  1.0934,
+  1.0746,
+  2.7557,
+  0.4065,
+  6.1666
+ ],
+ "coef": [
+  0.6032,
+  1.1139,
+  0.0402,
+  0.0829,
+  -0.3982,
+  0.193,
+  0.0192
+ ],
+ "intercept": -0.0964,
+ "threshold": 0.435,
+ "trained_on": {
+  "dataset": "PhysioNet gaitpdb 1.0.0",
+  "people": 152,
+  "positive": 38,
+  "windows": 427,
+  "label": "TUG 12초 이상"
+ },
+ "evaluation": {
+  "auc": 0.765,
+  "ci95": [
+   0.675,
+   0.857
+  ],
+  "sensitivity": 0.745,
+  "specificity": 0.681,
+  "auc_age_only": 0.729,
+  "auc_with_age": 0.823
+ },
+ "leave_one_study_out_auc": {
+  "Ga": 0.761,
+  "Ju": 0.847,
+  "Si": 0.678
+ }
+}

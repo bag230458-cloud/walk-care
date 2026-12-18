@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>걸음으로 잇는 돌봄 아키텍처</title>
+<style>
+  body{margin:0 auto;max-width:1100px;padding:24px;background:var(--background,#fff);color:var(--foreground,#171717);font-family:var(--font-sans,system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif);font-size:13px;line-height:1.45}
+  .wrap{display:flex;flex-direction:column;gap:6px}
+  h1{font-size:16px;font-weight:600;margin:0}
+  .sub{color:var(--muted-foreground,#6b7280);margin:2px 0 8px}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:6px;font-size:12px;color:var(--muted-foreground,#6b7280)}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .dot{width:10px;height:10px;border-radius:3px;display:inline-block}
+  .band{border:1px solid var(--border,#e5e7eb);border-radius:var(--radius,10px);padding:12px;background:var(--card,#fff)}
+  .band-title{font-weight:600;font-size:12.5px;margin-bottom:8px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .band-title small{font-weight:400;color:var(--muted-foreground,#6b7280)}
+  .grid{display:grid;gap:8px}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+  .g4{grid-template-columns:repeat(auto-fit,minmax(165px,1fr))}
+  .g6{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+  .card{border:1px solid var(--border,#e5e7eb);border-left:4px solid var(--lane,#9ca3af);border-radius:8px;padding:8px 10px;background:color-mix(in srgb,var(--lane,#9ca3af) 7%,transparent)}
+  .card .name{font-weight:600;display:flex;justify-content:space-between;gap:6px;align-items:baseline}
+  .badge{font-size:11px;font-weight:600;color:var(--lane,#6b7280);white-space:nowrap}
+  .card ul{margin:4px 0 0;padding-left:16px}
+  .card li{margin:1px 0}
+  .note{color:var(--muted-foreground,#6b7280);font-size:12px}
+  .conn{text-align:center;color:var(--muted-foreground,#6b7280);font-size:12px;padding:2px 0}
+  .conn b{color:var(--foreground,#171717);font-weight:600}
+  .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:8px}
+  .l1{--lane:var(--chart-1,#2563eb)} .l2{--lane:var(--chart-2,#16a34a)} .l3{--lane:var(--chart-3,#d97706)} .l4{--lane:var(--chart-4,#9333ea)} .l0{--lane:#9ca3af}
+  .flowcol{display:flex;flex-direction:column;gap:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>걸음으로 잇는 돌봄: 모듈 아키텍처</h1>
+  <div class="sub">화면 3개가 Next.js 앱 서버 하나를 공유한다. 외부 API 키는 서버에만 두고, 무거운 데이터 준비는 Python으로 미리 끝낸다.</div>
+  <div class="legend">
+    <span><i class="dot l1" style="background:var(--lane)"></i>① 데이터·분석</span>
+    <span><i class="dot l2" style="background:var(--lane)"></i>② 복지사 웹·지도</span>
+    <span><i class="dot l3" style="background:var(--lane)"></i>③ PWA·센서·알림</span>
+    <span><i class="dot l4" style="background:var(--lane)"></i>④ 공공 API·에이전트·배포</span>
+    <span><i class="dot l0" style="background:var(--lane)"></i>공용 인프라·외부</span>
+  </div>
+
+  <div class="band">
+    <div class="band-title">클라이언트 <small>같은 Next.js 앱, 역할별 경로 · HTTPS 필수(센서 권한)</small></div>
+    <div class="grid g3">
+      <div class="card l3"><div class="name">어르신 PWA <span class="badge">③</span></div>
+        <ul><li>DeviceMotion 센서 권한, 걸음 검출</li><li>걷기/정지 판정 (브라우저 엣지 AI)</li><li>산책 세션 + Wake Lock, 안부 응답</li></ul>
+        <div class="note">Android만: BLE 인솔 연결(선택)</div></div>
+      <div class="card l3"><div class="name">보호자 PWA <span class="badge">③</span></div>
+        <ul><li>알림 동의, Web Push 수신</li><li>안부 확인 결과 입력</li><li>무응답이면 복지사에게 이관</li></ul>
+        <div class="note">문자·알림톡 실발송 없음(시연 분리)</div></div>
+      <div class="card l2"><div class="name">복지사 웹 <span class="badge">②</span></div>
+        <ul><li>대상자 목록(필요도순), 위험도 지도</li><li>보행 그래프, 압력 히트맵 재생</li><li>점수 근거·누락, 추천, 상담 보고서, 알림함</li></ul></div>
+    </div>
+  </div>
+
+  <div class="conn">↕ <b>REST API</b> · Realtime 구독 · Web Push</div>
+
+  <div class="band">
+    <div class="band-title">앱 서버 <small>Next.js API Routes on Vercel · 함수 최대 300초</small></div>
+    <div class="grid g4">
+      <div class="card l4"><div class="name">인증·역할 라우팅 <span class="badge">④</span></div>
+        <ul><li>시연 계정 3개(역할별)</li><li>역할별 최소 노출</li></ul></div>
+      <div class="card l3"><div class="name">센서 수집 API <span class="badge">③</span></div>
+        <ul><li>산책 세션 업로드</li><li>장치·일시·단위·수집 상태</li><li>실측/계산/재생 구분</li></ul></div>
+      <div class="card l1"><div class="name">판정·점수 엔진 <span class="badge">①</span></div>
+        <ul><li>기준선: 중앙값/MAD, CUSUM</li><li>4상태: 없음·급락·점진·안정</li><li>필요도 0~100 + 근거 JSON</li></ul></div>
+      <div class="card l3"><div class="name">케이스·알림 <span class="badge">③</span></div>
+        <ul><li>안부 확인 건 상태 흐름</li><li>무응답 타이머 → 이관</li><li>Realtime·Push 발행</li></ul></div>
+      <div class="card l1"><div class="name">재생 API <span class="badge">①</span></div>
+        <ul><li>인솔 히트맵 프레임 스트림</li><li>좌우 균형 지표</li><li>PMData 장기 시계열</li></ul></div>
+      <div class="card l4"><div class="name">AI 에이전트 <span class="badge">④</span></div>
+        <ul><li>지역 필터 + BM25·임베딩 검색</li><li>도구 호출, 인용 후검증</li><li>상담 보고서 초안</li></ul></div>
+      <div class="card l4"><div class="name">공공데이터 프록시 <span class="badge">④</span></div>
+        <ul><li>XML → JSON, 캐시</li><li>서비스키 보호</li><li>지역명 대응표, 특보 매핑</li></ul></div>
+      <div class="card l2"><div class="name">지도 데이터 <span class="badge">②</span></div>
+        <ul><li>시군구 위험도 집계</li><li>GeoJSON 단계구분도</li><li>급식소·경로당 마커</li></ul></div>
+    </div>
+  </div>
+
+  <div class="split">
+    <div class="flowcol">
+      <div class="conn">↕ <b>SQL</b> · 정적 파일 읽기</div>
+      <div class="band">
+        <div class="band-title">데이터 저장소</div>
+        <div class="grid g3">
+          <div class="card l0" style="grid-column:1/-1"><div class="name">Supabase Postgres</div>
+            <ul><li>사람·보호자·동의·기기 (합성 인물)</li><li>보행 기록·일 집계·기준선</li><li>점수·케이스·알림·상담</li><li>복지서비스 캐시·특보·가상 수혜 이력·크레딧</li></ul></div>
+          <div class="card l0"><div class="name">Supabase Auth·Realtime</div>
+            <ul><li>역할 로그인</li><li>보호자 응답 실시간 반영</li></ul></div>
+          <div class="card l0"><div class="name">정적 자산</div>
+            <ul><li>히트맵 프레임(Float32)</li><li>시군구 GeoJSON</li><li>복지 코퍼스 JSON</li></ul></div>
+        </div>
+      </div>
+      <div class="conn">↑ <b>18일 오전 사전 생성</b></div>
+      <div class="band">
+        <div class="band-title">사전 처리 <small>Python 스크립트 · 오프라인</small></div>
+        <div class="grid g3">
+          <div class="card l1"><div class="name">보행 데이터 <span class="badge">①</span></div>
+            <ul><li>인솔 CSV → 히트맵 프레임</li><li>PMData → 일 집계</li><li>MotionSense → 분류기 계수</li></ul></div>
+          <div class="card l4"><div class="name">공공 데이터 <span class="badge">④</span></div>
+            <ul><li>복지 API 전체 수집(하루 100건 한도 대비)</li><li>코퍼스 임베딩 계산</li><li>경계·시설 좌표 정리</li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="flowcol">
+      <div class="conn">→ <b>앱 서버에서만 호출</b> (키 비노출)</div>
+      <div class="band">
+        <div class="band-title">외부 서비스</div>
+        <div class="grid g3">
+          <div class="card l0"><div class="name">사보원 복지 API</div><div class="note">지자체·중앙부처 복지서비스 (XML)</div></div>
+          <div class="card l0"><div class="name">급식소·경로당</div><div class="note">표준데이터, 좌표 포함 (JSON)</div></div>
+          <div class="card l0"><div class="name">기상청 특보</div><div class="note">한파 3 · 폭염 12</div></div>
+          <div class="card l0"><div class="name">LLM API</div><div class="note">Claude Sonnet 5.5 (보고서 Opus 5.5)</div></div>
+          <div class="card l0"><div class="name">임베딩 API</div><div class="note">Upstage solar-embedding-2</div></div>
+          <div class="card l0"><div class="name">지도</div><div class="note">VWorld 타일 · Kakao Local</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

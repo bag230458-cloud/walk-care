@@ -1,0 +1,228 @@
+{
+  "method": "검증 데이터(3,697윈도우)에서 4개 모델(LR, XGBoost, 1D-CNN, CNN-LSTM) 확률의 soft voting 가중치를 0.1 단위 grid로 탐색. 테스트는 선택 후 보고만 하며 튜닝에 미사용. 임계값은 0.70과 비교용 0.50만 확인.",
+  "single_models": {
+    "lr": {
+      "validation_0_50": {
+        "threshold": 0.5,
+        "coverage": 1.0,
+        "hold_rate": 0.0,
+        "accuracy": 0.999729510413849,
+        "balanced_accuracy": 0.9998285910181693,
+        "macro_f1": 0.9995939733208512,
+        "errors_covered": 1
+      },
+      "validation_0_70": {
+        "threshold": 0.7,
+        "coverage": 0.9989180416553962,
+        "hold_rate": 0.001081958344603784,
+        "accuracy": 0.9997292174383969,
+        "balanced_accuracy": 0.9998284145504461,
+        "macro_f1": 0.9995934741426769,
+        "errors_covered": 1
+      },
+      "test_0_50": {
+        "threshold": 0.5,
+        "coverage": 1.0,
+        "hold_rate": 0.0,
+        "accuracy": 0.9989417989417989,
+        "balanced_accuracy": 0.9976190476190476,
+        "macro_f1": 0.9984667777509171,
+        "errors_covered": 5
+      },
+      "test_0_70": {
+        "threshold": 0.7,
+        "coverage": 0.9987301587301587,
+        "hold_rate": 0.0012698412698413097,
+        "accuracy": 0.9991523627887264,
+        "balanced_accuracy": 0.9980842911877394,
+        "macro_f1": 0.9987683462640881,
+        "errors_covered": 4
+      }
+    },
+    "xgb": {
+      "validation_0_50": {
+        "threshold": 0.5,
+        "coverage": 1.0,
+        "hold_rate": 0.0,
+        "accuracy": 0.9986475520692454,
+        "balanced_accuracy": 0.9986733384316517,
+        "macro_f1": 0.9979717689104707,
+        "errors_covered": 5
+      },
+      "validation_0_70": {
+        "threshold": 0.7,
+        "coverage": 0.999729510413849,
+        "hold_rate": 0.000270489586150946,
+        "accuracy": 0.9989177489177489,
+        "balanced_accuracy": 0.9993143640726774,
+        "macro_f1": 0.9983765370956442,
+        "errors_covered": 4
+      },
+      "test_0_50": {
+        "threshold": 0.5,
+        "coverage": 1.0,
+        "hold_rate": 0.0,
+        "accuracy": 0.9995767195767196,
+        "balanced_accuracy": 0.9990476190476191,
+        "macro_f1": 0.9993873381665113,
+        "errors_covered": 2
+      },
+      "test_0_70": {
+        "threshold": 0.7,
+        "coverage": 0.9991534391534391,
+        "hold_rate": 0.0008465608465608732,
+        "accuracy": 0.9995763609404787,
+        "balanced_accuracy": 0.9990439770554493,
+        "macro_f1": 0.99938551369025,
+        "errors_covered": 2
+      }
+    },
+    "cnn1d": {
+      "validation_0_50": {
+        "threshold": 0.5,
+        "coverage": 1.0,
+        "hold_rate": 0.0,
+        "accuracy": 0.9994590208276981,
+        "balanced_accuracy": 0.9996571820363387,
+        "macro_f1": 0.9991883273703827,
+        "errors_covered": 2
+      },
+      "validation_0_70": {
+        "threshold": 0.7,
+        "coverage": 0.9989180416553962,
+        "hold_rate": 0.001081958344603784,
+        "accuracy": 0.999458434876794,
+        "balanced_accuracy": 0.9996568291008923,
+        "macro_f1": 0.9991873300060736,
+        "errors_covered": 2
+      },
+      "test_0_50": {
+        "threshold": 0.5,
+        "coverage": 1.0,
+        "hold_rate": 0.0,
+        "accuracy": 0.9997883597883598,
+        "balanced_accuracy": 0.9995238095238095,
+        "macro_f1": 0.9996937733724638,
+        "errors_covered": 1
+      },
+      "test_0_70": {
+        "threshold": 0.7,
+        "coverage": 0.9989417989417989,
+        "hold_rate": 0.0010582010582010914,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "errors_covered": 0
+      }
+    },
+    "cnn_lstm": {
+      "validation_0_50": {
+        "threshold": 0.5,
+        "coverage": 1.0,
+        "hold_rate": 0.0,
+        "accuracy": 0.999729510413849,
+        "balanced_accuracy": 0.9998285910181693,
+        "macro_f1": 0.9995939733208512,
+        "errors_covered": 1
+      },
+      "validation_0_70": {
+        "threshold": 0.7,
+        "coverage": 0.999729510413849,
+        "hold_rate": 0.000270489586150946,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "errors_covered": 0
+      },
+      "test_0_50": {
+        "threshold": 0.5,
+        "coverage": 1.0,
+        "hold_rate": 0.0,
+        "accuracy": 0.9997883597883598,
+        "balanced_accuracy": 0.9995238095238095,
+        "macro_f1": 0.9996937733724638,
+        "errors_covered": 1
+      },
+      "test_0_70": {
+        "threshold": 0.7,
+        "coverage": 0.9993650793650793,
+        "hold_rate": 0.0006349206349206549,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "errors_covered": 0
+      }
+    }
+  },
+  "best_validation_ensemble": {
+    "weights": {
+      "lr": 0.0,
+      "xgb": 0.0,
+      "cnn1d": 0.1,
+      "cnn_lstm": 0.9
+    },
+    "validation_0_70": {
+      "threshold": 0.7,
+      "coverage": 0.999729510413849,
+      "hold_rate": 0.000270489586150946,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "errors_covered": 0
+    },
+    "validation_0_50": {
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "hold_rate": 0.0,
+      "accuracy": 0.999729510413849,
+      "balanced_accuracy": 0.9998285910181693,
+      "macro_f1": 0.9995939733208512,
+      "errors_covered": 1
+    },
+    "test_0_70": {
+      "threshold": 0.7,
+      "coverage": 0.9993650793650793,
+      "hold_rate": 0.0006349206349206549,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "errors_covered": 0
+    },
+    "test_0_50": {
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "hold_rate": 0.0,
+      "accuracy": 0.9997883597883598,
+      "balanced_accuracy": 0.9995238095238095,
+      "macro_f1": 0.9996937733724638,
+      "errors_covered": 1
+    }
+  },
+  "equal_weight_all4": {
+    "weights": {
+      "lr": 0.25,
+      "xgb": 0.25,
+      "cnn1d": 0.25,
+      "cnn_lstm": 0.25
+    },
+    "validation_0_70": {
+      "threshold": 0.7,
+      "coverage": 0.9989180416553962,
+      "hold_rate": 0.001081958344603784,
+      "accuracy": 0.9997292174383969,
+      "balanced_accuracy": 0.9998284145504461,
+      "macro_f1": 0.9995934741426769,
+      "errors_covered": 1
+    },
+    "test_0_70": {
+      "threshold": 0.7,
+      "coverage": 0.9991534391534391,
+      "hold_rate": 0.0008465608465608732,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "errors_covered": 0
+    }
+  },
+  "note": "검증 Macro F1이 단일 최고(CNN-LSTM/LR 0.999594)와 동률이거나 개선이 미미하면 앙상블을 최종 적용하지 않음."
+}

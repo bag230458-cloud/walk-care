@@ -1,0 +1,230 @@
+{
+  "schema_version": "balance_stability_feasibility_v1",
+  "generated_from": "ml/experiments/right_foot/outputs/actual_processed.npz",
+  "scope": "right_foot_actual_single_session_feasibility_review",
+  "n_samples": 3450,
+  "n_windows": 68,
+  "duration_sec": 68.98,
+  "data_limitations": [
+    "single_person_single_session",
+    "right_foot_only_no_left",
+    "no_gps",
+    "no_independent_contact_or_gait_labels",
+    "sensor_mount_axis_and_firmware_settings_unverified"
+  ],
+  "pressure_quality": {
+    "status": "verified_data_quality_only",
+    "n_samples": 3450,
+    "n_windows": 68,
+    "sampling_interval_sec": 0.02,
+    "sensors": {
+      "right_heel": {
+        "adc_min": 0.0,
+        "adc_max": 4095.0,
+        "adc_mean": 1976.1884057971015,
+        "adc_median": 9.0,
+        "saturation_4095_ratio": 0.4663768115942029,
+        "above_4000_ratio": 0.4681159420289855,
+        "non_saturated_samples": 1841,
+        "non_saturated_mean": 124.38620315046171,
+        "non_saturated_median": 4.0
+      },
+      "right_ball": {
+        "adc_min": 0.0,
+        "adc_max": 4095.0,
+        "adc_mean": 3822.464347826087,
+        "adc_median": 4095.0,
+        "saturation_4095_ratio": 0.7455072463768115,
+        "above_4000_ratio": 0.7544927536231885,
+        "non_saturated_samples": 878,
+        "non_saturated_mean": 3024.102505694761,
+        "non_saturated_median": 3420.0
+      }
+    },
+    "both_sensors_non_saturated_samples": 745,
+    "both_sensors_non_saturated_positive_sum_samples": 741,
+    "non_saturated_only_exploratory_ball_share": {
+      "mean": 0.9473189500689094,
+      "median": 0.9988425925925926,
+      "n": 741
+    },
+    "window_saturation": {
+      "heel_ratio": {
+        "mean": 0.4607352941176471,
+        "std": 0.31713940234387644,
+        "median": 0.365,
+        "p05": 0.09,
+        "p95": 1.0,
+        "min": 0.04,
+        "max": 1.0
+      },
+      "ball_ratio": {
+        "mean": 0.7426470588235295,
+        "std": 0.18755875665303348,
+        "median": 0.68,
+        "p05": 0.507,
+        "p95": 1.0,
+        "min": 0.44,
+        "max": 1.0
+      },
+      "windows_with_both_saturation_below_0_10": 0,
+      "windows_with_both_saturation_below_0_20": 0,
+      "windows_with_both_saturation_below_0_50": 3,
+      "windows_with_both_saturation_at_or_above_0_50": 25
+    },
+    "warning": "heel 46.64% and ball 74.55% of samples at FSR ADC 4095. Only 3/68 windows have both sensors below 50% saturation and 0/68 below 10%. Reliable heel/ball load distribution or heel-to-ball timing cannot be claimed from this file."
+  },
+  "rotation_exploratory": {
+    "status": "exploratory_right_foot_only",
+    "mount_axis_verified": false,
+    "raw_gyro_magnitude_rad_s": {
+      "mean": 0.7741379142830698,
+      "std": 1.1440514097455963,
+      "median": 0.1106733871387803,
+      "p05": 0.06234885910127821,
+      "p95": 3.2457972920440015,
+      "min": 0.029303604874566316,
+      "max": 7.284944644562429
+    },
+    "bias_corrected_gyro_magnitude_rad_s": {
+      "mean": 0.748714376229601,
+      "std": 1.1605547070315096,
+      "median": 0.07854029677323371,
+      "p05": 0.00655676038848841,
+      "p95": 3.228826995618227,
+      "min": 0.0004931528770495614,
+      "max": 7.283451060046207
+    },
+    "angular_acceleration_norm_rad_s2": {
+      "mean": 13.977545069526172,
+      "std": 30.246422811259535,
+      "median": 2.185520332864915,
+      "p05": 0.2025805733449957,
+      "p95": 58.10882009197384,
+      "min": 0.0326348557293094,
+      "max": 469.8812445710908
+    },
+    "window_gyro_magnitude_mean_rad_s": {
+      "mean": 0.7797433237458946,
+      "std": 0.5049493566799286,
+      "median": 0.9534755570020641,
+      "p05": 0.0679017693562236,
+      "p95": 1.3324944747469882,
+      "min": 0.06657145241793767,
+      "max": 1.722884675838929
+    },
+    "window_gyro_magnitude_std_rad_s": {
+      "mean": 0.8482030588801335,
+      "std": 0.5839018737908801,
+      "median": 1.0340843011883596,
+      "p05": 0.0047861915194942345,
+      "p95": 1.595857344492565,
+      "min": 0.00301492422400412,
+      "max": 1.725392366059802
+    },
+    "window_gyro_bias_corrected_magnitude_mean_rad_s": {
+      "mean": 0.7545406046069758,
+      "std": 0.5181455440087855,
+      "median": 0.9360692367678136,
+      "p05": 0.01270249278881568,
+      "p95": 1.3115161888239164,
+      "min": 0.010483486827280366,
+      "max": 1.7186788919815685
+    },
+    "note": "Right-foot gyro magnitude and frame-to-frame angular change only. Sensor-to-foot axes are unverified (initial gravity tilt ~56.7 deg from z), so no yaw/turn angle, left-right rotation asymmetry, or clinical instability label is derived."
+  },
+  "not_available": {
+    "bilateral_pressure_distribution": {
+      "available": false,
+      "reason": "left_foot_data_missing; only right-foot FSR channels exist"
+    },
+    "left_right_contact_time_difference": {
+      "available": false,
+      "reason": "left_foot_data_missing"
+    },
+    "left_right_contact_time_asymmetry_pct": {
+      "available": false,
+      "reason": "left_foot_data_missing"
+    },
+    "bilateral_pressure_asymmetry_index": {
+      "available": false,
+      "reason": "left_foot_data_missing"
+    },
+    "heel_to_ball_pressure_transition_time": {
+      "available": false,
+      "reason": "pressure_saturation_unreliable (heel 46.6%, ball 74.6%; 0/68 windows both below 10% saturation) and no independent contact labels"
+    },
+    "step_interval_and_regularity": {
+      "available": false,
+      "reason": "no validated bilateral gait events; right pressure saturated; no independent observed step/contact timestamps"
+    },
+    "cadence_and_gait_speed": {
+      "available": false,
+      "reason": "no bilateral step events and no GPS/location data in current dataset"
+    },
+    "foot_rotation_yaw_or_turning_angle": {
+      "available": false,
+      "reason": "right-foot only; sensor mounting axis unverified; no left foot"
+    },
+    "balance_instability_indicators": {
+      "available": false,
+      "reason": "no validated balance/fall outcome labels or clinically validated thresholds; right-foot pressure unreliable; left foot missing"
+    },
+    "gps_speed_or_location": {
+      "available": false,
+      "reason": "GPS is collected separately by smartphone and is not present in current data"
+    }
+  },
+  "rag_evidence_contract": {
+    "schema": "balance_stability_evidence_v1",
+    "current_status": "feasibility_only_not_validated",
+    "evidence_id_example": "bs-right-foot-session-1",
+    "quality": {
+      "source": "actual_right_foot_processed_npz",
+      "single_foot_only": true,
+      "pressure_saturation_high": true,
+      "independent_labels": false
+    },
+    "pressure_balance": {
+      "available_for_clinical_use": false,
+      "left_load_ratio": null,
+      "right_load_ratio": null,
+      "heel_ball_ratio_right": null,
+      "left_right_asymmetry_index": null,
+      "heel_to_ball_transition_ms_right": null,
+      "reasons": [
+        "pressure_saturation",
+        "left_foot_missing"
+      ]
+    },
+    "gait_temporal": {
+      "available_for_clinical_use": false,
+      "step_interval_mean_ms": null,
+      "step_interval_cv": null,
+      "cadence_steps_per_min": null,
+      "regularity": null,
+      "reasons": [
+        "no_bilateral_events",
+        "pressure_saturation"
+      ]
+    },
+    "rotation": {
+      "available_for_exploratory_use": true,
+      "right_gyro_magnitude_mean_rad_s": 0.7741379142830698,
+      "right_gyro_magnitude_p95_rad_s": 3.2457972920440015,
+      "yaw_or_turning_available": false,
+      "reason": "axis_unverified_single_foot"
+    },
+    "instability": {
+      "validated_flag": null,
+      "reason": "no_clinically_validated_labels_or_thresholds"
+    },
+    "rag_use_rules": [
+      "null 필드를 문장으로 채우지 않는다",
+      "양발·비포화·독립 정답이 확인된 지표만 위기/복지 추천의 근거로 인용한다",
+      "현재 파일에서는 pressure/gait/bilateral 항목을 RAG 근거로 사용하지 않는다",
+      "오른발 회전 활동량은 탐색적 설명에만 사용하고 위험 점수나 진단으로 표현하지 않는다"
+    ]
+  },
+  "conclusion": "검증 가능한 것은 데이터 품질(포화)과 오른발 자이로 활동량의 탐색적 기술통계뿐이다. 좌우 압력 분포, 접지 시간 차이, 보행 간격·규칙성, 균형 불안정 징후는 양발 데이터·비포화 압력·독립 정답이 없어 산출하지 않는다."
+}

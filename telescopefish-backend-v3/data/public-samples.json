@@ -1,0 +1,297 @@
+{
+ "fetched_at": "2026-12-17T00:00:00+09:00",
+ "services": {
+  "WLF00005567": {
+   "name": "정신건강 심리상담 바우처사업",
+   "source": "central",
+   "summary": "우울·불안 등 정서적 어려움으로 인해 심리상담이 필요한 국민에게 전문적인 심리상담 서비스를 제공합니다.",
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005567&wlfareInfoReldBztpCd=01",
+   "org": "보건복지부",
+   "contact": "129",
+   "target": null,
+   "apply": null
+  },
+  "WLF00001155": {
+   "name": "노인일자리 및 사회활동 지원사업",
+   "source": "central",
+   "summary": "활기차고 건강한 노후생활을 영위할 수 있도록 다양한 일자리를 제공하고 사회활동을 지원하여 노인 복지 향상에 기여합니다.",
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001155&wlfareInfoReldBztpCd=01",
+   "org": "보건복지부",
+   "contact": "1544-3388",
+   "target": null,
+   "apply": null
+  },
+  "WLF00003191": {
+   "name": "노인맞춤돌봄서비스",
+   "source": "central",
+   "summary": "일상생활 영위가 어려운 취약노인에게 적절한 돌봄서비스를 제공하여 안정적인 노후생활 보장, 노인의 기능·건강 유지 및 악화 예방을 지원합니다.",
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003191&wlfareInfoReldBztpCd=01",
+   "org": "보건복지부",
+   "contact": "129",
+   "target": null,
+   "apply": null
+  },
+  "WLF00001093": {
+   "name": "독거노인·장애인 응급안전안심서비스",
+   "source": "central",
+   "summary": "안전의 사각지대에 있는 노인과 장애인이 응급상황을 인지하고 응급상황에 대처할 수 있도록 안전대책을 마련하여 지역사회 예방적 돌봄을 지원합니다.",
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001093&wlfareInfoReldBztpCd=01",
+   "org": "보건복지부",
+   "contact": "129",
+   "target": null,
+   "apply": null
+  },
+  "WLF00003248": {
+   "name": "재가급여",
+   "source": "central",
+   "summary": "독립적인 일상 생활이 어려운 노인과, 노인부양가정에 필요한 각종 서비스를 제공하여 건강하고 안정된 생활을 돕고 부양에 대한 부담을 줄여줍니다.",
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003248&wlfareInfoReldBztpCd=01",
+   "org": "보건복지부",
+   "contact": "1577-1000",
+   "target": null,
+   "apply": null
+  },
+  "WLF00000103": {
+   "name": "노인장기요양보험 복지용구 급여",
+   "source": "central",
+   "summary": "장기요양 수급자에게 일상생활 또는 신체활동 지원 및 인지 기능의 유지 향상에 필요한 용구를 제공합니다.",
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000103&wlfareInfoReldBztpCd=01",
+   "org": "보건복지부",
+   "contact": "1577-1000",
+   "target": null,
+   "apply": null
+  },
+  "WLF00006237": {
+   "name": "안부살핌 우편서비스 사업",
+   "source": "central",
+   "summary": "1인 가구 증가, 사회적 관계망 약화 등 사회적 고립가구에 대한 선제적 발굴을 통한 신속한 대응과 지원으로 촘촘한 복지안전망을 구축하고자 합니다.",
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006237&wlfareInfoReldBztpCd=01",
+   "org": "행정안전부",
+   "contact": "주소지 관할 지자체",
+   "target": null,
+   "apply": null
+  },
+  "WLF00002518": {
+   "name": "구립중림어르신데이케어센터 운영",
+   "source": "local",
+   "summary": "고령화 사회를 맞이하여 날로 증가되고 있는 노인성 질환 어르신의 주야간 보호를 통한 복지행정 구현",
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002518&wlfareInfoReldBztpCd=02",
+   "org": "서울특별시 중구 복지환경국 어르신장애인복지과",
+   "contact": "02-3396-5373",
+   "target": "장기요양등급1~5등급, 인지지원등급 보유 어르신",
+   "apply": "방문, 전화"
+  }
+ },
+ "facilities": [
+  {
+   "name": "(사)대한노인회중구지회부설노인교실",
+   "group": "노인교실",
+   "subtype": null,
+   "source_id": "C0000006480",
+   "id": 301
+  },
+  {
+   "name": "근화노인교실",
+   "group": "노인교실",
+   "subtype": null,
+   "source_id": "C0000006552",
+   "id": 302
+  },
+  {
+   "name": "약수노인복지관",
+   "group": "노인복지관",
+   "subtype": null,
+   "source_id": "C0000006474",
+   "id": 303
+  },
+  {
+   "name": "서울중구시니어클럽",
+   "group": "노인일자리지원기관",
+   "subtype": null,
+   "source_id": "C0608360967",
+   "id": 304
+  },
+  {
+   "name": "신당종합사회복지관",
+   "group": "사회복지관",
+   "subtype": null,
+   "source_id": "C0000006475",
+   "id": 305
+  },
+  {
+   "name": "유락종합사회복지관",
+   "group": "사회복지관",
+   "subtype": null,
+   "source_id": "C0000006483",
+   "id": 306
+  },
+  {
+   "name": "중림종합사회복지관",
+   "group": "사회복지관",
+   "subtype": null,
+   "source_id": "C0119005683",
+   "id": 307
+  },
+  {
+   "name": "(A)비지팅엔젤스 서울중구방문요양지점",
+   "group": "재가노인복지시설",
+   "subtype": "방문요양",
+   "source_id": "C0303716029",
+   "id": 308
+  },
+  {
+   "name": "구립중림어르신데이케어센터",
+   "group": "재가노인복지시설",
+   "subtype": "주야간보호",
+   "source_id": "C0188730685",
+   "id": 309
+  },
+  {
+   "name": "남산재가방문요양",
+   "group": "재가노인복지시설",
+   "subtype": "방문요양",
+   "source_id": "C0606726045",
+   "id": 310
+  },
+  {
+   "name": "신당데이케어센터",
+   "group": "재가노인복지시설",
+   "subtype": "주야간보호",
+   "source_id": "C0104517481",
+   "id": 311
+  },
+  {
+   "name": "자식도리재가방문센터",
+   "group": "재가노인복지시설",
+   "subtype": "방문요양",
+   "source_id": "C0609722581",
+   "id": 312
+  },
+  {
+   "name": "정담 재활 주야간보호센터",
+   "group": "재가노인복지시설",
+   "subtype": "주야간보호",
+   "source_id": "C0209892366",
+   "id": 313
+  },
+  {
+   "name": "가연재가복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0609579956",
+   "id": 314
+  },
+  {
+   "name": "남산실버복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0000006539",
+   "id": 315
+  },
+  {
+   "name": "다온재가복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0608898151",
+   "id": 316
+  },
+  {
+   "name": "맘으로재가복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0608497829",
+   "id": 317
+  },
+  {
+   "name": "봄날재가복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0297770814",
+   "id": 318
+  },
+  {
+   "name": "서울시 중구 재가노인복지기관",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0609420174",
+   "id": 319
+  },
+  {
+   "name": "스마일재가노인복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0608048615",
+   "id": 320
+  },
+  {
+   "name": "실버케어재가복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0609796708",
+   "id": 321
+  },
+  {
+   "name": "아크시니어케어 서울남산센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0609614177",
+   "id": 322
+  },
+  {
+   "name": "안토재가복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0609771003",
+   "id": 323
+  },
+  {
+   "name": "예당재가노인복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0609712288",
+   "id": 324
+  },
+  {
+   "name": "중구도솔재가복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0609254604",
+   "id": 325
+  },
+  {
+   "name": "중구행복돌봄센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0287567305",
+   "id": 326
+  },
+  {
+   "name": "토브재가복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0608170025",
+   "id": 327
+  },
+  {
+   "name": "포시즌재가복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0608129492",
+   "id": 328
+  },
+  {
+   "name": "헤븐리재가노인복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0608129317",
+   "id": 329
+  },
+  {
+   "name": "형제커뮤니티재가노인복지센터",
+   "group": "재가노인복지시설",
+   "subtype": null,
+   "source_id": "C0290821310",
+   "id": 330
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "config_path": "/Users/<user>/Lee/대외활동/Farming/ml/experiments/right_foot/field_eval/frozen_eval_config.json",
+  "config_sha256": "5b2a7cc12794b287c5b7aa965bc1cb084ceedc6945b5a279d08d1d5830acdc77",
+  "artifacts": {
+    "right_6ch_cnn_lstm_checkpoint": {
+      "path": "models/right_cnn_lstm_best.pt",
+      "expected_sha256": "321d1c15d1bd17fb080c686f687e647a2957e235e37e46f09facef278c0650cb",
+      "actual_sha256": "321d1c15d1bd17fb080c686f687e647a2957e235e37e46f09facef278c0650cb",
+      "match": true
+    },
+    "right_2ch_mag_cnn_lstm_checkpoint": {
+      "path": "analysis/models/right_mag_cnn_lstm_best.pt",
+      "expected_sha256": "e4f0bc6ad612ae5d6489f5d230b92a2415c04e94527c0057455aab0ee45c01c7",
+      "actual_sha256": "e4f0bc6ad612ae5d6489f5d230b92a2415c04e94527c0057455aab0ee45c01c7",
+      "match": true
+    },
+    "right_1d_cnn_checkpoint": {
+      "path": "models/right_cnn1d_best.pt",
+      "expected_sha256": "d75f2edf75e816a5bc780befafef63db3a634fc3eee8d91249f7030241d60567",
+      "actual_sha256": "d75f2edf75e816a5bc780befafef63db3a634fc3eee8d91249f7030241d60567",
+      "match": true
+    },
+    "right_dataset_metadata_normalization": {
+      "path": "data/right_dataset_metadata.json",
+      "expected_sha256": "03323b0c025dd7afa533463f91e013c1f79bd08480753f557efa81be95cbb733",
+      "actual_sha256": "03323b0c025dd7afa533463f91e013c1f79bd08480753f557efa81be95cbb733",
+      "match": true
+    },
+    "mag_dataset_metadata_normalization": {
+      "path": "analysis/data/mag_dataset_metadata.json",
+      "expected_sha256": "77d21d9dd1e6b248024e48f8e5c10a5641e0506bcef91be3cff92299fe1e3a4a",
+      "actual_sha256": "77d21d9dd1e6b248024e48f8e5c10a5641e0506bcef91be3cff92299fe1e3a4a",
+      "match": true
+    }
+  },
+  "all_match": true
+}

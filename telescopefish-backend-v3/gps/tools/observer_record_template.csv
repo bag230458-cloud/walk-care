@@ -1,0 +1,7 @@
+phase,action_expected,start_iso_kst,end_iso_kst,start_epoch_ms,end_epoch_ms,right_heel_contacts,right_ball_contacts,right_total_contacts,total_steps_both_feet,ball_max_without_load,observer_note
+no_load,"슬리퍼를 벗어 평평하게 둠(무부하)",,,,,,,,,,
+worn_still,"신고 가만히 서 있음(착용 정지)",,,,,,,,,,
+normal_20,"보통 속도로 오른발 20걸음(양발 총걸음은 별도 관찰)",,,,,,,,,,
+still_mid,"걷기 후 정지",,,,,,,,,,
+slow_20,"느린 속도로 오른발 20걸음(양발 총걸음은 별도 관찰)",,,,,,,,,,
+still_end,"측정 종료 후 정지",,,,,,,,,,

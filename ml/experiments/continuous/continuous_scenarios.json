@@ -1,0 +1,56 @@
+{
+  "causal_lr": {
+    "short_walk_then_stop": {
+      "runs": 21,
+      "metrics": {
+        "windows_target": 77,
+        "classified": 70,
+        "hold_count": 7,
+        "hold_rate": 0.09090909090909091,
+        "accuracy": 0.6714285714285714,
+        "balanced_accuracy": 0.6520979020979021,
+        "macro_f1": 0.6508349598785512,
+        "errors": 23,
+        "false_positives": 11,
+        "false_negatives": 12
+      }
+    },
+    "long_continuous_walk": {
+      "runs": 59,
+      "metrics": {
+        "windows_target": 3506,
+        "classified": 3487,
+        "hold_count": 19,
+        "hold_rate": 0.005419281232173417,
+        "accuracy": 0.9830800114711786,
+        "balanced_accuracy": 0.7814707972741335,
+        "macro_f1": 0.7834537636898529,
+        "errors": 59,
+        "false_positives": 30,
+        "false_negatives": 29
+      }
+    },
+    "walking_speed_change": {
+      "status": "미실시",
+      "reason": "SIMUL에는 보행 속도 정답 라벨이 없어 걷는 속도 변화 구간을 정답 기준으로 평가할 수 없음"
+    },
+    "standing_with_foot_movement_proxy": {
+      "status": "proxy",
+      "note": "SIMUL에 '서서 발만 움직임' 별도 라벨이 없어 stable standing 윈도우의 gyro_mag_std_left 상위 25%를 proxy로 분석",
+      "threshold_gyro_mag_std_left": 0.053267096903421615,
+      "high_foot_motion_quartile": {
+        "windows": 255,
+        "hold_rate": 0.01568627450980392,
+        "false_positive_rate_stable_standing": 0.00796812749003984,
+        "accuracy": 0.9920318725099602
+      },
+      "lower_quartile_groups": {
+        "windows": 762,
+        "hold_rate": 0.0,
+        "false_positive_rate_stable_standing": 0.0,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "note": "정답 라벨은 전처리·입력에 사용하지 않았고 추론 후 평가에만 사용. 전환 분석은 ml/experiments/continuous/continuous_results.json 참조."
+}

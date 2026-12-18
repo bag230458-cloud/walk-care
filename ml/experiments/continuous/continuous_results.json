@@ -1,0 +1,2950 @@
+{
+  "segmented_2d_reference": {
+    "accuracy": 0.9989417989417989,
+    "balanced_accuracy": 0.9976190476190476,
+    "macro_f1": 0.9984667777509171,
+    "false_positives": 5,
+    "false_negatives": 0
+  },
+  "causal_continuous_lr": {
+    "overall": {
+      "windows_target": 4859,
+      "classified": 4817,
+      "hold_count": 42,
+      "hold_rate": 0.008643753858818687,
+      "accuracy": 0.9779946024496574,
+      "balanced_accuracy": 0.9679265765678735,
+      "macro_f1": 0.9690942533210534,
+      "errors": 106,
+      "false_positives": 57,
+      "false_negatives": 49,
+      "confusion_matrix": [
+        [
+          1063,
+          57
+        ],
+        [
+          49,
+          3648
+        ]
+      ]
+    },
+    "stable": {
+      "windows_target": 4600,
+      "classified": 4595,
+      "hold_count": 5,
+      "hold_rate": 0.0010869565217391304,
+      "accuracy": 0.9995647442872688,
+      "balanced_accuracy": 0.9990128331688055,
+      "macro_f1": 0.9993663809888373,
+      "errors": 2,
+      "false_positives": 2,
+      "false_negatives": 0,
+      "confusion_matrix": [
+        [
+          1011,
+          2
+        ],
+        [
+          0,
+          3582
+        ]
+      ]
+    },
+    "transition": {
+      "windows_target": 259,
+      "classified": 222,
+      "hold_count": 37,
+      "hold_rate": 0.14285714285714285,
+      "accuracy": 0.5315315315315315,
+      "balanced_accuracy": 0.529947175944738,
+      "macro_f1": 0.5296610169491525,
+      "errors": 104,
+      "false_positives": 55,
+      "false_negatives": 49,
+      "confusion_matrix": [
+        [
+          52,
+          55
+        ],
+        [
+          49,
+          66
+        ]
+      ]
+    }
+  },
+  "zero_phase_continuous_lr": {
+    "overall": {
+      "windows_target": 4859,
+      "classified": 4824,
+      "hold_count": 35,
+      "hold_rate": 0.007203128215682239,
+      "accuracy": 0.9767827529021559,
+      "balanced_accuracy": 0.9656858610435253,
+      "macro_f1": 0.9674203036979953,
+      "errors": 112,
+      "false_positives": 62,
+      "false_negatives": 50,
+      "confusion_matrix": [
+        [
+          1063,
+          62
+        ],
+        [
+          50,
+          3649
+        ]
+      ]
+    },
+    "stable": {
+      "windows_target": 4600,
+      "classified": 4594,
+      "hold_count": 6,
+      "hold_rate": 0.0013043478260869566,
+      "accuracy": 0.999564649542882,
+      "balanced_accuracy": 0.9990118577075099,
+      "macro_f1": 0.9993658922933415,
+      "errors": 2,
+      "false_positives": 2,
+      "false_negatives": 0,
+      "confusion_matrix": [
+        [
+          1010,
+          2
+        ],
+        [
+          0,
+          3582
+        ]
+      ]
+    },
+    "transition": {
+      "windows_target": 259,
+      "classified": 230,
+      "hold_count": 29,
+      "hold_rate": 0.11196911196911197,
+      "accuracy": 0.5217391304347826,
+      "balanced_accuracy": 0.5208380606610695,
+      "macro_f1": 0.5199605343047966,
+      "errors": 110,
+      "false_positives": 60,
+      "false_negatives": 50,
+      "confusion_matrix": [
+        [
+          53,
+          60
+        ],
+        [
+          50,
+          67
+        ]
+      ]
+    }
+  },
+  "causal_continuous_dl_cnn_lstm": {
+    "overall": {
+      "windows_target": 4859,
+      "classified": 4841,
+      "hold_count": 18,
+      "hold_rate": 0.003704465939493723,
+      "accuracy": 0.9801693864903945,
+      "balanced_accuracy": 0.9712117710097783,
+      "macro_f1": 0.972361740907735,
+      "errors": 96,
+      "false_positives": 52,
+      "false_negatives": 44,
+      "confusion_matrix": [
+        [
+          1086,
+          52
+        ],
+        [
+          44,
+          3659
+        ]
+      ]
+    },
+    "stable": {
+      "windows_target": 4600,
+      "classified": 4598,
+      "hold_count": 2,
+      "hold_rate": 0.0004347826086956522,
+      "accuracy": 0.9997825141365811,
+      "balanced_accuracy": 0.9995073891625617,
+      "macro_f1": 0.9996838089917488,
+      "errors": 1,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "confusion_matrix": [
+        [
+          1014,
+          1
+        ],
+        [
+          0,
+          3583
+        ]
+      ]
+    },
+    "transition": {
+      "windows_target": 259,
+      "classified": 243,
+      "hold_count": 16,
+      "hold_rate": 0.06177606177606178,
+      "accuracy": 0.6090534979423868,
+      "balanced_accuracy": 0.609349593495935,
+      "macro_f1": 0.6089475378178307,
+      "errors": 95,
+      "false_positives": 51,
+      "false_negatives": 44,
+      "confusion_matrix": [
+        [
+          72,
+          51
+        ],
+        [
+          44,
+          76
+        ]
+      ]
+    }
+  },
+  "transition_analysis_lr_causal": {
+    "walk_start_transitions": {
+      "count": 67,
+      "detected": 65,
+      "missed": 2,
+      "delay_mean_sec": 1.4846153846153847,
+      "delay_median_sec": 1.480000000000004,
+      "delay_max_sec": 2.719999999999999,
+      "delay_min_sec": 0.4600000000000364,
+      "delay_values_sec": [
+        1.480000000000004,
+        0.8400000000000034,
+        0.8400000000000034,
+        2.0,
+        0.8599999999999994,
+        1.519999999999996,
+        1.740000000000009,
+        1.1400000000000006,
+        1.6000000000000227,
+        0.4800000000000182,
+        0.7999999999999545,
+        1.7600000000000016,
+        1.0200000000000387,
+        1.5400000000000205,
+        1.259999999999991,
+        1.8400000000000318,
+        1.6599999999999682,
+        1.6600000000000001,
+        0.8999999999999986,
+        0.8599999999999994,
+        1.0,
+        0.799999999999983,
+        0.9599999999999795,
+        0.7399999999999807,
+        0.4600000000000364,
+        0.7400000000000091,
+        1.200000000000001,
+        1.3800000000000097,
+        1.3799999999999955,
+        1.8999999999999773,
+        1.1800000000000006,
+        1.7999999999999972,
+        1.7999999999999972,
+        1.2999999999999972,
+        1.3400000000000034,
+        2.1999999999999886,
+        1.6600000000000001,
+        2.3000000000000114,
+        1.3800000000000008,
+        1.3600000000000003,
+        1.0599999999999952,
+        1.6000000000000085,
+        1.4399999999999977,
+        1.4599999999999795,
+        1.8800000000000097,
+        1.1599999999999966,
+        2.0,
+        2.0,
+        1.8799999999999955,
+        1.6599999999999966,
+        1.3600000000000003,
+        2.180000000000007,
+        1.7800000000000011,
+        1.9599999999999795,
+        1.9400000000000013,
+        2.5799999999999983,
+        1.6200000000000045,
+        2.719999999999999,
+        1.4599999999999795,
+        1.5400000000000205,
+        2.04,
+        1.740000000000009,
+        1.1399999999999864,
+        1.1399999999999864,
+        2.480000000000018
+      ]
+    },
+    "walk_stop_transitions": {
+      "count": 67,
+      "detected": 65,
+      "missed": 2,
+      "delay_mean_sec": 1.6566153846153904,
+      "delay_median_sec": 1.6000000000000085,
+      "delay_max_sec": 2.9599999999999795,
+      "delay_min_sec": 0.7800000000000011,
+      "delay_values_sec": [
+        1.1400000000000006,
+        1.9599999999999795,
+        2.080000000000041,
+        1.5,
+        1.779999999999994,
+        1.7999999999999972,
+        1.6000000000000085,
+        1.5,
+        1.9200000000000728,
+        2.1200000000001182,
+        1.9800000000000182,
+        1.8799999999999955,
+        1.3199999999999932,
+        1.4800000000000182,
+        0.9800000000000182,
+        1.5399999999999636,
+        1.3000000000000682,
+        1.3399999999999963,
+        1.4000000000000057,
+        1.3599999999999852,
+        1.5999999999999943,
+        1.740000000000009,
+        1.900000000000034,
+        1.0600000000000023,
+        1.279999999999994,
+        0.7800000000000011,
+        1.1399999999999864,
+        0.8000000000000114,
+        1.5599999999999952,
+        1.2999999999999972,
+        1.5799999999999983,
+        1.0,
+        1.4799999999999898,
+        0.9399999999999977,
+        1.6399999999999864,
+        1.7000000000000455,
+        2.5,
+        0.9399999999999977,
+        2.3799999999999955,
+        1.3999999999999773,
+        1.6399999999999864,
+        2.0600000000000023,
+        1.980000000000004,
+        1.5999999999999943,
+        2.9599999999999795,
+        0.8599999999999994,
+        1.7800000000000011,
+        2.1599999999999966,
+        2.2800000000000296,
+        1.5999999999999943,
+        1.7600000000000051,
+        1.299999999999983,
+        2.0,
+        1.5400000000000205,
+        2.219999999999999,
+        2.5400000000000063,
+        2.3799999999999955,
+        1.579999999999984,
+        1.6800000000000068,
+        2.2800000000000296,
+        2.0400000000000063,
+        1.8400000000000034,
+        2.1599999999999966,
+        1.1000000000000227,
+        1.6400000000000432
+      ]
+    },
+    "start_details": [
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 100.5,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.480000000000004,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 144.14,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8400000000000034,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 209.14,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8400000000000034,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 394.98,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.0,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 37.12,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8599999999999994,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 58.46,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.519999999999996,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 87.24,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.740000000000009,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 107.84,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.1400000000000006,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 339.38,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6000000000000227,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 653.5,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.4800000000000182,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 1069.18,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.7999999999999545,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 26.22,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.7600000000000016,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 316.96,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.0200000000000387,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 507.44,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.5400000000000205,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 527.72,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.259999999999991,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 549.14,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.8400000000000318,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 567.32,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6599999999999682,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 7.32,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6600000000000001,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 55.08,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8999999999999986,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 114.12,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8599999999999994,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 155.98,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.0,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 166.18,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.799999999999983,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 207.02,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.9599999999999795,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 209.24,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.7399999999999807,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 277.52,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.4600000000000364,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 289.24,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.7400000000000091,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 12.78,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.200000000000001,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 72.6,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3800000000000097,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 155.6,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3799999999999955,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 190.08,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.8999999999999773,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 7.8,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.1800000000000006,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 44.18,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.7999999999999972,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 80.18,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.7999999999999972,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 103.68,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.2999999999999972,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 219.64,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3400000000000034,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 237.78,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.1999999999999886,
+        "detected": true
+      },
+      {
+        "participant_id": 27,
+        "file": "awindaRecording_20230217130617.csv",
+        "time": 13.32,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6600000000000001,
+        "detected": true
+      },
+      {
+        "participant_id": 27,
+        "file": "awindaRecording_20230217130617.csv",
+        "time": 257.68,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.3000000000000114,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403142813.csv",
+        "time": 6.6,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3800000000000008,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 6.62,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3600000000000003,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 42.92,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.0599999999999952,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 88.38,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6000000000000085,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 151.54,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.4399999999999977,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 216.52,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.4599999999999795,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144010.csv",
+        "time": 6.24,
+        "from": 0,
+        "to": 1,
+        "delay_sec": null,
+        "detected": false
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144010.csv",
+        "time": 105.1,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.8800000000000097,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144010.csv",
+        "time": 153.82,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.1599999999999966,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 6.98,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.0,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 118.98,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.0,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 203.1,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.8799999999999955,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 238.32,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6599999999999966,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 7.62,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3600000000000003,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 53.0,
+        "from": 0,
+        "to": 1,
+        "delay_sec": null,
+        "detected": false
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 121.8,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.180000000000007,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 195.2,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.7800000000000011,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 246.02,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.9599999999999795,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 8.04,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.9400000000000013,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 58.4,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.5799999999999983,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 87.36,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6200000000000045,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 154.26,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.719999999999999,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 217.52,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.4599999999999795,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 296.44,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.5400000000000205,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 5.94,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.04,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 90.24,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.740000000000009,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 158.84,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.1399999999999864,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 230.84,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.1399999999999864,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 285.5,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.480000000000018,
+        "detected": true
+      }
+    ],
+    "stop_details": [
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 104.84,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.1400000000000006,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 186.02,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.9599999999999795,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 358.9,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.080000000000041,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 600.48,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 43.2,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.779999999999994,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 61.18,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.7999999999999972,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 89.38,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.6000000000000085,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 326.48,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 642.06,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.9200000000000728,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 1029.86,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.1200000000001182,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 1198.0,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.9800000000000182,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 286.1,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.8799999999999955,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 501.66,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.3199999999999932,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 514.5,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.4800000000000182,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 530.0,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.9800000000000182,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 551.44,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5399999999999636,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 570.68,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.3000000000000682,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 52.64,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.3399999999999963,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 112.58,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.4000000000000057,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 154.62,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.3599999999999852,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 160.38,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5999999999999943,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 205.86,
+        "from": 1,
+        "to": 0,
+        "delay_sec": null,
+        "detected": false
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 208.04,
+        "from": 1,
+        "to": 0,
+        "delay_sec": null,
+        "detected": false
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 273.24,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.740000000000009,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 283.08,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.900000000000034,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 404.92,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.0600000000000023,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 62.7,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.279999999999994,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 147.2,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.7800000000000011,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 181.84,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.1399999999999864,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 262.18,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.8000000000000114,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 38.42,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5599999999999952,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 60.68,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.2999999999999972,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 87.4,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5799999999999983,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 216.98,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.0,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 221.5,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.4799999999999898,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 257.04,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.9399999999999977,
+        "detected": true
+      },
+      {
+        "participant_id": 27,
+        "file": "awindaRecording_20230217130617.csv",
+        "time": 237.34,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.6399999999999864,
+        "detected": true
+      },
+      {
+        "participant_id": 27,
+        "file": "awindaRecording_20230217130617.csv",
+        "time": 365.28,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.7000000000000455,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403142813.csv",
+        "time": 186.48,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.5,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 32.04,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.9399999999999977,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 59.6,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.3799999999999955,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 128.58,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.3999999999999773,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 176.34,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.6399999999999864,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 243.92,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.0600000000000023,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144010.csv",
+        "time": 87.0,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.980000000000004,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144010.csv",
+        "time": 137.38,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5999999999999943,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144010.csv",
+        "time": 243.02,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.9599999999999795,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 112.12,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.8599999999999994,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 186.2,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.7800000000000011,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 230.82,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.1599999999999966,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 255.7,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.2800000000000296,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 43.38,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5999999999999943,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 105.22,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.7600000000000051,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 182.68,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.299999999999983,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 216.98,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.0,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 295.44,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5400000000000205,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 47.76,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.219999999999999,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 78.44,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.5400000000000063,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 138.6,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.3799999999999955,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 189.4,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.579999999999984,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 281.3,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.6800000000000068,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 356.7,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.2800000000000296,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 73.94,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.0400000000000063,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 145.14,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.8400000000000034,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 218.82,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.1599999999999966,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 274.88,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.1000000000000227,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 312.34,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.6400000000000432,
+        "detected": true
+      }
+    ]
+  },
+  "transition_analysis_dl_causal": {
+    "walk_start_transitions": {
+      "count": 67,
+      "detected": 66,
+      "missed": 1,
+      "delay_mean_sec": 1.336969696969697,
+      "delay_median_sec": 1.3500000000000019,
+      "delay_max_sec": 2.719999999999999,
+      "delay_min_sec": 0.4600000000000364,
+      "delay_values_sec": [
+        1.480000000000004,
+        0.8400000000000034,
+        0.8400000000000034,
+        1.0,
+        0.8599999999999994,
+        1.519999999999996,
+        1.740000000000009,
+        1.1400000000000006,
+        1.6000000000000227,
+        0.4800000000000182,
+        0.7999999999999545,
+        0.7600000000000016,
+        1.0200000000000387,
+        1.5400000000000205,
+        1.259999999999991,
+        0.8400000000000318,
+        1.6599999999999682,
+        1.6600000000000001,
+        0.8999999999999986,
+        0.8599999999999994,
+        1.0,
+        0.799999999999983,
+        0.9599999999999795,
+        0.7399999999999807,
+        0.4600000000000364,
+        0.7400000000000091,
+        1.200000000000001,
+        1.3800000000000097,
+        1.3799999999999955,
+        1.8999999999999773,
+        1.1800000000000006,
+        1.7999999999999972,
+        0.7999999999999972,
+        1.2999999999999972,
+        1.3400000000000034,
+        2.1999999999999886,
+        1.6600000000000001,
+        1.3000000000000114,
+        1.3800000000000008,
+        1.3600000000000003,
+        1.0599999999999952,
+        1.6000000000000085,
+        1.4399999999999977,
+        1.4599999999999795,
+        0.7400000000000002,
+        0.8800000000000097,
+        1.1599999999999966,
+        2.0,
+        2.0,
+        0.8799999999999955,
+        1.6599999999999966,
+        1.3600000000000003,
+        2.180000000000007,
+        1.7800000000000011,
+        0.9599999999999795,
+        1.9400000000000013,
+        1.5799999999999983,
+        1.6200000000000045,
+        2.719999999999999,
+        1.4599999999999795,
+        1.5400000000000205,
+        2.04,
+        1.740000000000009,
+        1.1399999999999864,
+        1.1399999999999864,
+        2.480000000000018
+      ]
+    },
+    "walk_stop_transitions": {
+      "count": 67,
+      "detected": 64,
+      "missed": 3,
+      "delay_mean_sec": 1.3325000000000058,
+      "delay_median_sec": 1.3100000000000307,
+      "delay_max_sec": 2.5400000000000063,
+      "delay_min_sec": 0.47999999999998977,
+      "delay_values_sec": [
+        1.1400000000000006,
+        1.9599999999999795,
+        1.080000000000041,
+        1.5,
+        1.779999999999994,
+        0.7999999999999972,
+        1.6000000000000085,
+        1.5,
+        0.9200000000000728,
+        1.1200000000001182,
+        0.9800000000000182,
+        0.8799999999999955,
+        1.3199999999999932,
+        1.4800000000000182,
+        0.9800000000000182,
+        0.5399999999999636,
+        1.3000000000000682,
+        1.3399999999999963,
+        1.3599999999999852,
+        1.5999999999999943,
+        0.7400000000000091,
+        1.900000000000034,
+        1.0600000000000023,
+        1.279999999999994,
+        0.7800000000000011,
+        1.1399999999999864,
+        0.8000000000000114,
+        1.5599999999999952,
+        1.2999999999999972,
+        1.5799999999999983,
+        1.0,
+        0.47999999999998977,
+        0.9399999999999977,
+        1.6399999999999864,
+        1.7000000000000455,
+        1.5,
+        0.9399999999999977,
+        1.3799999999999955,
+        1.3999999999999773,
+        0.6399999999999864,
+        2.0600000000000023,
+        1.980000000000004,
+        1.5999999999999943,
+        1.9599999999999795,
+        0.8599999999999994,
+        1.7800000000000011,
+        1.1599999999999966,
+        2.2800000000000296,
+        1.5999999999999943,
+        1.7600000000000051,
+        1.299999999999983,
+        1.0,
+        1.5400000000000205,
+        1.2199999999999989,
+        2.5400000000000063,
+        1.3799999999999955,
+        1.579999999999984,
+        0.6800000000000068,
+        1.2800000000000296,
+        1.0400000000000063,
+        1.8400000000000034,
+        1.1599999999999966,
+        1.1000000000000227,
+        1.6400000000000432
+      ]
+    },
+    "start_details": [
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 100.5,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.480000000000004,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 144.14,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8400000000000034,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 209.14,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8400000000000034,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 394.98,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.0,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 37.12,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8599999999999994,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 58.46,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.519999999999996,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 87.24,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.740000000000009,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 107.84,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.1400000000000006,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 339.38,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6000000000000227,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 653.5,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.4800000000000182,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 1069.18,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.7999999999999545,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 26.22,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.7600000000000016,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 316.96,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.0200000000000387,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 507.44,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.5400000000000205,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 527.72,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.259999999999991,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 549.14,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8400000000000318,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 567.32,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6599999999999682,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 7.32,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6600000000000001,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 55.08,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8999999999999986,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 114.12,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8599999999999994,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 155.98,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.0,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 166.18,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.799999999999983,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 207.02,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.9599999999999795,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 209.24,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.7399999999999807,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 277.52,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.4600000000000364,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 289.24,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.7400000000000091,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 12.78,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.200000000000001,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 72.6,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3800000000000097,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 155.6,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3799999999999955,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 190.08,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.8999999999999773,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 7.8,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.1800000000000006,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 44.18,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.7999999999999972,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 80.18,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.7999999999999972,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 103.68,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.2999999999999972,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 219.64,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3400000000000034,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 237.78,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.1999999999999886,
+        "detected": true
+      },
+      {
+        "participant_id": 27,
+        "file": "awindaRecording_20230217130617.csv",
+        "time": 13.32,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6600000000000001,
+        "detected": true
+      },
+      {
+        "participant_id": 27,
+        "file": "awindaRecording_20230217130617.csv",
+        "time": 257.68,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3000000000000114,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403142813.csv",
+        "time": 6.6,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3800000000000008,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 6.62,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3600000000000003,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 42.92,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.0599999999999952,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 88.38,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6000000000000085,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 151.54,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.4399999999999977,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 216.52,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.4599999999999795,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144010.csv",
+        "time": 6.24,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.7400000000000002,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144010.csv",
+        "time": 105.1,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8800000000000097,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144010.csv",
+        "time": 153.82,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.1599999999999966,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 6.98,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.0,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 118.98,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.0,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 203.1,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.8799999999999955,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 238.32,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6599999999999966,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 7.62,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.3600000000000003,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 53.0,
+        "from": 0,
+        "to": 1,
+        "delay_sec": null,
+        "detected": false
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 121.8,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.180000000000007,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 195.2,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.7800000000000011,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 246.02,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 0.9599999999999795,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 8.04,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.9400000000000013,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 58.4,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.5799999999999983,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 87.36,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.6200000000000045,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 154.26,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.719999999999999,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 217.52,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.4599999999999795,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 296.44,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.5400000000000205,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 5.94,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.04,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 90.24,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.740000000000009,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 158.84,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.1399999999999864,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 230.84,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 1.1399999999999864,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 285.5,
+        "from": 0,
+        "to": 1,
+        "delay_sec": 2.480000000000018,
+        "detected": true
+      }
+    ],
+    "stop_details": [
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 104.84,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.1400000000000006,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 186.02,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.9599999999999795,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 358.9,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.080000000000041,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425202520.csv",
+        "time": 600.48,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 43.2,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.779999999999994,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 61.18,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.7999999999999972,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 89.38,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.6000000000000085,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 326.48,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 642.06,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.9200000000000728,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 1029.86,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.1200000000001182,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425203802.csv",
+        "time": 1198.0,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.9800000000000182,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 286.1,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.8799999999999955,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 501.66,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.3199999999999932,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 514.5,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.4800000000000182,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 530.0,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.9800000000000182,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 551.44,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.5399999999999636,
+        "detected": true
+      },
+      {
+        "participant_id": 7,
+        "file": "awindaRecording_20230425205936.csv",
+        "time": 570.68,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.3000000000000682,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 52.64,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.3399999999999963,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 112.58,
+        "from": 1,
+        "to": 0,
+        "delay_sec": null,
+        "detected": false
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 154.62,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.3599999999999852,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 160.38,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5999999999999943,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 205.86,
+        "from": 1,
+        "to": 0,
+        "delay_sec": null,
+        "detected": false
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 208.04,
+        "from": 1,
+        "to": 0,
+        "delay_sec": null,
+        "detected": false
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 273.24,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.7400000000000091,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 283.08,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.900000000000034,
+        "detected": true
+      },
+      {
+        "participant_id": 19,
+        "file": "awindaRecording_20230418133149.csv",
+        "time": 404.92,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.0600000000000023,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 62.7,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.279999999999994,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 147.2,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.7800000000000011,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 181.84,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.1399999999999864,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172027.csv",
+        "time": 262.18,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.8000000000000114,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 38.42,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5599999999999952,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 60.68,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.2999999999999972,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 87.4,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5799999999999983,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 216.98,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.0,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 221.5,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.47999999999998977,
+        "detected": true
+      },
+      {
+        "participant_id": 26,
+        "file": "awindaRecording_20230418172523.csv",
+        "time": 257.04,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.9399999999999977,
+        "detected": true
+      },
+      {
+        "participant_id": 27,
+        "file": "awindaRecording_20230217130617.csv",
+        "time": 237.34,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.6399999999999864,
+        "detected": true
+      },
+      {
+        "participant_id": 27,
+        "file": "awindaRecording_20230217130617.csv",
+        "time": 365.28,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.7000000000000455,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403142813.csv",
+        "time": 186.48,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 32.04,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.9399999999999977,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 59.6,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.3799999999999955,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 128.58,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.3999999999999773,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 176.34,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.6399999999999864,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403143345.csv",
+        "time": 243.92,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.0600000000000023,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144010.csv",
+        "time": 87.0,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.980000000000004,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144010.csv",
+        "time": 137.38,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5999999999999943,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144010.csv",
+        "time": 243.02,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.9599999999999795,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 112.12,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.8599999999999994,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 186.2,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.7800000000000011,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 230.82,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.1599999999999966,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403144515.csv",
+        "time": 255.7,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.2800000000000296,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 43.38,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5999999999999943,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 105.22,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.7600000000000051,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 182.68,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.299999999999983,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 216.98,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.0,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403151559.csv",
+        "time": 295.44,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.5400000000000205,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 47.76,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.2199999999999989,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 78.44,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 2.5400000000000063,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 138.6,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.3799999999999955,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 189.4,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.579999999999984,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 281.3,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 0.6800000000000068,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403152221.csv",
+        "time": 356.7,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.2800000000000296,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 73.94,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.0400000000000063,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 145.14,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.8400000000000034,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 218.82,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.1599999999999966,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 274.88,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.1000000000000227,
+        "detected": true
+      },
+      {
+        "participant_id": 31,
+        "file": "awindaRecording_20230403153107.csv",
+        "time": 312.34,
+        "from": 1,
+        "to": 0,
+        "delay_sec": 1.6400000000000432,
+        "detected": true
+      }
+    ]
+  },
+  "files_processed": 14,
+  "causal_window_count_total": 5693,
+  "causal_target_valid_windows": 4859,
+  "causal_stable_windows": 4600,
+  "causal_transition_windows": 259,
+  "causal_non_target_or_mixed_windows": 834,
+  "method": "원본 80Hz 파일을 시간순으로 처리. causal 모드: Butterworth 20Hz sosfilt(forward-only, zero initial state) + 과거 두 샘플만 사용하는 선형 보간 80→50Hz. 매 50Hz 시점에서 과거 2초(100샘플)만 입력. 정답 라벨은 추론 후 평가에만 사용. zero_phase 모드: 기존 sosfiltfilt+resample_poly 전체 파일 적용 후 같은 연속 윈도우 평가(비교용, 비인과적).",
+  "zero_phase_review": "기존 2D 오프라인 전처리의 sosfiltfilt는 미래 샘플을 참조하므로 실시간 서비스에 그대로 적용 불가. 연속 추론은 forward-only sosfilt와 과거 샘플 보간을 사용해야 하며 이번 실험에서 causal 모드로 검증.",
+  "elapsed_seconds": 6.23
+}

@@ -1,0 +1,44 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=390"><title>보호자 · 안부</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><style>
+*{box-sizing:border-box}
+body{margin:0;-webkit-font-smoothing:antialiased}
+.app{letter-spacing:-0.02em;font-feature-settings:"tnum"}
+.app h1,.app h2{letter-spacing:-0.035em}
+.app p{line-height:1.5}
+.app button,.app a{transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .2s,background .2s;-webkit-tap-highlight-color:transparent}
+.app button:active,.app a:active{transform:scale(.97)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.app>div>*{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.app>div>*:nth-child(2){animation-delay:.06s}.app>div>*:nth-child(3){animation-delay:.12s}.app>div>*:nth-child(4){animation-delay:.18s}.app>div>*:nth-child(5){animation-delay:.24s}.app>div>*:nth-child(6){animation-delay:.3s}.app>div>*:nth-child(n+7){animation-delay:.36s}
+@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+.draw{stroke-dasharray:900;animation:draw 1.4s .3s cubic-bezier(.4,0,.2,1) both}
+@keyframes live{0%{box-shadow:0 0 0 0 rgba(79,125,78,.45)}70%{box-shadow:0 0 0 8px rgba(79,125,78,0)}100%{box-shadow:0 0 0 0 rgba(79,125,78,0)}}
+.live{display:inline-block;width:10px;height:10px;border-radius:50%;background:#4F7D4E;animation:live 2s infinite;vertical-align:middle;margin-right:6px}
+@keyframes ring{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.12,1.35);opacity:0}}
+.sos{position:relative;isolation:isolate}
+.sos::before{content:"";position:absolute;inset:0;border-radius:inherit;background:inherit;z-index:-1;animation:ring 2.2s cubic-bezier(.2,.8,.2,1) infinite}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+
+.app>div:first-child>*{animation:none}
+.bar{transform-origin:bottom;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+a{color:#367A73}body{background:#EDECE8;display:flex;justify-content:center;padding:24px 0}.app{border-radius:32px;box-shadow:0 24px 60px rgba(40,36,30,.14)}</style></head><body><div class="app" style="width:390px;height:1044px;overflow:hidden;background:#FFFFFF;font-family:'Pretendard Variable',Pretendard,'Noto Sans KR',system-ui,sans-serif;color:#25282C;display:flex;flex-direction:column">
+<div aria-hidden="true" style="height:44px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 26px 0 30px;font-size:15px;font-weight:600;color:#25282C;animation:none"><span>9:41</span><span style="display:flex;gap:6px;align-items:center"><svg width="17" height="11" viewBox="0 0 17 11"><rect x="0" y="7" width="3" height="4" rx="1" fill="#25282C"/><rect x="4.5" y="5" width="3" height="6" rx="1" fill="#25282C"/><rect x="9" y="2.5" width="3" height="8.5" rx="1" fill="#25282C"/><rect x="13.5" y="0" width="3" height="11" rx="1" fill="#25282C"/></svg><svg width="25" height="12" viewBox="0 0 25 12"><rect x=".5" y=".5" width="21" height="11" rx="3.5" fill="none" stroke="#25282C" opacity=".4"/><rect x="2" y="2" width="16" height="8" rx="2" fill="#25282C"/><rect x="23" y="4" width="1.5" height="4" rx=".75" fill="#25282C" opacity=".4"/></svg></span></div>
+<div style="padding:20px 20px 8px;display:flex;justify-content:space-between;align-items:center">
+<button type="button" style="display:flex;align-items:center;gap:4px;border:0;background:none;padding:8px 0;font:inherit;font-size:22px;font-weight:700;color:#25282C">박영호 어르신<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#25282C" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<span style="font-size:14px;color:#80858B">보호자 박지은</span></div>
+<div style="padding:0 20px;display:flex;flex-direction:column;gap:14px">
+<div style="padding:20px;border-radius:24px;background:#FBF3EC">
+<div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:14px;color:#8A4A2A">안부 요청 · 21:40</b><span style="font-size:15px;color:#8A4A2A">남은 시간 <b style="font-size:22px">0:24</b></span></div>
+<h1 style="margin:10px 0 6px;font-size:22px;font-weight:700">어르신께 안부를 여쭤봐 주세요</h1>
+<p style="margin:0;font-size:15px;color:#5C6167">최근 보행 활동량이 줄었어요. 시간 안에 답이 없으면 담당 복지사에게 전달돼요.</p>
+</div>
+<div role="group" aria-label="답 고르기" style="display:flex;flex-direction:column;gap:8px"><button type="button" aria-pressed="true" style="min-height:60px;border-radius:16px;border:2px solid #4F7D4E;background:#EEF3EC;color:#3D6340;font:inherit;font-size:17px;font-weight:700;text-align:left;padding:0 18px">통화했어요, 괜찮으세요</button><button type="button" aria-pressed="false" style="min-height:60px;border-radius:16px;border:2px solid #ECEAE6;background:#FFFFFF;color:#25282C;font:inherit;font-size:17px;font-weight:400;text-align:left;padding:0 18px">도움이 필요해 보여요</button><button type="button" aria-pressed="false" style="min-height:60px;border-radius:16px;border:2px solid #ECEAE6;background:#FFFFFF;color:#25282C;font:inherit;font-size:17px;font-weight:400;text-align:left;padding:0 18px">연락이 안 돼요</button></div>
+<label for="note" style="font-size:14px;color:#5C6167">복지사에게 남길 말 (선택)</label>
+<textarea id="note" style="margin-top:-6px;min-height:80px;padding:12px 14px;border:0;border-radius:14px;background:#F5F4F1;font:inherit;font-size:16px;resize:none">무릎이 조금 불편하시대요.</textarea>
+<button type="button" style="min-height:58px;border:0;border-radius:16px;background:#367A73;color:#FFFFFF;font:inherit;font-size:18px;font-weight:700">답 보내기</button>
+<h2 style="margin:10px 0 0;font-size:18px;font-weight:700">지난 안부</h2>
+<div><div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #F5F4F1;font-size:16px"><span>12월 11일 · 괜찮으세요</span><span style="color:#80858B">복지사 확인</span></div>
+<div style="display:flex;justify-content:space-between;padding:12px 0;font-size:16px"><span>12월 4일 · 연락이 안 돼요</span><span style="color:#80858B">복지사 방문</span></div></div>
+</div>
+<nav aria-label="보호자 메뉴" style="margin-top:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:8px 12px 26px;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);box-shadow:0 -1px 0 #ECEAE6"><a href="#" style="display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 0;text-decoration:none;color:#A3A6AA;font-size:12px;font-weight:500"><span style="width:52px;height:30px;border-radius:999px;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A3A6AA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg></span>홈</a><a href="#" aria-current="page" style="display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 0;text-decoration:none;color:#367A73;font-size:12px;font-weight:600"><span style="width:52px;height:30px;border-radius:999px;background:#EAF2F0;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#367A73" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></span>안부</a><a href="#" style="display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 0;text-decoration:none;color:#A3A6AA;font-size:12px;font-weight:500"><span style="width:52px;height:30px;border-radius:999px;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A3A6AA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></span>서비스</a><a href="#" style="display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 0;text-decoration:none;color:#A3A6AA;font-size:12px;font-weight:500"><span style="width:52px;height:30px;border-radius:999px;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A3A6AA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></svg></span>알림 설정</a></nav>
+</div>
+</body></html>

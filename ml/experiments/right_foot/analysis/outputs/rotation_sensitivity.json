@@ -1,0 +1,398 @@
+{
+  "applied_to_main_results": false,
+  "firmware_or_mount_orientation_confirmed": false,
+  "reference_simul_standing_accel_vector_m_s2": [
+    0.1718999743461609,
+    9.680373191833496,
+    1.1209838390350342
+  ],
+  "actual_initial_rest_accel_vector_m_s2": [
+    -7.801304996679681,
+    -1.2785419937500015,
+    5.198391201000982
+  ],
+  "note": "초기 중력 방향 정렬만으로는 수평(yaw) 방향이 결정되지 않는다. 아래 후보들은 민감도 실험용이며 어떤 회전도 최종 모델 입력/서비스/저장 결과에 적용하지 않았다. 실측 라벨이 없으므로 후보 중 정답을 고를 수 없다.",
+  "candidates": {
+    "none": {
+      "description": "원본 좌표(기준)",
+      "rotation_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "models": {
+        "right_cnn_lstm": {
+          "predicted_windows": 47,
+          "hold_windows": 21,
+          "hold_rate": 0.3088235294117647,
+          "label_counts": {
+            "walking": 47,
+            "standing": 0,
+            "null": 21
+          },
+          "prob_walking_min": 0.5643126368522644,
+          "prob_walking_median": 0.9415223002433777,
+          "prob_walking_max": 0.9916073083877563,
+          "argmax_counts_before_threshold": {
+            "walking": 68,
+            "standing": 0
+          },
+          "mean_abs_prob_diff_vs_none": 0.0
+        },
+        "right_cnn1d": {
+          "predicted_windows": 55,
+          "hold_windows": 13,
+          "hold_rate": 0.19117647058823528,
+          "label_counts": {
+            "walking": 0,
+            "standing": 55,
+            "null": 13
+          },
+          "prob_walking_min": 0.012052076868712902,
+          "prob_walking_median": 0.11203089356422424,
+          "prob_walking_max": 0.6379758715629578,
+          "argmax_counts_before_threshold": {
+            "walking": 2,
+            "standing": 66
+          },
+          "mean_abs_prob_diff_vs_none": 0.0
+        },
+        "right_lr": {
+          "predicted_windows": 46,
+          "hold_windows": 22,
+          "hold_rate": 0.3235294117647059,
+          "label_counts": {
+            "walking": 14,
+            "standing": 32,
+            "null": 22
+          },
+          "prob_walking_min": 7.567877136761506e-06,
+          "prob_walking_median": 0.38008060818175476,
+          "prob_walking_max": 0.9675242828585479,
+          "argmax_counts_before_threshold": {
+            "walking": 27,
+            "standing": 41
+          },
+          "mean_abs_prob_diff_vs_none": 0.0
+        }
+      }
+    },
+    "align_rest_gravity_shortest": {
+      "description": "초기 정지 평균 중력 벡터를 SIMUL 서기 중력 벡터 방향으로 최단 회전(수평 yaw 미결정)",
+      "rotation_matrix": [
+        [
+          0.2589003732697105,
+          0.7524034171518463,
+          0.6056894374009089
+        ],
+        [
+          -0.8807069368830731,
+          -0.07361765807469278,
+          0.46790568680625455
+        ],
+        [
+          0.39664327555984047,
+          -0.6545758460849458,
+          0.6435872696653795
+        ]
+      ],
+      "models": {
+        "right_cnn_lstm": {
+          "predicted_windows": 63,
+          "hold_windows": 5,
+          "hold_rate": 0.07352941176470588,
+          "label_counts": {
+            "walking": 23,
+            "standing": 40,
+            "null": 5
+          },
+          "prob_walking_min": 9.322733239969239e-05,
+          "prob_walking_median": 0.02740548923611641,
+          "prob_walking_max": 0.9975268244743347,
+          "argmax_counts_before_threshold": {
+            "walking": 25,
+            "standing": 43
+          },
+          "mean_abs_prob_diff_vs_none": 0.48049482703208923
+        },
+        "right_cnn1d": {
+          "predicted_windows": 58,
+          "hold_windows": 10,
+          "hold_rate": 0.14705882352941177,
+          "label_counts": {
+            "walking": 13,
+            "standing": 45,
+            "null": 10
+          },
+          "prob_walking_min": 1.3240641237644013e-05,
+          "prob_walking_median": 0.03282453119754791,
+          "prob_walking_max": 0.9965620636940002,
+          "argmax_counts_before_threshold": {
+            "walking": 20,
+            "standing": 48
+          },
+          "mean_abs_prob_diff_vs_none": 0.2093164324760437
+        },
+        "right_lr": {
+          "predicted_windows": 46,
+          "hold_windows": 22,
+          "hold_rate": 0.3235294117647059,
+          "label_counts": {
+            "walking": 14,
+            "standing": 32,
+            "null": 22
+          },
+          "prob_walking_min": 7.567876210766301e-06,
+          "prob_walking_median": 0.38008062051378955,
+          "prob_walking_max": 0.967524280105267,
+          "argmax_counts_before_threshold": {
+            "walking": 27,
+            "standing": 41
+          },
+          "mean_abs_prob_diff_vs_none": 5.384595609142659e-09
+        }
+      }
+    },
+    "align_gravity_yaw_90": {
+      "description": "중력 정렬 후 SIMUL 중력축 주위 +90° yaw(미검증 후보)",
+      "rotation_matrix": [
+        [
+          0.4806994798329023,
+          -0.6440459008096049,
+          0.5950906550591447
+        ],
+        [
+          -0.7961571527576324,
+          -0.036133420385169646,
+          0.6040100694890187
+        ],
+        [
+          -0.36750754849558875,
+          -0.7641330077817694,
+          -0.5301310670175339
+        ]
+      ],
+      "models": {
+        "right_cnn_lstm": {
+          "predicted_windows": 60,
+          "hold_windows": 8,
+          "hold_rate": 0.11764705882352941,
+          "label_counts": {
+            "walking": 15,
+            "standing": 45,
+            "null": 8
+          },
+          "prob_walking_min": 9.286106796935201e-05,
+          "prob_walking_median": 0.030662165954709053,
+          "prob_walking_max": 0.9978141784667969,
+          "argmax_counts_before_threshold": {
+            "walking": 18,
+            "standing": 50
+          },
+          "mean_abs_prob_diff_vs_none": 0.5536267161369324
+        },
+        "right_cnn1d": {
+          "predicted_windows": 57,
+          "hold_windows": 11,
+          "hold_rate": 0.16176470588235295,
+          "label_counts": {
+            "walking": 21,
+            "standing": 36,
+            "null": 11
+          },
+          "prob_walking_min": 2.0656412743846886e-05,
+          "prob_walking_median": 0.18922053277492523,
+          "prob_walking_max": 0.9971248507499695,
+          "argmax_counts_before_threshold": {
+            "walking": 24,
+            "standing": 44
+          },
+          "mean_abs_prob_diff_vs_none": 0.2779708504676819
+        },
+        "right_lr": {
+          "predicted_windows": 46,
+          "hold_windows": 22,
+          "hold_rate": 0.3235294117647059,
+          "label_counts": {
+            "walking": 14,
+            "standing": 32,
+            "null": 22
+          },
+          "prob_walking_min": 7.567878401294664e-06,
+          "prob_walking_median": 0.3800806270314754,
+          "prob_walking_max": 0.967524281311432,
+          "argmax_counts_before_threshold": {
+            "walking": 27,
+            "standing": 41
+          },
+          "mean_abs_prob_diff_vs_none": 6.224857156760308e-09
+        }
+      }
+    },
+    "align_gravity_yaw_180": {
+      "description": "중력 정렬 후 SIMUL 중력축 주위 +180° yaw(미검증 후보)",
+      "rotation_matrix": [
+        [
+          -0.2879851005212625,
+          -0.7571700613458243,
+          -0.5863088606522325
+        ],
+        [
+          -0.7571700613458247,
+          -0.19481108861885602,
+          0.6234918908475855
+        ],
+        [
+          -0.5863088606522326,
+          0.6234918908475852,
+          -0.5172038108598813
+        ]
+      ],
+      "models": {
+        "right_cnn_lstm": {
+          "predicted_windows": 63,
+          "hold_windows": 5,
+          "hold_rate": 0.07352941176470588,
+          "label_counts": {
+            "walking": 7,
+            "standing": 56,
+            "null": 5
+          },
+          "prob_walking_min": 9.241655061487108e-05,
+          "prob_walking_median": 0.004461470525711775,
+          "prob_walking_max": 0.9796882271766663,
+          "argmax_counts_before_threshold": {
+            "walking": 10,
+            "standing": 58
+          },
+          "mean_abs_prob_diff_vs_none": 0.6778707504272461
+        },
+        "right_cnn1d": {
+          "predicted_windows": 58,
+          "hold_windows": 10,
+          "hold_rate": 0.14705882352941177,
+          "label_counts": {
+            "walking": 7,
+            "standing": 51,
+            "null": 10
+          },
+          "prob_walking_min": 1.5379226169898175e-05,
+          "prob_walking_median": 0.01155921258032322,
+          "prob_walking_max": 0.9180123805999756,
+          "argmax_counts_before_threshold": {
+            "walking": 12,
+            "standing": 56
+          },
+          "mean_abs_prob_diff_vs_none": 0.154130756855011
+        },
+        "right_lr": {
+          "predicted_windows": 46,
+          "hold_windows": 22,
+          "hold_rate": 0.3235294117647059,
+          "label_counts": {
+            "walking": 14,
+            "standing": 32,
+            "null": 22
+          },
+          "prob_walking_min": 7.567877358428653e-06,
+          "prob_walking_median": 0.38008059339542577,
+          "prob_walking_max": 0.9675242827481176,
+          "argmax_counts_before_threshold": {
+            "walking": 27,
+            "standing": 41
+          },
+          "mean_abs_prob_diff_vs_none": 4.866704305939858e-09
+        }
+      }
+    },
+    "align_gravity_yaw_270": {
+      "description": "중력 정렬 후 SIMUL 중력축 주위 +270° yaw(미검증 후보)",
+      "rotation_matrix": [
+        [
+          -0.5097842070844545,
+          0.6392792566156268,
+          -0.5757100783104686
+        ],
+        [
+          -0.8417198454712652,
+          -0.23229532630837918,
+          0.48738750816482124
+        ],
+        [
+          0.17784196340319658,
+          0.7330490525444089,
+          0.656514525823032
+        ]
+      ],
+      "models": {
+        "right_cnn_lstm": {
+          "predicted_windows": 64,
+          "hold_windows": 4,
+          "hold_rate": 0.058823529411764705,
+          "label_counts": {
+            "walking": 6,
+            "standing": 58,
+            "null": 4
+          },
+          "prob_walking_min": 9.282343671657145e-05,
+          "prob_walking_median": 0.00326883839443326,
+          "prob_walking_max": 0.9896317720413208,
+          "argmax_counts_before_threshold": {
+            "walking": 8,
+            "standing": 60
+          },
+          "mean_abs_prob_diff_vs_none": 0.7115469574928284
+        },
+        "right_cnn1d": {
+          "predicted_windows": 63,
+          "hold_windows": 5,
+          "hold_rate": 0.07352941176470588,
+          "label_counts": {
+            "walking": 6,
+            "standing": 57,
+            "null": 5
+          },
+          "prob_walking_min": 1.0039701919595245e-05,
+          "prob_walking_median": 0.01259288564324379,
+          "prob_walking_max": 0.9620070457458496,
+          "argmax_counts_before_threshold": {
+            "walking": 8,
+            "standing": 60
+          },
+          "mean_abs_prob_diff_vs_none": 0.1465930938720703
+        },
+        "right_lr": {
+          "predicted_windows": 46,
+          "hold_windows": 22,
+          "hold_rate": 0.3235294117647059,
+          "label_counts": {
+            "walking": 14,
+            "standing": 32,
+            "null": 22
+          },
+          "prob_walking_min": 7.567878929710822e-06,
+          "prob_walking_median": 0.3800806013259006,
+          "prob_walking_max": 0.9675242817483597,
+          "argmax_counts_before_threshold": {
+            "walking": 27,
+            "standing": 41
+          },
+          "mean_abs_prob_diff_vs_none": 4.70602180315906e-09
+        }
+      }
+    }
+  },
+  "all_candidate_predictions_csv": "rotation_sensitivity_predictions.csv"
+}

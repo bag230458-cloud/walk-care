@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e9f8e">
+  <meta name="referrer" content="no-referrer">
+  <title>위치·슬리퍼 수신 시험</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">독립 시험 환경 · 포트 8014</p>
+      <h1>스마트폰 위치 · 슬리퍼 수신</h1>
+    </div>
+    <button id="refreshBtn" class="icon-btn" type="button" aria-label="상태 새로고침">↻</button>
+  </header>
+
+  <main>
+    <section id="notice" class="banner" role="status" aria-live="polite"></section>
+
+    <section class="card" aria-labelledby="targetTitle">
+      <div class="row">
+        <h2 id="targetTitle">연결 대상자</h2>
+        <span id="linkPill" class="pill gray">확인 중</span>
+      </div>
+      <div class="field-row">
+        <label for="elderInput">대상자 번호</label>
+        <input id="elderInput" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" value="9">
+        <button id="applyElderBtn" class="btn secondary small" type="button">적용</button>
+      </div>
+      <p id="targetHint" class="hint">불러오는 중…</p>
+      <p id="linkMessage" class="note strong" role="status" aria-live="polite"></p>
+      <dl class="kv three">
+        <div><dt>위치–왼발 시각차</dt><dd id="skewL">—</dd></div>
+        <div><dt>위치–오른발 시각차</dt><dd id="skewR">—</dd></div>
+        <div><dt>위치 기준</dt><dd id="locationBasis">—</dd></div>
+      </dl>
+      <p id="skewHint" class="hint"></p>
+    </section>
+
+    <section class="card" aria-labelledby="gpsTitle">
+      <div class="row">
+        <h2 id="gpsTitle">스마트폰 위치</h2>
+        <span id="gpsPill" class="pill gray">동의 전</span>
+      </div>
+
+      <label class="check" for="consentCheck">
+        <input id="consentCheck" type="checkbox">
+        <span>위치 정보 제공에 동의합니다. 동의하고 전송을 시작하기 전에는 위치를 수집하지 않습니다.</span>
+      </label>
+
+      <div class="actions">
+        <button id="startBtn" class="btn primary" type="button" disabled>동의하고 위치 전송 시작</button>
+        <button id="stopBtn" class="btn secondary" type="button" hidden>전송 중단</button>
+        <button id="withdrawBtn" class="btn danger" type="button" hidden>동의 철회·삭제</button>
+      </div>
+      <p id="consentHint" class="hint"></p>
+
+      <dl class="kv">
+        <div><dt>서버 수집 상태</dt><dd id="collectionState">—</dd></div>
+        <div><dt>저장된 위치 정확도</dt><dd id="accuracyText">—</dd></div>
+        <div><dt>마지막 위치 측정</dt><dd id="lastCapturedText">—</dd></div>
+        <div><dt>마지막 서버 전송</dt><dd id="lastSentText">—</dd></div>
+        <div><dt>위치 나이</dt><dd id="locationAgeText">—</dd></div>
+        <div><dt>현재 좌표 (화면 표시만)</dt><dd id="localCoordsText">—</dd></div>
+      </dl>
+      <p id="gpsMessage" class="note" role="status" aria-live="polite"></p>
+      <p class="hint">정확도가 기준보다 낮으면 전송하지 않습니다. 화면이 잠기거나 앱이 백그라운드로 가면 브라우저가 위치 갱신을 멈출 수 있으며, 화면을 다시 열면 새 위치를 요청합니다. 백그라운드 추적은 하지 않습니다.</p>
+
+      <div id="syntheticBox" class="synthetic" hidden>
+        <h3>합성 위치 전송 <span class="badge amber">테스트 전용 · 실제 GPS 아님</span></h3>
+        <p class="hint">HTTPS가 아니거나 실내에서 위치를 못 잡을 때 통신·연결만 확인하는 용도입니다. 동의 체크 후 사용하세요.</p>
+        <div class="synth-grid">
+          <label>위도<input id="synthLat" type="text" inputmode="decimal" value="37.5665" autocomplete="off"></label>
+          <label>경도<input id="synthLng" type="text" inputmode="decimal" value="126.9780" autocomplete="off"></label>
+          <label>정확도(m)<input id="synthAccuracy" type="text" inputmode="numeric" value="15" autocomplete="off"></label>
+        </div>
+        <button id="synthSendBtn" class="btn secondary" type="button">합성 위치 1회 전송</button>
+        <p id="synthMessage" class="hint" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="sensorTitle">
+      <div class="row">
+        <h2 id="sensorTitle">슬리퍼 수신</h2>
+        <span class="hint">50Hz · 1초 묶음</span>
+      </div>
+      <div class="sensor-grid">
+        <article class="sensor" aria-labelledby="sensorLTitle">
+          <div class="row">
+            <h3 id="sensorLTitle">왼발 <span id="deviceL" class="device-id">—</span></h3>
+            <span id="stateL" class="pill gray">없음</span>
+          </div>
+          <dl class="kv compact">
+            <div><dt>마지막 seq</dt><dd id="seqL">—</dd></div>
+            <div><dt>마지막 수신</dt><dd id="ageL">—</dd></div>
+            <div><dt>RSSI</dt><dd id="rssiL">—</dd></div>
+            <div><dt>샘플</dt><dd id="rateL">—</dd></div>
+            <div><dt>시각 기준</dt><dd id="basisL">—</dd></div>
+            <div><dt>중복 수신</dt><dd id="dupL">—</dd></div>
+          </dl>
+        </article>
+        <article class="sensor" aria-labelledby="sensorRTitle">
+          <div class="row">
+            <h3 id="sensorRTitle">오른발 <span id="deviceR" class="device-id">—</span></h3>
+            <span id="stateR" class="pill gray">없음</span>
+          </div>
+          <dl class="kv compact">
+            <div><dt>마지막 seq</dt><dd id="seqR">—</dd></div>
+            <div><dt>마지막 수신</dt><dd id="ageR">—</dd></div>
+            <div><dt>RSSI</dt><dd id="rssiR">—</dd></div>
+            <div><dt>샘플</dt><dd id="rateR">—</dd></div>
+            <div><dt>시각 기준</dt><dd id="basisR">—</dd></div>
+            <div><dt>중복 수신</dt><dd id="dupR">—</dd></div>
+          </dl>
+        </article>
+      </div>
+      <p id="sensorMessage" class="hint"></p>
+    </section>
+
+    <section class="card" aria-labelledby="nearbyTitle">
+      <div class="row">
+        <h2 id="nearbyTitle">위치 기반 주변 시설 미리보기</h2>
+        <button id="nearbyBtn" class="btn secondary small" type="button">조회</button>
+      </div>
+      <p id="nearbyBasis" class="hint">동의 위치가 유효하면 그 위치 기준, 아니면 준비된 동 중심 기준으로 조회합니다.</p>
+      <ul id="nearbyList" class="facility-list"></ul>
+      <p id="nearbyMessage" class="hint" role="status" aria-live="polite"></p>
+      <p class="footnote">공개 무료급식소 샘플 좌표로 계산한 직선거리입니다. 실제 운영 API·지도·외부 LLM을 호출하지 않으며, 개인 좌표는 이 목록에 넣지 않습니다.</p>
+    </section>
+
+    <details class="card privacy">
+      <summary>개인정보·지원 범위 안내</summary>
+      <ul>
+        <li>위치 권한은 <strong>동의 체크 후 전송 시작 버튼을 누를 때만</strong> 브라우저에 요청합니다. 백그라운드 추적·자동 수집은 하지 않습니다.</li>
+        <li>위치 좌표는 시험 서버 SQLite에만 저장하며, 상태 응답·서버 로그·추천 문맥에는 개인 좌표를 넣지 않습니다.</li>
+        <li>정확도 기준을 넘거나 오래된 위치는 서버가 저장하지 않습니다. 동의를 철회하면 저장된 위치를 즉시 삭제합니다.</li>
+        <li>합성 위치는 화면·연결 시험에만 쓰며 실제 추천 문맥(`recommendation-context`)에는 쓰지 않습니다. 실제 위치는 HTTPS에서만 받습니다.</li>
+        <li>실제 iPhone·Android 브라우저의 위치 API는 <strong>HTTPS(신뢰된 인증서)</strong> 또는 localhost에서만 동작합니다. HTTP 접속 시에는 합성 위치로 통신만 시험할 수 있습니다.</li>
+        <li>이 환경은 로컬 시험용이며 사용자 로그인·기기 등록·실제 v3 백엔드 연동을 대신하지 않습니다.</li>
+      </ul>
+    </details>
+  </main>
+
+  <footer>
+    <p>스마트 슬리퍼 위치 연동 독립 시험 환경 · <span id="serverClock">—</span></p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

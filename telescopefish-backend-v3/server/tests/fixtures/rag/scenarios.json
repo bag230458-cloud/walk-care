@@ -1,0 +1,1995 @@
+{
+  "note": "가상 시연용 분류·검색 독립 검증 fixture. 실제 센서 원문이나 진단 정답이 아니다.",
+  "scenarios": [
+    {
+      "name": "normal_walking",
+      "label": "정상 보행",
+      "inputs": {
+        "collection_status": "virtual",
+        "baseline_steps": 4000,
+        "facts": {
+          "ltc_grade": "unknown",
+          "lives_alone": "unknown",
+          "low_income": "unknown"
+        },
+        "trend": "stable",
+        "days": [
+          {
+            "date": "2026-11-01",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-02",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-03",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-04",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-05",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-06",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-07",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-08",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-09",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-10",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-11",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-12",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-13",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-14",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-15",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-16",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-17",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-18",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-19",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-20",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-21",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-22",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-23",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-24",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-25",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-26",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-27",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-28",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          }
+        ]
+      },
+      "expected": {
+        "blocked": null,
+        "measured": "steady",
+        "type": "steady",
+        "safety": false
+      }
+    },
+    {
+      "name": "sudden_drop",
+      "label": "활동량 급감",
+      "inputs": {
+        "collection_status": "virtual",
+        "baseline_steps": 4000,
+        "facts": {
+          "ltc_grade": "unknown",
+          "lives_alone": "unknown",
+          "low_income": "unknown"
+        },
+        "trend": "sudden_drop",
+        "change_date": "2026-11-29",
+        "days": [
+          {
+            "date": "2026-11-01",
+            "steps": 3400,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-02",
+            "steps": 3600,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-03",
+            "steps": 3800,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-04",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-05",
+            "steps": 4200,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-06",
+            "steps": 4400,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-07",
+            "steps": 4600,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-08",
+            "steps": 3400,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-09",
+            "steps": 3600,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-10",
+            "steps": 3800,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-11",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-12",
+            "steps": 4200,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-13",
+            "steps": 4400,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-14",
+            "steps": 4600,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-15",
+            "steps": 3400,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-16",
+            "steps": 3600,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-17",
+            "steps": 3800,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-18",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-19",
+            "steps": 4200,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-20",
+            "steps": 4400,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-21",
+            "steps": 4600,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-22",
+            "steps": 3400,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-23",
+            "steps": 3600,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-24",
+            "steps": 3800,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-25",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-26",
+            "steps": 4200,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-27",
+            "steps": 4400,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-28",
+            "steps": 4600,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-29",
+            "steps": 1900,
+            "gait_changed": false,
+            "still_max_min": 210,
+            "stance_diff_pct": 4.8,
+            "stride_cv_pct": 3.9,
+            "heel_to_ball_ms": 130
+          },
+          {
+            "date": "2026-11-30",
+            "steps": 1850,
+            "gait_changed": false,
+            "still_max_min": 210,
+            "stance_diff_pct": 4.8,
+            "stride_cv_pct": 3.9,
+            "heel_to_ball_ms": 130
+          }
+        ]
+      },
+      "expected": {
+        "blocked": null,
+        "measured": "outing",
+        "type": "outing",
+        "safety": true
+      }
+    },
+    {
+      "name": "gradual_decline",
+      "label": "점진적 감소",
+      "inputs": {
+        "collection_status": "virtual",
+        "baseline_steps": 4000,
+        "facts": {
+          "ltc_grade": "unknown",
+          "lives_alone": "unknown",
+          "low_income": "unknown"
+        },
+        "trend": "gradual_decline",
+        "change_date": "2026-11-15",
+        "days": [
+          {
+            "date": "2026-11-01",
+            "steps": 3900,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-02",
+            "steps": 3840,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-03",
+            "steps": 3880,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-04",
+            "steps": 3760,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-05",
+            "steps": 3800,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-06",
+            "steps": 3700,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-07",
+            "steps": 3650,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-08",
+            "steps": 3690,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-09",
+            "steps": 3560,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-10",
+            "steps": 3600,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-11",
+            "steps": 3480,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-12",
+            "steps": 3510,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-13",
+            "steps": 3400,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-14",
+            "steps": 3350,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-15",
+            "steps": 3380,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-16",
+            "steps": 3260,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-17",
+            "steps": 3200,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-18",
+            "steps": 3240,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-19",
+            "steps": 3100,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-20",
+            "steps": 3140,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-21",
+            "steps": 3020,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-22",
+            "steps": 2980,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-23",
+            "steps": 3010,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-24",
+            "steps": 2900,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-25",
+            "steps": 2860,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-26",
+            "steps": 2890,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-27",
+            "steps": 2800,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-28",
+            "steps": 2760,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          }
+        ]
+      },
+      "expected": {
+        "blocked": null,
+        "measured": "outing",
+        "type": "outing",
+        "safety": false
+      }
+    },
+    {
+      "name": "unstable_gait",
+      "label": "보행 불안정",
+      "inputs": {
+        "collection_status": "virtual",
+        "baseline_steps": 4000,
+        "facts": {
+          "ltc_grade": "unknown",
+          "lives_alone": "unknown",
+          "low_income": "unknown"
+        },
+        "trend": "stable",
+        "days": [
+          {
+            "date": "2026-11-01",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-02",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-03",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-04",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-05",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-06",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-07",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-08",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-09",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-10",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-11",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-12",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-13",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-14",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-15",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-16",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-17",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-18",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-19",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-20",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-21",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-22",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-23",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-24",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-25",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-26",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-27",
+            "steps": 4000,
+            "gait_changed": true,
+            "still_max_min": 95,
+            "stance_diff_pct": 4.8,
+            "stride_cv_pct": 4.5,
+            "heel_to_ball_ms": 140
+          },
+          {
+            "date": "2026-11-28",
+            "steps": 4000,
+            "gait_changed": true,
+            "still_max_min": 95,
+            "stance_diff_pct": 4.8,
+            "stride_cv_pct": 4.5,
+            "heel_to_ball_ms": 140
+          }
+        ]
+      },
+      "expected": {
+        "blocked": null,
+        "measured": "unstable",
+        "type": "unstable",
+        "safety": false
+      }
+    },
+    {
+      "name": "fall_suspect",
+      "label": "낙상 의심(진단 아님, 자세·보행 불안정 확인 신호)",
+      "inputs": {
+        "collection_status": "virtual",
+        "baseline_steps": 4000,
+        "facts": {
+          "ltc_grade": "unknown",
+          "lives_alone": "unknown",
+          "low_income": "unknown"
+        },
+        "trend": "stable",
+        "days": [
+          {
+            "date": "2026-11-01",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-02",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-03",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-04",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-05",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-06",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-07",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-08",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-09",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-10",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-11",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-12",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-13",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-14",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-15",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-16",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-17",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-18",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-19",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-20",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-21",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-22",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-23",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-24",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-25",
+            "steps": 4000,
+            "gait_changed": true,
+            "still_max_min": 240,
+            "stance_diff_pct": 8.0,
+            "stride_cv_pct": 5.5,
+            "heel_to_ball_ms": 170
+          },
+          {
+            "date": "2026-11-26",
+            "steps": 4000,
+            "gait_changed": true,
+            "still_max_min": 240,
+            "stance_diff_pct": 8.0,
+            "stride_cv_pct": 5.5,
+            "heel_to_ball_ms": 170
+          },
+          {
+            "date": "2026-11-27",
+            "steps": 4000,
+            "gait_changed": true,
+            "still_max_min": 240,
+            "stance_diff_pct": 8.0,
+            "stride_cv_pct": 5.5,
+            "heel_to_ball_ms": 170
+          },
+          {
+            "date": "2026-11-28",
+            "steps": 4000,
+            "gait_changed": true,
+            "still_max_min": 240,
+            "stance_diff_pct": 8.0,
+            "stride_cv_pct": 5.5,
+            "heel_to_ball_ms": 170
+          }
+        ]
+      },
+      "expected": {
+        "blocked": null,
+        "measured": "unstable",
+        "type": "unstable",
+        "safety": true
+      }
+    },
+    {
+      "name": "long_still",
+      "label": "장시간 정지",
+      "inputs": {
+        "collection_status": "virtual",
+        "baseline_steps": 4000,
+        "facts": {
+          "ltc_grade": "unknown",
+          "lives_alone": "unknown",
+          "low_income": "unknown"
+        },
+        "trend": "stable",
+        "days": [
+          {
+            "date": "2026-11-01",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-02",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-03",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-04",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-05",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-06",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-07",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-08",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-09",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-10",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-11",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-12",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-13",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-14",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-15",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-16",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-17",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-18",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-19",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-20",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-21",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-22",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-23",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-24",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-25",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 240,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-26",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 240,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-27",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 240,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-28",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 240,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          }
+        ]
+      },
+      "expected": {
+        "blocked": null,
+        "measured": "steady",
+        "type": "steady",
+        "safety": true
+      }
+    },
+    {
+      "name": "sensor_down",
+      "label": "센서 연결 중단",
+      "inputs": {
+        "collection_status": "stale",
+        "baseline_steps": 4000,
+        "facts": {
+          "ltc_grade": "unknown",
+          "lives_alone": "unknown",
+          "low_income": "unknown"
+        },
+        "trend": "stable",
+        "days": [
+          {
+            "date": "2026-11-01",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-02",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-03",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-04",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-05",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-06",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-07",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-08",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-09",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-10",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-11",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-12",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-13",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-14",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-15",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-16",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-17",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-18",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-19",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-20",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-21",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-22",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-23",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-24",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-25",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-26",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-27",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          },
+          {
+            "date": "2026-11-28",
+            "steps": 4000,
+            "gait_changed": false,
+            "still_max_min": 95,
+            "stance_diff_pct": 3.2,
+            "stride_cv_pct": 3.1,
+            "heel_to_ball_ms": 118
+          }
+        ]
+      },
+      "expected": {
+        "blocked": "no_signal",
+        "measured": null,
+        "type": null,
+        "safety": false
+      }
+    }
+  ],
+  "recommendation_cases": [
+    {
+      "name": "mobility_ltc_yes",
+      "direction": "mobility",
+      "facts": {
+        "ltc_grade": "yes",
+        "lives_alone": "yes",
+        "low_income": "yes"
+      },
+      "virtual_history": [],
+      "expect_group": {
+        "WLF00003248": "first",
+        "WLF00003191": "excluded",
+        "WLF00001093": "first"
+      },
+      "safety": true
+    },
+    {
+      "name": "mobility_ltc_no_low_income_no",
+      "direction": "mobility",
+      "facts": {
+        "ltc_grade": "no",
+        "lives_alone": "unknown",
+        "low_income": "no"
+      },
+      "virtual_history": [],
+      "expect_group": {
+        "WLF00003191": "check",
+        "WLF00003248": "excluded"
+      },
+      "safety": false
+    },
+    {
+      "name": "mobility_virtual_using",
+      "direction": "mobility",
+      "facts": {
+        "ltc_grade": "no",
+        "lives_alone": "yes",
+        "low_income": "yes"
+      },
+      "virtual_history": [
+        {
+          "name": "노인맞춤돌봄서비스",
+          "status": "using"
+        }
+      ],
+      "expect_group": {
+        "WLF00003191": "excluded"
+      },
+      "safety": false
+    }
+  ]
+}

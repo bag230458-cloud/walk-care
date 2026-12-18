@@ -1,0 +1,35 @@
+{
+  "queries": [
+    {
+      "name": "식사",
+      "query": "식사 지원 급식 도시락",
+      "expected": [
+        {"title": "이대종합사회복지관", "section": "facility"},
+        {"title": "시립서대문노인종합복지관", "section": "facility"}
+      ]
+    },
+    {
+      "name": "외출",
+      "query": "노인일자리 및 사회활동 지원사업",
+      "expected": [
+        {"service_id": "WLF00001155", "section": "summary"},
+        {"title": "서울중구시니어클럽", "section": "facility"}
+      ]
+    },
+    {
+      "name": "방문요양",
+      "query": "방문요양 재가급여 장기요양",
+      "expected": [
+        {"service_id": "WLF00002518", "section": "apply"},
+        {"title": "남산재가방문요양", "section": "facility"}
+      ]
+    },
+    {
+      "name": "사회적 고립",
+      "query": "독거노인 안부살핌 사회적 고립",
+      "expected": [
+        {"service_id": "WLF00006237", "section": "summary"}
+      ]
+    }
+  ]
+}

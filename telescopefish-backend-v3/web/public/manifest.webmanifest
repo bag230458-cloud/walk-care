@@ -1,0 +1,10 @@
+{
+  "name": "걸음으로 잇는 돌봄",
+  "short_name": "걸음돌봄",
+  "lang": "ko",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1c2a7a",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

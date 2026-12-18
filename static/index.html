@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#1d6a4f" />
+    <meta name="description" content="효자신 — 신기만 하면 안부를 챙기는 효자. 스마트 슬리퍼로 어르신의 걸음을 살피고 보호자·복지사가 함께 확인하는 돌봄 서비스" />
+    <title>효자신 · 걸음으로 잇는 돌봄</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/static/styles.css" />
+    <script src="/static/js/core.js" defer></script>
+    <script src="/static/js/charts.js" defer></script>
+    <script src="/static/js/login.js" defer></script>
+    <script src="/static/js/elder.js" defer></script>
+    <script src="/static/js/guardian.js" defer></script>
+    <script src="/static/js/worker.js" defer></script>
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <div id="app" aria-live="polite">
+      <div class="boot-screen">
+        <div class="boot-mark" aria-hidden="true">효</div>
+        <p class="boot-title">효자신</p>
+        <p class="boot-sub">신기만 하면 안부를 챙기는 효자</p>
+        <p class="boot-note">화면을 준비하고 있어요…</p>
+      </div>
+    </div>
+    <div id="modal-root"></div>
+    <div id="toast-wrap" class="toast-wrap" aria-live="assertive" aria-atomic="false"></div>
+    <noscript>
+      <div class="noscript">이 화면은 JavaScript가 필요합니다. 서버 상태는 <code>/api/health</code>에서 확인할 수 있습니다.</div>
+    </noscript>
+  </body>
+</html>

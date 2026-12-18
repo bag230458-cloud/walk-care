@@ -1,0 +1,36 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=390"><title>② 관리자 로그인</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><style>
+*{box-sizing:border-box}
+body{margin:0;-webkit-font-smoothing:antialiased}
+.app{letter-spacing:-0.02em;font-feature-settings:"tnum"}
+.app h1,.app h2{letter-spacing:-0.035em}
+.app p{line-height:1.5}
+.app button,.app a{transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .2s,background .2s;-webkit-tap-highlight-color:transparent}
+.app button:active,.app a:active{transform:scale(.97)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.app>div>*{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.app>div>*:nth-child(2){animation-delay:.06s}.app>div>*:nth-child(3){animation-delay:.12s}.app>div>*:nth-child(4){animation-delay:.18s}.app>div>*:nth-child(5){animation-delay:.24s}.app>div>*:nth-child(6){animation-delay:.3s}.app>div>*:nth-child(n+7){animation-delay:.36s}
+@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+.draw{stroke-dasharray:900;animation:draw 1.4s .3s cubic-bezier(.4,0,.2,1) both}
+@keyframes live{0%{box-shadow:0 0 0 0 rgba(79,125,78,.45)}70%{box-shadow:0 0 0 8px rgba(79,125,78,0)}100%{box-shadow:0 0 0 0 rgba(79,125,78,0)}}
+.live{display:inline-block;width:10px;height:10px;border-radius:50%;background:#4F7D4E;animation:live 2s infinite;vertical-align:middle;margin-right:6px}
+@keyframes ring{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.12,1.35);opacity:0}}
+.sos{position:relative;isolation:isolate}
+.sos::before{content:"";position:absolute;inset:0;border-radius:inherit;background:inherit;z-index:-1;animation:ring 2.2s cubic-bezier(.2,.8,.2,1) infinite}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+
+.app>div:first-child>*{animation:none}
+.bar{transform-origin:bottom;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+a{color:#367A73}body{background:#EDECE8;display:flex;justify-content:center;padding:24px 0}.app{border-radius:32px;box-shadow:0 24px 60px rgba(40,36,30,.14)}</style></head><body><div class="app" style="width:390px;height:888px;overflow:hidden;background:#FFFFFF;font-family:'Pretendard Variable',Pretendard,'Noto Sans KR',system-ui,sans-serif;color:#25282C;display:flex;flex-direction:column">
+<div aria-hidden="true" style="height:44px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 26px 0 30px;font-size:15px;font-weight:600;color:#25282C;animation:none"><span>9:41</span><span style="display:flex;gap:6px;align-items:center"><svg width="17" height="11" viewBox="0 0 17 11"><rect x="0" y="7" width="3" height="4" rx="1" fill="#25282C"/><rect x="4.5" y="5" width="3" height="6" rx="1" fill="#25282C"/><rect x="9" y="2.5" width="3" height="8.5" rx="1" fill="#25282C"/><rect x="13.5" y="0" width="3" height="11" rx="1" fill="#25282C"/></svg><svg width="25" height="12" viewBox="0 0 25 12"><rect x=".5" y=".5" width="21" height="11" rx="3.5" fill="none" stroke="#25282C" opacity=".4"/><rect x="2" y="2" width="16" height="8" rx="2" fill="#25282C"/><rect x="23" y="4" width="1.5" height="4" rx=".75" fill="#25282C" opacity=".4"/></svg></span></div>
+<div style="padding:12px 12px 0;display:flex;justify-content:space-between;align-items:center"><button type="button" aria-label="뒤로" style="width:44px;height:44px;border:0;background:none;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#25282C" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div>
+<div style="padding:8px 24px 0;display:flex;flex-direction:column;gap:16px">
+<h1 style="margin:0 0 8px;font-size:26px;font-weight:700;line-height:1.35">관리자<br>로그인</h1>
+<div style="display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;background:#EAF2F0"><span style="width:40px;height:40px;border-radius:12px;background:#FFFFFF;display:flex;align-items:center;justify-content:center;flex:none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#367A73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></span><span style="font-size:15px"><b>서울 중구 복지관</b><br><span style="color:#5C6167;font-size:14px">기관에서 만든 복지사 계정만 쓸 수 있어요</span></span></div>
+<label for="aid" style="font-size:14px;color:#5C6167">복지사 아이디</label><input id="aid" type="text" value="sujin.han" style="margin-top:-8px;min-height:54px;padding:0 16px;border:0;border-radius:14px;background:#F5F4F1;font:inherit;font-size:17px">
+<label for="apw" style="font-size:14px;color:#5C6167">비밀번호</label><input id="apw" type="password" value="password" style="margin-top:-8px;min-height:54px;padding:0 16px;border:0;border-radius:14px;background:#F5F4F1;font:inherit;font-size:17px">
+<p style="margin:0;font-size:14px;color:#5C6167;line-height:1.55">로그인하면 담당 어르신 정보만 보여요. 누가 언제 무엇을 봤는지 이력에 남아요.</p>
+<p style="margin:4px 0 0;text-align:center;font-size:15px;color:#80858B">처음이신가요? <a href="#" style="color:#367A73;font-weight:600;text-decoration:none">관리자 회원가입</a></p>
+</div>
+<div style="margin-top:auto;padding:14px 20px 34px;background:linear-gradient(rgba(255,255,255,0),#FFFFFF 30%)"><button type="button" style="width:100%;min-height:58px;border:0;border-radius:16px;background:#367A73;color:#FFFFFF;font:inherit;font-size:18px;font-weight:700;box-shadow:0 10px 24px rgba(54,122,115,.28)">로그인</button><p style="margin:8px 0 0;text-align:center;font-size:14px;color:#80858B">연결되면 오늘 확인할 어르신 화면으로 이동해요</p></div>
+</div>
+</body></html>

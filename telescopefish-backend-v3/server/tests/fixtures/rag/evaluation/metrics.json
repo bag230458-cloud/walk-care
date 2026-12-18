@@ -1,0 +1,640 @@
+{
+  "note": "독립 fixture 검증 결과. 실제 외부 LLM/공공 API 호출과 실기기 응답 시간은 포함하지 않는다.",
+  "retriever_version": "bm25-k1.5-b0.75-v1",
+  "chunker_version": "c-800-100-v1",
+  "tokenizer_version": "tok-ko23-v1",
+  "search_accuracy_recall_at_5": 1.0,
+  "recommendation_suitability": 1.0,
+  "suitability_passed": 10,
+  "suitability_total": 10,
+  "evidence_consistency": 1.0,
+  "evidence_ok": 145,
+  "recommendation_total": 145,
+  "duplicate_recommendation_rate": 0.0,
+  "duplicate_keys": 0,
+  "rules_and_rag_avg_ms": 0.9272738617645311,
+  "rag_retrieve_avg_ms": 3.08112474886002,
+  "scenarios": [
+    {
+      "name": "normal_walking",
+      "label": "정상 보행",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0,
+      "groups": {},
+      "signals": [
+        {
+          "key": "steps",
+          "label": "하루 걸음 수",
+          "unit": "걸음",
+          "before": 4000,
+          "after": 4000,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "stance_diff_pct",
+          "label": "좌우 발이 닿는 시간 차이",
+          "unit": "%",
+          "before": 3.2,
+          "after": 3.2,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "stride_cv_pct",
+          "label": "걸음 간격의 들쭉날쭉함",
+          "unit": "%",
+          "before": 3.1,
+          "after": 3.1,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "heel_to_ball_ms",
+          "label": "뒤꿈치에서 발볼까지 걸린 시간",
+          "unit": "ms",
+          "before": 118,
+          "after": 118,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "still_max_min",
+          "label": "가장 오래 움직이지 않은 시간",
+          "unit": "분",
+          "before": 95,
+          "after": 95,
+          "worse": false,
+          "period_label": "최근 7일"
+        }
+      ]
+    },
+    {
+      "name": "sudden_drop",
+      "label": "활동량 급감",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": true,
+      "recommendation_count": 15,
+      "evidence_chunks": 5,
+      "groups": {
+        "WLF00001093": "check",
+        "WLF00003191": "check",
+        "WLF00001155": "check",
+        "WLF00006237": "check",
+        "WLF00005567": "check",
+        "(사)대한노인회중구지회부설노인교실": "first",
+        "근화노인교실": "first",
+        "서울중구시니어클럽": "first",
+        "신당종합사회복지관": "first",
+        "약수노인복지관": "first",
+        "유락종합사회복지관": "first",
+        "중림종합사회복지관": "first",
+        "성동종합사회복지관": "check",
+        "종로종합사회복지관": "check",
+        "종로노인종합복지관": "check"
+      },
+      "signals": [
+        {
+          "key": "steps",
+          "label": "하루 걸음 수",
+          "unit": "걸음",
+          "before": 4000,
+          "after": 1875.0,
+          "worse": true,
+          "period_label": "최근 2일"
+        },
+        {
+          "key": "stance_diff_pct",
+          "label": "좌우 발이 닿는 시간 차이",
+          "unit": "%",
+          "before": 3.2,
+          "after": 4.8,
+          "worse": true,
+          "period_label": "최근 2일"
+        },
+        {
+          "key": "stride_cv_pct",
+          "label": "걸음 간격의 들쭉날쭉함",
+          "unit": "%",
+          "before": 3.1,
+          "after": 3.9,
+          "worse": true,
+          "period_label": "최근 2일"
+        },
+        {
+          "key": "heel_to_ball_ms",
+          "label": "뒤꿈치에서 발볼까지 걸린 시간",
+          "unit": "ms",
+          "before": 118.0,
+          "after": 130.0,
+          "worse": false,
+          "period_label": "최근 2일"
+        },
+        {
+          "key": "still_max_min",
+          "label": "가장 오래 움직이지 않은 시간",
+          "unit": "분",
+          "before": 95.0,
+          "after": 210.0,
+          "worse": true,
+          "period_label": "최근 2일"
+        }
+      ]
+    },
+    {
+      "name": "gradual_decline",
+      "label": "점진적 감소",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": false,
+      "recommendation_count": 14,
+      "evidence_chunks": 4,
+      "groups": {
+        "WLF00003191": "check",
+        "WLF00001155": "check",
+        "WLF00006237": "check",
+        "WLF00005567": "check",
+        "(사)대한노인회중구지회부설노인교실": "first",
+        "근화노인교실": "first",
+        "서울중구시니어클럽": "first",
+        "신당종합사회복지관": "first",
+        "약수노인복지관": "first",
+        "유락종합사회복지관": "first",
+        "중림종합사회복지관": "first",
+        "성동종합사회복지관": "check",
+        "종로종합사회복지관": "check",
+        "종로노인종합복지관": "check"
+      },
+      "signals": [
+        {
+          "key": "steps",
+          "label": "하루 걸음 수",
+          "unit": "걸음",
+          "before": 4000,
+          "after": 2890,
+          "worse": true,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "stance_diff_pct",
+          "label": "좌우 발이 닿는 시간 차이",
+          "unit": "%",
+          "before": 3.2,
+          "after": 3.2,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "stride_cv_pct",
+          "label": "걸음 간격의 들쭉날쭉함",
+          "unit": "%",
+          "before": 3.1,
+          "after": 3.1,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "heel_to_ball_ms",
+          "label": "뒤꿈치에서 발볼까지 걸린 시간",
+          "unit": "ms",
+          "before": 118,
+          "after": 118,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "still_max_min",
+          "label": "가장 오래 움직이지 않은 시간",
+          "unit": "분",
+          "before": 95,
+          "after": 95,
+          "worse": false,
+          "period_label": "최근 7일"
+        }
+      ]
+    },
+    {
+      "name": "unstable_gait",
+      "label": "보행 불안정",
+      "ok": true,
+      "blocked": null,
+      "measured": "unstable",
+      "type": "unstable",
+      "safety": false,
+      "recommendation_count": 6,
+      "evidence_chunks": 2,
+      "groups": {
+        "WLF00003191": "check",
+        "WLF00000103": "check",
+        "신당종합사회복지관": "first",
+        "약수노인복지관": "first",
+        "유락종합사회복지관": "first",
+        "중림종합사회복지관": "first"
+      },
+      "signals": [
+        {
+          "key": "steps",
+          "label": "하루 걸음 수",
+          "unit": "걸음",
+          "before": 4000,
+          "after": 4000,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "stance_diff_pct",
+          "label": "좌우 발이 닿는 시간 차이",
+          "unit": "%",
+          "before": 3.2,
+          "after": 3.2,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "stride_cv_pct",
+          "label": "걸음 간격의 들쭉날쭉함",
+          "unit": "%",
+          "before": 3.1,
+          "after": 3.1,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "heel_to_ball_ms",
+          "label": "뒤꿈치에서 발볼까지 걸린 시간",
+          "unit": "ms",
+          "before": 118,
+          "after": 118,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "still_max_min",
+          "label": "가장 오래 움직이지 않은 시간",
+          "unit": "분",
+          "before": 95,
+          "after": 95,
+          "worse": false,
+          "period_label": "최근 7일"
+        }
+      ]
+    },
+    {
+      "name": "fall_suspect",
+      "label": "낙상 의심(진단 아님, 자세·보행 불안정 확인 신호)",
+      "ok": true,
+      "blocked": null,
+      "measured": "unstable",
+      "type": "unstable",
+      "safety": true,
+      "recommendation_count": 7,
+      "evidence_chunks": 3,
+      "groups": {
+        "WLF00001093": "check",
+        "WLF00003191": "check",
+        "WLF00000103": "check",
+        "신당종합사회복지관": "first",
+        "약수노인복지관": "first",
+        "유락종합사회복지관": "first",
+        "중림종합사회복지관": "first"
+      },
+      "signals": [
+        {
+          "key": "steps",
+          "label": "하루 걸음 수",
+          "unit": "걸음",
+          "before": 4000,
+          "after": 4000,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "stance_diff_pct",
+          "label": "좌우 발이 닿는 시간 차이",
+          "unit": "%",
+          "before": 3.2,
+          "after": 8.0,
+          "worse": true,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "stride_cv_pct",
+          "label": "걸음 간격의 들쭉날쭉함",
+          "unit": "%",
+          "before": 3.1,
+          "after": 5.5,
+          "worse": true,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "heel_to_ball_ms",
+          "label": "뒤꿈치에서 발볼까지 걸린 시간",
+          "unit": "ms",
+          "before": 118,
+          "after": 170,
+          "worse": true,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "still_max_min",
+          "label": "가장 오래 움직이지 않은 시간",
+          "unit": "분",
+          "before": 95,
+          "after": 240,
+          "worse": true,
+          "period_label": "최근 7일"
+        }
+      ]
+    },
+    {
+      "name": "long_still",
+      "label": "장시간 정지",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": true,
+      "recommendation_count": 1,
+      "evidence_chunks": 1,
+      "groups": {
+        "WLF00001093": "check"
+      },
+      "signals": [
+        {
+          "key": "steps",
+          "label": "하루 걸음 수",
+          "unit": "걸음",
+          "before": 4000,
+          "after": 4000,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "stance_diff_pct",
+          "label": "좌우 발이 닿는 시간 차이",
+          "unit": "%",
+          "before": 3.2,
+          "after": 3.2,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "stride_cv_pct",
+          "label": "걸음 간격의 들쭉날쭉함",
+          "unit": "%",
+          "before": 3.1,
+          "after": 3.1,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "heel_to_ball_ms",
+          "label": "뒤꿈치에서 발볼까지 걸린 시간",
+          "unit": "ms",
+          "before": 118,
+          "after": 118,
+          "worse": false,
+          "period_label": "최근 7일"
+        },
+        {
+          "key": "still_max_min",
+          "label": "가장 오래 움직이지 않은 시간",
+          "unit": "분",
+          "before": 95,
+          "after": 240,
+          "worse": true,
+          "period_label": "최근 7일"
+        }
+      ]
+    },
+    {
+      "name": "sensor_down",
+      "label": "센서 연결 중단",
+      "ok": true,
+      "blocked": "no_signal",
+      "measured": null,
+      "type": null,
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0,
+      "groups": {},
+      "signals": []
+    },
+    {
+      "name": "mobility_ltc_yes",
+      "ok": true,
+      "groups": {
+        "WLF00001093": "first",
+        "WLF00003191": "excluded",
+        "WLF00003248": "first",
+        "WLF00000103": "first",
+        "WLF00002518": "first"
+      },
+      "recommendation_count": 34
+    },
+    {
+      "name": "mobility_ltc_no_low_income_no",
+      "ok": true,
+      "groups": {
+        "WLF00001093": "check",
+        "WLF00003191": "check",
+        "WLF00003248": "excluded",
+        "WLF00000103": "excluded",
+        "WLF00002518": "excluded"
+      },
+      "recommendation_count": 34
+    },
+    {
+      "name": "mobility_virtual_using",
+      "ok": true,
+      "groups": {
+        "WLF00001093": "first",
+        "WLF00003191": "excluded",
+        "WLF00003248": "excluded",
+        "WLF00000103": "excluded",
+        "WLF00002518": "excluded"
+      },
+      "recommendation_count": 34
+    }
+  ],
+  "queries": [
+    {
+      "name": "식사",
+      "query": "식사 지원 급식 도시락",
+      "recall_at_5": 1.0,
+      "top5": [
+        {
+          "title": "이대종합사회복지관",
+          "service_id": null,
+          "place_id": 44,
+          "section": "facility",
+          "score": 16.723818
+        },
+        {
+          "title": "시립서대문노인종합복지관",
+          "service_id": null,
+          "place_id": 42,
+          "section": "facility",
+          "score": 15.32094
+        },
+        {
+          "title": "사회복지법인 명휘원",
+          "service_id": null,
+          "place_id": 36,
+          "section": "facility",
+          "score": 6.227592
+        },
+        {
+          "title": "서울노인복지센터",
+          "service_id": null,
+          "place_id": 38,
+          "section": "facility",
+          "score": 6.074744
+        },
+        {
+          "title": "종로노인종합복지관",
+          "service_id": null,
+          "place_id": 46,
+          "section": "facility",
+          "score": 6.074744
+        }
+      ]
+    },
+    {
+      "name": "외출",
+      "query": "노인일자리 및 사회활동 지원사업",
+      "recall_at_5": 1.0,
+      "top5": [
+        {
+          "title": "서울중구시니어클럽",
+          "service_id": null,
+          "place_id": 26,
+          "section": "facility",
+          "score": 33.413469
+        },
+        {
+          "title": "노인일자리 및 사회활동 지원사업",
+          "service_id": "WLF00001155",
+          "place_id": null,
+          "section": "summary",
+          "score": 29.028805
+        },
+        {
+          "title": "공공산림가꾸기",
+          "service_id": "WLF00001149",
+          "place_id": null,
+          "section": "summary",
+          "score": 15.260095
+        },
+        {
+          "title": "산림보호지원단",
+          "service_id": "WLF00003251",
+          "place_id": null,
+          "section": "summary",
+          "score": 13.704025
+        },
+        {
+          "title": "일자리창출사업",
+          "service_id": "WLF00003234",
+          "place_id": null,
+          "section": "summary",
+          "score": 12.086468
+        }
+      ]
+    },
+    {
+      "name": "방문요양",
+      "query": "방문요양 재가급여 장기요양",
+      "recall_at_5": 1.0,
+      "top5": [
+        {
+          "title": "남산재가방문요양",
+          "service_id": null,
+          "place_id": 27,
+          "section": "facility",
+          "score": 41.559952
+        },
+        {
+          "title": "구립중림어르신데이케어센터 운영",
+          "service_id": "WLF00002518",
+          "place_id": null,
+          "section": "apply",
+          "score": 39.451116
+        },
+        {
+          "title": "특별현금급여(가족요양비)",
+          "service_id": "WLF00001086",
+          "place_id": null,
+          "section": "summary",
+          "score": 37.470406
+        },
+        {
+          "title": "(A)비지팅엔젤스 서울중구방문요양지점",
+          "service_id": null,
+          "place_id": 6,
+          "section": "facility",
+          "score": 37.347223
+        },
+        {
+          "title": "자식도리재가방문센터",
+          "service_id": null,
+          "place_id": 30,
+          "section": "facility",
+          "score": 33.603149
+        }
+      ]
+    },
+    {
+      "name": "사회적 고립",
+      "query": "독거노인 안부살핌 사회적 고립",
+      "recall_at_5": 1.0,
+      "top5": [
+        {
+          "title": "안부살핌 우편서비스 사업",
+          "service_id": "WLF00006237",
+          "place_id": null,
+          "section": "summary",
+          "score": 26.182267
+        },
+        {
+          "title": "장애인스포츠강좌이용권 지원",
+          "service_id": "WLF00003173",
+          "place_id": null,
+          "section": "summary",
+          "score": 15.170308
+        },
+        {
+          "title": "유선전화(인터넷요금전화포함), 초고속(인터넷통신)요금감면",
+          "service_id": "WLF00006227",
+          "place_id": null,
+          "section": "summary",
+          "score": 15.0829
+        },
+        {
+          "title": "평생교육이용권 지원",
+          "service_id": "WLF00003240",
+          "place_id": null,
+          "section": "summary",
+          "score": 14.282929
+        },
+        {
+          "title": "일자리창출사업",
+          "service_id": "WLF00003234",
+          "place_id": null,
+          "section": "summary",
+          "score": 14.203813
+        }
+      ]
+    }
+  ]
+}

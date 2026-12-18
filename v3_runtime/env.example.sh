@@ -1,0 +1,18 @@
+# 효자신 v3 로컬 시연 환경 예시 (복사해서 env.sh로 저장하고 값을 채운다)
+# 실제 비밀번호·키는 이 파일이나 GitHub에 기록하지 않는다.
+export PGBIN="${PGBIN:-/opt/homebrew/opt/postgresql@17/bin}"
+export PGPORT="${PGPORT:-55440}"
+export V3_DB_NAME="${V3_DB_NAME:-hyojasin_v3}"
+export V3_RUNTIME_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export V3_PGDATA="$V3_RUNTIME_DIR/pgdata"
+export DATABASE_URL="postgresql://postgres@127.0.0.1:$PGPORT/$V3_DB_NAME"
+export MIGRATION_DATABASE_URL="$DATABASE_URL"
+export SECRET_KEY="change-me-to-a-long-random-string"
+export DEMO_PASSWORD="change-me-demo-password"
+export DEVICE_KEYS="SL01-L:change-me-left-key,SL01-R:change-me-right-key"
+export CARE_APP_SCHEMA="care_app"
+export V3_BACKEND_HOST="127.0.0.1"
+export V3_BACKEND_PORT="8101"
+export V3_WEB_HOST="127.0.0.1"
+export V3_WEB_PORT="8100"
+export V3_BACKEND_URL="http://127.0.0.1:8101"

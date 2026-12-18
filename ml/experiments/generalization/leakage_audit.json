@@ -1,0 +1,185 @@
+{
+  "checks": {
+    "participant_disjoint": {
+      "pass": true,
+      "overlap": {
+        "train_validation": [],
+        "train_test": [],
+        "validation_test": []
+      },
+      "union_count": 32
+    },
+    "file_disjoint": {
+      "pass": true,
+      "overlap": {
+        "train_validation": [],
+        "train_test": [],
+        "validation_test": []
+      },
+      "multi_owner_files": {}
+    },
+    "window_duplicates": {
+      "pass": true,
+      "cross_split_duplicate_hashes": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "within_split_duplicate_flag": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      }
+    },
+    "feature_vector_duplicates": {
+      "pass": true,
+      "cross_split_duplicate_hashes": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "metadata_alignment_ml_dl": {
+      "train": {
+        "same_len": true,
+        "same_metadata": true,
+        "n": 19934
+      },
+      "validation": {
+        "same_len": true,
+        "same_metadata": true,
+        "n": 3697
+      },
+      "test": {
+        "same_len": true,
+        "same_metadata": true,
+        "n": 4725
+      }
+    },
+    "sliding_window_overlap": {
+      "pass": true,
+      "note": "2초 윈도우·1초 이동으로 같은 분할 내 인접 윈도우 50% 중첩. 참여자·파일 단위 분리로 train/test 간 중첩은 없음. 평가 윈도우 간 상관으로 유효 표본 수 감소 가능.",
+      "feature_step_seconds": 1.0,
+      "window_seconds": 2.0
+    },
+    "label_based_segmentation": {
+      "pass": true,
+      "note": "연속 같은 라벨 구간별로 윈도우를 생성하므로 라벨 경계/전환 윈도우가 학습·평가에서 제외됨. train/test 누수는 아니지만 실제 연속 스트림에서는 전환 구간이 존재하므로 별도 Continuous Stream Test에서 검증 필요.",
+      "detail": {
+        "data": "windows generated per contiguous single-label run; no window crosses activity labels",
+        "segments_by_split": {
+          "train": {
+            "segments": 803,
+            "segments_with_multiple_labels": 0
+          },
+          "validation": {
+            "segments": 129,
+            "segments_with_multiple_labels": 0
+          },
+          "test": {
+            "segments": 252,
+            "segments_with_multiple_labels": 0
+          }
+        }
+      }
+    },
+    "dl_normalization_train_only": {
+      "pass": true,
+      "differs_from_val_test": true,
+      "note": "prepare_dl_windows.py에서 train split에서만 계산했고 saved 통계는 train float32 누적 통계와 최대 mean 0.053·std 0.027 차이(수치 정밀도), val/test 통계와는 최대 1.07 차이로 명확히 구분됨. 라벨 누수 아님.",
+      "train_mean_max_abs_diff": 0.052697775481407305,
+      "train_std_max_abs_diff": 0.02668226200145618
+    },
+    "ml_scaler_train_only": {
+      "pass": true,
+      "selected_feature_count": 36
+    },
+    "feature_selection": {
+      "pass": true,
+      "note": "특징 순위는 train으로 학습한 LogisticRegression 표준화 계수, k 선택은 validation만 사용. test는 k 선택에 미사용.",
+      "selection_method": "rank features by absolute standardized coefficient of train-fit logistic regression; evaluate top-k on validation only; choose highest validation macro F1 then balanced accuracy then smaller k",
+      "selected_k": 36,
+      "validation_k_scores_used": [
+        8,
+        12,
+        16,
+        20,
+        24,
+        30,
+        36,
+        42,
+        49
+      ]
+    },
+    "label_or_id_in_input_features": {
+      "pass": true,
+      "suspicious_features": [],
+      "feature_count": 49
+    },
+    "filter_causality": {
+      "pass": false,
+      "issue": "app/imu_preprocess.py lowpass_filter가 sosfiltfilt(zero-phase)를 사용해 같은 연속 구간의 미래 샘플을 참조함. 오프라인 학습/평가에는 train/test 누수는 아니지만 실시간 스트림에는 비인과적이므로 Continuous Stream Test에서 인과적 sosfilt로 별도 검증.",
+      "file": "app/imu_preprocess.py"
+    },
+    "model_selection_test_usage": {
+      "pass": true,
+      "note": "최종 모델 선정은 validation Macro F1/Balanced/Accuracy와 모델 크기 기준이며 test 정확도 지표는 선정에 사용하지 않음. 단 train_models.py/compare_models.py에서 추론 시간 tie-break에 test 세트 입력을 사용한 코드 경로가 있어 엄밀히는 latency 측정에 test가 쓰임(정답 라벨·성능 지표는 미사용, 크기에서 이미 선정 결정).",
+      "final_selected": "logistic_regression_selected",
+      "selection_rule": "validation macro F1, then validation balanced accuracy, validation accuracy; tie-break smaller deployment model size then faster CPU latency. Test metrics reported only after selection."
+    },
+    "existing_2d_artifacts_untouched": {
+      "note": "2D 산출물은 이번 검증에서 수정하지 않았고 검증 결과는 ml/experiments 이하에 별도 저장.",
+      "model_json_sha256": "cb1e6e4a98de7dba4fed940cb8a277595bd30197512a0328b2985700768b1468",
+      "model_metadata_sha256": "9c8ca9a788fb74837c2b3f9b02942e3fcadeea635ce8d3f43b73b2a87dcb5707",
+      "feature_selection_sha256": "e97548bddd31dddf4d03e02291e05538b32b28d742aa8d5aa60afd42bfa19124"
+    }
+  },
+  "split": {
+    "seed": 42,
+    "method": "participant-level random split before window generation; 22/5/5 of 32 participants",
+    "train_participants": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      21,
+      23,
+      24,
+      25,
+      29,
+      30
+    ],
+    "validation_participants": [
+      5,
+      10,
+      18,
+      22,
+      28
+    ],
+    "test_participants": [
+      7,
+      19,
+      26,
+      27,
+      31
+    ],
+    "source": "SIMUL CC-BY-SA-4.0 commit ee7eb4e89bf33a17cafb4268207b802773427493"
+  },
+  "window_counts": {
+    "train": 19934,
+    "validation": 3697,
+    "test": 4725
+  }
+}

@@ -1,0 +1,9 @@
+# 실제 비밀값이 들어가는 파일(양발 설정 포함)
+slipper/secrets*.h
+!slipper/secrets.example.h
+
+# 빌드 산출물
+build/
+*.bin
+*.elf
+*.map

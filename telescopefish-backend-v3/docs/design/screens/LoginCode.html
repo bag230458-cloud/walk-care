@@ -1,0 +1,40 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=390"><title>② 어르신 로그인 · 연결 코드</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><style>
+*{box-sizing:border-box}
+body{margin:0;-webkit-font-smoothing:antialiased}
+.app{letter-spacing:-0.02em;font-feature-settings:"tnum"}
+.app h1,.app h2{letter-spacing:-0.035em}
+.app p{line-height:1.5}
+.app button,.app a{transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .2s,background .2s;-webkit-tap-highlight-color:transparent}
+.app button:active,.app a:active{transform:scale(.97)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.app>div>*{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.app>div>*:nth-child(2){animation-delay:.06s}.app>div>*:nth-child(3){animation-delay:.12s}.app>div>*:nth-child(4){animation-delay:.18s}.app>div>*:nth-child(5){animation-delay:.24s}.app>div>*:nth-child(6){animation-delay:.3s}.app>div>*:nth-child(n+7){animation-delay:.36s}
+@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+.draw{stroke-dasharray:900;animation:draw 1.4s .3s cubic-bezier(.4,0,.2,1) both}
+@keyframes live{0%{box-shadow:0 0 0 0 rgba(79,125,78,.45)}70%{box-shadow:0 0 0 8px rgba(79,125,78,0)}100%{box-shadow:0 0 0 0 rgba(79,125,78,0)}}
+.live{display:inline-block;width:10px;height:10px;border-radius:50%;background:#4F7D4E;animation:live 2s infinite;vertical-align:middle;margin-right:6px}
+@keyframes ring{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.12,1.35);opacity:0}}
+.sos{position:relative;isolation:isolate}
+.sos::before{content:"";position:absolute;inset:0;border-radius:inherit;background:inherit;z-index:-1;animation:ring 2.2s cubic-bezier(.2,.8,.2,1) infinite}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+
+.app>div:first-child>*{animation:none}
+.bar{transform-origin:bottom;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+a{color:#367A73}body{background:#EDECE8;display:flex;justify-content:center;padding:24px 0}.app{border-radius:32px;box-shadow:0 24px 60px rgba(40,36,30,.14)}</style></head><body><div class="app" style="width:390px;height:888px;overflow:hidden;background:#FFFFFF;font-family:'Pretendard Variable',Pretendard,'Noto Sans KR',system-ui,sans-serif;color:#25282C;display:flex;flex-direction:column">
+<div aria-hidden="true" style="height:44px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 26px 0 30px;font-size:15px;font-weight:600;color:#25282C;animation:none"><span>9:41</span><span style="display:flex;gap:6px;align-items:center"><svg width="17" height="11" viewBox="0 0 17 11"><rect x="0" y="7" width="3" height="4" rx="1" fill="#25282C"/><rect x="4.5" y="5" width="3" height="6" rx="1" fill="#25282C"/><rect x="9" y="2.5" width="3" height="8.5" rx="1" fill="#25282C"/><rect x="13.5" y="0" width="3" height="11" rx="1" fill="#25282C"/></svg><svg width="25" height="12" viewBox="0 0 25 12"><rect x=".5" y=".5" width="21" height="11" rx="3.5" fill="none" stroke="#25282C" opacity=".4"/><rect x="2" y="2" width="16" height="8" rx="2" fill="#25282C"/><rect x="23" y="4" width="1.5" height="4" rx=".75" fill="#25282C" opacity=".4"/></svg></span></div>
+<div style="padding:12px 12px 0;display:flex;justify-content:space-between;align-items:center"><button type="button" aria-label="뒤로" style="width:44px;height:44px;border:0;background:none;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#25282C" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div>
+<div style="padding:8px 24px 0;display:flex;flex-direction:column;gap:20px">
+<h1 style="margin:0;font-size:30px;font-weight:700;line-height:1.35">복지사에게 받은<br>숫자 6개를 눌러 주세요</h1>
+<div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px">
+<div style="height:64px;border-radius:14px;background:#EAF2F0;border:2px solid #367A73;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700">4</div>
+<div style="height:64px;border-radius:14px;background:#EAF2F0;border:2px solid #367A73;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700">8</div>
+<div style="height:64px;border-radius:14px;background:#EAF2F0;border:2px solid #367A73;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700">2</div>
+<div style="height:64px;border-radius:14px;background:#F5F4F1;border:2px solid #F5F4F1"></div>
+<div style="height:64px;border-radius:14px;background:#F5F4F1;border:2px solid #F5F4F1"></div>
+<div style="height:64px;border-radius:14px;background:#F5F4F1;border:2px solid #F5F4F1"></div>
+</div>
+<p style="margin:0;font-size:18px;color:#5C6167">6개를 다 누르면 바로 내 화면이 열려요.<br>다음부터는 코드 없이 열려요.</p>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px"><button type="button" style="min-height:64px;border:0;border-radius:16px;background:#F5F4F1;font:inherit;font-size:28px;font-weight:700;color:#25282C">1</button><button type="button" style="min-height:64px;border:0;border-radius:16px;background:#F5F4F1;font:inherit;font-size:28px;font-weight:700;color:#25282C">2</button><button type="button" style="min-height:64px;border:0;border-radius:16px;background:#F5F4F1;font:inherit;font-size:28px;font-weight:700;color:#25282C">3</button><button type="button" style="min-height:64px;border:0;border-radius:16px;background:#F5F4F1;font:inherit;font-size:28px;font-weight:700;color:#25282C">4</button><button type="button" style="min-height:64px;border:0;border-radius:16px;background:#F5F4F1;font:inherit;font-size:28px;font-weight:700;color:#25282C">5</button><button type="button" style="min-height:64px;border:0;border-radius:16px;background:#F5F4F1;font:inherit;font-size:28px;font-weight:700;color:#25282C">6</button><button type="button" style="min-height:64px;border:0;border-radius:16px;background:#F5F4F1;font:inherit;font-size:28px;font-weight:700;color:#25282C">7</button><button type="button" style="min-height:64px;border:0;border-radius:16px;background:#F5F4F1;font:inherit;font-size:28px;font-weight:700;color:#25282C">8</button><button type="button" style="min-height:64px;border:0;border-radius:16px;background:#F5F4F1;font:inherit;font-size:28px;font-weight:700;color:#25282C">9</button><span></span><button type="button" style="min-height:64px;border:0;border-radius:16px;background:#F5F4F1;font:inherit;font-size:28px;font-weight:700;color:#25282C">0</button><button type="button" aria-label="지우기" style="min-height:64px;border:0;border-radius:16px;background:#F5F4F1;font:inherit;font-size:20px;color:#25282C">지우기</button></div>
+</div>
+</div>
+</body></html>

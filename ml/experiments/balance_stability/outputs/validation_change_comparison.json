@@ -1,0 +1,209 @@
+{
+  "schema_version": "balance_validation_change_comparison_v1",
+  "before_snapshot": "outputs/before_validation/right_foot_balance_summary_v2.json",
+  "after_summary": "outputs/right_foot_balance_summary.json",
+  "actual_data_invariants": {
+    "heel_gait_contact_count": {
+      "before": 58,
+      "after": 58,
+      "delta": 0.0
+    },
+    "ball_gait_contact_count": {
+      "before": 22,
+      "after": 22,
+      "delta": 0.0
+    },
+    "heel_saturation_ratio": {
+      "before": 0.4663768115942029,
+      "after": 0.4663768115942029,
+      "delta": 0.0
+    },
+    "ball_saturation_ratio": {
+      "before": 0.7455072463768115,
+      "after": 0.7455072463768115,
+      "delta": 0.0
+    },
+    "note": "실제 데이터의 원시 접촉 이벤트 수와 포화율은 동일하며, 아래 변경은 페어링·게이트·추가 진단 해석의 변화다."
+  },
+  "heel_ball_pairing": {
+    "before": {
+      "pair_count": 18,
+      "delay_mean_ms": 333.3333333333333,
+      "delay_median_ms": 140.0,
+      "delay_min_ms": 60.0,
+      "delay_max_ms": 940.0,
+      "delay_cv": 0.9516301802696256,
+      "quality": "limited"
+    },
+    "after": {
+      "pair_count": 18,
+      "delay_mean_ms": 226.66666666666666,
+      "delay_median_ms": 120.0,
+      "delay_min_ms": 20.0,
+      "delay_max_ms": 940.0,
+      "delay_cv": 1.039862913509629,
+      "quality": "limited"
+    },
+    "delta": {
+      "pair_count": 0.0,
+      "delay_mean_ms": -106.66666666666666,
+      "delay_median_ms": -20.0,
+      "delay_min_ms": -40.0,
+      "delay_max_ms": 0.0,
+      "delay_cv": 0.08823273324000325
+    },
+    "legacy_pair_count": 18,
+    "legacy_cross_cycle_pair_count": 4,
+    "legacy_valid_pair_count": 14,
+    "new_valid_pair_count": 18,
+    "reassigned_valid_pair_count": 4,
+    "rejected_pair_count": 4,
+    "rejected_reason_counts": {
+      "ball_onset_not_before_next_heel_onset": 4
+    },
+    "interpretation": "기존 18쌍 중 4쌍은 다음 heel 접촉이 먼저 시작해 교차주기로 제외했다. 같은 주기의 올바른 heel에 다시 연결된 4쌍이 있어 유효 쌍 수는 18로 유지되지만 구성과 지연 통계는 달라졌다."
+  },
+  "time_gap_and_missing_gates": {
+    "before_gap_rule": {
+      "max_time_gap_ms": 1000.0,
+      "actual_gap_count_in_summary": 0
+    },
+    "after_gap_rule": {
+      "gap_threshold_ms": 30.0,
+      "actual_gap_count": 0,
+      "total_gap_missing_ms": 0.0,
+      "gap_affected_contact_event_count_right_heel": 0,
+      "nonfinite_affected_contact_event_count_right_heel": 0
+    },
+    "synthetic_half_second_gap_regression": {
+      "test": "ml/experiments/balance_stability/tests/test_balance_features.py::test_half_second_gap_invalidates_contact_instead_of_inflating_to_600ms",
+      "before_behavior_removed": "500ms gap inside contact was counted as 600ms event and did not block valid/RAG",
+      "after_behavior": "gap event invalidated (gap_affected_contact_event_count=1), duration stats max=100ms, interval spanning gap excluded, quality limited, RAG excluded"
+    },
+    "synthetic_nonfinite_missing_regression": {
+      "test": "ml/experiments/balance_stability/tests/test_balance_features.py::test_nonfinite_missing_samples_invalidate_contact_and_regularity_intervals",
+      "after_behavior": "nonfinite-spanning contact invalidated, intervals spanning missing block excluded, autocorrelation withheld, quality limited, RAG excluded"
+    }
+  },
+  "support_basis_separation": {
+    "before_bilateral_fields": [
+      "double_support_ratio",
+      "left_single_support_ratio",
+      "right_single_support_ratio"
+    ],
+    "after_bilateral_blocks": [
+      "gait_timing",
+      "heel_only_support",
+      "observed_sites_support",
+      "gyro_activity_ratio"
+    ],
+    "after_heel_only_basis": "heel_contact_only_not_whole_foot",
+    "after_observed_sites_basis": "heel_or_ball_contact_at_two_measured_sites_not_whole_plantar_foot",
+    "actual_bilateral_available_before": false,
+    "actual_bilateral_available_after": false,
+    "actual_reason": "left_foot_data_missing",
+    "full_plantar_contact_available": false,
+    "synthetic_difference": {
+      "test": "ml/experiments/balance_stability/tests/test_balance_features.py::test_bilateral_support_basis_and_gait_metrics_are_distinct",
+      "heel_only_double_support_ratio": 0.0,
+      "observed_sites_double_support_ratio_gt_zero": true
+    }
+  },
+  "sensor_site_and_saturation_diagnostics": {
+    "present_before": false,
+    "after_right_site_effect": {
+      "available": true,
+      "full_plantar_contact_available": false,
+      "full_plantar_contact_reason": "heel_and_ball_two_point_sensors_do_not_observe_the_whole_plantar_surface",
+      "heel_contact_ratio": 0.48695652173913045,
+      "ball_contact_ratio": 0.9698550724637681,
+      "heel_vs_ball_contact_ratio_delta_pp": -48.289855072463766,
+      "both_heel_and_ball_contact_ratio": 0.4727536231884058,
+      "either_heel_or_ball_contact_ratio": 0.9840579710144928,
+      "heel_only_contact_ratio": 0.014202898550724638,
+      "ball_only_contact_ratio": 0.4971014492753623,
+      "neither_contact_ratio": 0.015942028985507246,
+      "basis": "two_measured_sites_only_heel_ball"
+    },
+    "after_right_saturation_ablation": {
+      "heel": {
+        "raw_gait_contact_count": 58,
+        "masked_gait_contact_count": 0,
+        "raw_contact_duration_ms": {
+          "count": 58,
+          "mean": 340.7068965517241,
+          "median": 210.0,
+          "std": 342.55560880658686,
+          "cv": 1.0054261075240138,
+          "min": 60.0,
+          "max": 1700.0
+        },
+        "masked_contact_duration_ms": {
+          "count": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "cv": null,
+          "min": null,
+          "max": null
+        },
+        "masked_quality": "unavailable"
+      },
+      "ball": {
+        "raw_gait_contact_count": 22,
+        "masked_gait_contact_count": 7,
+        "raw_contact_duration_ms": {
+          "count": 22,
+          "mean": 2245.4545454545455,
+          "median": 1070.0,
+          "std": 2852.464209436413,
+          "cv": 1.270328190437269,
+          "min": 360.0,
+          "max": 12280.0
+        },
+        "masked_contact_duration_ms": {
+          "count": 7,
+          "mean": 497.14285714285717,
+          "median": 500.0,
+          "std": 84.46711713768276,
+          "cv": 0.16990512067924693,
+          "min": 360.0,
+          "max": 600.0
+        },
+        "masked_quality": "limited"
+      }
+    }
+  },
+  "rag_gate": {
+    "before_eligible_groups": [],
+    "after_eligible_groups": [],
+    "before_excluded_groups": [
+      "left_foot",
+      "right_heel_contact_timing",
+      "right_ball_contact_timing",
+      "right_gyro_activity_rest",
+      "right_gyro_pressure_alignment",
+      "right_heel_ball_onset_timing",
+      "bilateral_heel_contact_balance",
+      "pressure_load_distribution"
+    ],
+    "after_excluded_groups": [
+      "left_foot",
+      "right_heel_contact_timing",
+      "right_ball_contact_timing",
+      "right_gyro_activity_rest",
+      "right_gyro_pressure_alignment",
+      "right_heel_ball_onset_timing",
+      "bilateral_heel_gait_timing",
+      "bilateral_heel_only_support",
+      "bilateral_observed_sites_support",
+      "bilateral_gyro_activity_ratio",
+      "pressure_load_distribution",
+      "sensor_site_saturation_diagnostics"
+    ],
+    "before_excluded_count": 8,
+    "after_excluded_count": 12,
+    "regression_test": "ml/experiments/balance_stability/tests/test_csv_analysis.py::test_ingest_side_quality_issues_block_rag_even_with_nominally_valid_config"
+  },
+  "conclusion": "실제 데이터에서 RAG 허용 지표는 수정 전후 모두 0개다. 페어링은 교차주기 4쌍을 제거·재연결했고, 0.5초 결측은 접촉/간격/규칙성에서 제외되며, 지지 비율은 heel-only와 두 관측 지점 기준으로 분리했고, 포화·측정 위치 영향 진단을 추가했다."
+}

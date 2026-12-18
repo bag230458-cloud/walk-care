@@ -1,0 +1,219 @@
+===== verify_real_flow.py
+PASS worker today: elder B is first priority
+PASS worker today: partial score range 50~65 shown
+PASS worker today: unresolved escalation label shown
+PASS elder detail: partial score range + reason
+PASS elder detail: missing items listed
+PASS elder detail: activity change summary
+PASS elder detail: live sensor shows 미수신
+PASS elder detail: gyro not provided clearly marked
+PASS elder detail: link to AI review
+PASS case detail: case 6 loaded
+PASS case detail: consult placeholder shown
+PASS case detail: link to same review
+PASS review: 4 real service candidates
+PASS review: nearby place candidates shown
+PASS review: public evidence quotes visible without expanding
+PASS review: AI explanation separated from public data
+PASS review: approve disabled before selection
+plan: [('141', '노인맞춤돌봄서비스', 'rejected'), ('142', '노인일자리 및 사회활동 지원사업', 'approved'), ('143', '안부살핌 우편서비스 사업', 'held'), ('144', '정신건강 심리상담 바우처사업', 'rejected')]
+PASS review: approve button shows count 1
+PASS review: approve button enabled
+PASS review: confirm modal shows elder/approved service/message
+PASS review: save success notice
+PASS review: exactly one approved card
+PASS verify server: exactly one approved service
+PASS verify server: one held service
+PASS verify server: two rejected services
+PASS verify server: guardian1 sees only approved service
+PASS guardian: approval notification unread
+PASS guardian: exactly one approved service card
+PASS guardian: card is the approved service
+PASS guardian: non-approved service hidden (노인맞춤돌봄서비스)
+PASS guardian: non-approved service hidden (안부살핌 우편서비스 사업)
+PASS guardian: non-approved service hidden (정신건강 심리상담 바우처사업)
+PASS guardian: internal reasons not exposed
+PASS guardian detail: eligibility notice + approval/eligibility distinction
+PASS guardian detail: guardian message shown
+PASS guardian detail: public data quotes shown
+PASS guardian detail: official link + help request buttons
+PASS guardian: official application page opened (['https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001155&wlfareInfoReldBztpCd=01'])
+PASS guardian: opened message shown, not completed
+PASS guardian: help request success + time
+PASS guardian: help request button disabled after success
+PASS guardian: help request persists after reload
+PASS verify server: guardian1 request help_requested
+PASS worker requests: 1 request for approved service
+PASS worker requests: request status visible
+PASS worker requests: advanced to application_in_progress
+PASS guardian detail: sees application_in_progress
+PASS guardian detail: sees institution_confirmed
+PASS other guardian: no approved services
+PASS other guardian: direct access blocked
+ERRORS (excluding expected 403 from other-guardian direct access): []
+PASS no unexpected console/page errors
+===== verify_responsive.py
+--- width 360
+PASS 360px worker today no overflow (0)
+PASS 360px worker review list no overflow (0)
+PASS 360px review list only before selection
+PASS 360px review detail only after selection
+PASS 360px review back button visible
+PASS 360px worker review detail no overflow (0)
+PASS 360px worker approve buttons >= 58px (min 58.0)
+PASS 360px worker approve buttons no text clipping
+PASS 360px worker decision buttons >= 44px (min 44.0)
+PASS 360px worker decision buttons no text clipping
+PASS 360px worker filter buttons >= 44px (min 44.0)
+PASS 360px worker filter buttons no text clipping
+PASS 360px worker elder detail no overflow (0)
+PASS 360px guardian list no overflow (0)
+PASS 360px guardian max-width <= 480 (360.0)
+PASS 360px guardian side padding 20px (20px)
+PASS 360px guardian body font >= 17px (17)
+PASS 360px guardian detail no overflow (0)
+PASS 360px guardian buttons >= 44px (min 58.0)
+PASS 360px guardian primary buttons >= 58px (min 58.0)
+PASS 360px guardian buttons no text clipping
+PASS 360px elder no overflow (0)
+PASS 360px admin no overflow (0)
+--- width 390
+PASS 390px worker today no overflow (0)
+PASS 390px worker review list no overflow (0)
+PASS 390px review list only before selection
+PASS 390px review detail only after selection
+PASS 390px review back button visible
+PASS 390px worker review detail no overflow (0)
+PASS 390px worker approve buttons >= 58px (min 58.0)
+PASS 390px worker approve buttons no text clipping
+PASS 390px worker decision buttons >= 44px (min 44.0)
+PASS 390px worker decision buttons no text clipping
+PASS 390px worker filter buttons >= 44px (min 44.0)
+PASS 390px worker filter buttons no text clipping
+PASS 390px worker elder detail no overflow (0)
+PASS 390px guardian list no overflow (0)
+PASS 390px guardian max-width <= 480 (390.0)
+PASS 390px guardian side padding 20px (20px)
+PASS 390px guardian body font >= 17px (17)
+PASS 390px guardian detail no overflow (0)
+PASS 390px guardian buttons >= 44px (min 58.0)
+PASS 390px guardian primary buttons >= 58px (min 58.0)
+PASS 390px guardian buttons no text clipping
+PASS 390px elder no overflow (0)
+PASS 390px admin no overflow (0)
+--- width 768
+PASS 768px worker today no overflow (0)
+PASS 768px worker review list no overflow (0)
+PASS 768px review list only before selection
+PASS 768px review detail only after selection
+PASS 768px review back button visible
+PASS 768px worker review detail no overflow (0)
+PASS 768px worker approve buttons >= 58px (min 58.0)
+PASS 768px worker approve buttons no text clipping
+PASS 768px worker decision buttons >= 44px (min 44.0)
+PASS 768px worker decision buttons no text clipping
+PASS 768px worker filter buttons >= 44px (min 44.0)
+PASS 768px worker filter buttons no text clipping
+PASS 768px worker elder detail no overflow (0)
+PASS 768px guardian list no overflow (0)
+PASS 768px guardian max-width <= 480 (480.0)
+PASS 768px guardian side padding 20px (20px)
+PASS 768px guardian body font >= 17px (17)
+PASS 768px guardian detail no overflow (0)
+PASS 768px guardian buttons >= 44px (min 58.0)
+PASS 768px guardian primary buttons >= 58px (min 58.0)
+PASS 768px guardian buttons no text clipping
+PASS 768px elder no overflow (0)
+PASS 768px admin no overflow (0)
+--- width 1280
+PASS 1280px worker today no overflow (0)
+PASS 1280px worker review list no overflow (0)
+PASS 1280px review list+detail side by side
+PASS 1280px review detail right of list
+PASS 1280px worker review detail no overflow (0)
+PASS 1280px worker approve buttons >= 58px (min 58.0)
+PASS 1280px worker approve buttons no text clipping
+PASS 1280px worker decision buttons >= 44px (min 44.0)
+PASS 1280px worker decision buttons no text clipping
+PASS 1280px worker filter buttons >= 44px (min 44.0)
+PASS 1280px worker filter buttons no text clipping
+PASS 1280px worker elder detail no overflow (0)
+PASS 1280px guardian list no overflow (0)
+PASS 1280px guardian max-width <= 480 (480.0)
+PASS 1280px guardian side padding 20px (20px)
+PASS 1280px guardian body font >= 17px (17)
+PASS 1280px guardian detail no overflow (0)
+PASS 1280px guardian buttons >= 44px (min 58.0)
+PASS 1280px guardian primary buttons >= 58px (min 58.0)
+PASS 1280px guardian buttons no text clipping
+PASS 1280px elder no overflow (0)
+PASS 1280px admin no overflow (0)
+--- width 1440
+PASS 1440px worker today no overflow (0)
+PASS 1440px worker review list no overflow (0)
+PASS 1440px review list+detail side by side
+PASS 1440px review detail right of list
+PASS 1440px worker review detail no overflow (0)
+PASS 1440px worker approve buttons >= 58px (min 58.0)
+PASS 1440px worker approve buttons no text clipping
+PASS 1440px worker decision buttons >= 44px (min 44.0)
+PASS 1440px worker decision buttons no text clipping
+PASS 1440px worker filter buttons >= 44px (min 44.0)
+PASS 1440px worker filter buttons no text clipping
+PASS 1440px worker elder detail no overflow (0)
+PASS 1440px guardian list no overflow (0)
+PASS 1440px guardian max-width <= 480 (480.0)
+PASS 1440px guardian side padding 20px (20px)
+PASS 1440px guardian body font >= 17px (17)
+PASS 1440px guardian detail no overflow (0)
+PASS 1440px guardian buttons >= 44px (min 58.0)
+PASS 1440px guardian primary buttons >= 58px (min 58.0)
+PASS 1440px guardian buttons no text clipping
+PASS 1440px elder no overflow (0)
+PASS 1440px admin no overflow (0)
+ERRORS: []
+PASS no console/page errors
+===== verify_other_screens.py
+PASS elder 9: live 미수신 guidance
+PASS elder 9: gyro not provided
+PASS elder 9: pressure values all 미수신 (got ['미수신', '미수신', '미수신', '미수신'])
+PASS elder 9: no fake values
+PASS tools: scenario + reset command
+PASS tools: real case + live9 status
+PASS tools API check cases: 실서버 GET /cases
+PASS tools API check score: 돌봄 필요도
+PASS tools API check live9: received_at:null
+PASS tools API check welfare: 실서버 GET /welfare/services
+PASS tools API check places: 실서버 GET /places/nearby
+PASS tools API check weather: 실서버 GET /weather/alerts
+PASS elder2: current state shown
+PASS elder2: today steps 1,850 shown
+PASS elder2: slipper connection state shown
+PASS elder2: activity comparison honest
+PASS elder2: status selection connected to real server
+PASS elder2: 6 status buttons enabled
+PASS elder2: emergency guidance
+PASS elder1: slipper no signal / 미수신
+PASS elder1: location consent off
+PASS admin: 9 elders
+PASS admin: live sensor status
+PASS admin: location metadata
+PASS admin tools: real status + reset guidance
+PASS guardian1: approved service + institution_confirmed status
+PASS guardian1: connected elder current state
+ERRORS: []
+PASS no console/page errors
+===== e2e_elder_reports
+PASS elder2: 6 status buttons + SOS button enabled
+PASS elder2: sick confirmation modal
+PASS elder2: sick report success message
+PASS elder2: last report card updated
+PASS elder2: ok report success without modal
+PASS elder1: SOS confirmation modal with 119 guidance
+PASS elder1: SOS report success
+PASS elder1: SOS case id shown
+ERRORS: []
+PASS no console/page errors
+===== summary
+PASS total: 202
+FAIL total: 0

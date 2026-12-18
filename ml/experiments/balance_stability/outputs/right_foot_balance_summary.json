@@ -1,0 +1,901 @@
+{
+  "schema_version": "balance_summary_v3",
+  "generated_from": "ml/experiments/right_foot/outputs/actual_processed.npz",
+  "scope": "actual_right_foot_single_session_exploratory_balance_features",
+  "analysis_schema_version": "balance_stability_analysis_v3",
+  "generated_at_unix_sec": 1797623996.611547,
+  "not_for_diagnosis": true,
+  "input": {
+    "input_type": "processed_npz",
+    "n_samples": 3450,
+    "duration_ms": 68980.0,
+    "time_gap_count": 0,
+    "gap_threshold_ms": 30.0,
+    "left_present": false,
+    "right_gyro_input": "gyro_bias_corrected",
+    "independent_ground_truth": false,
+    "pressure_calibration_confirmed": false,
+    "pressure_thresholds_validated": false
+  },
+  "time": {
+    "n_samples": 3450,
+    "t_ms_first": 26001.0,
+    "t_ms_last": 94981.0,
+    "duration_ms": 68980.0,
+    "median_dt_ms": 20.0,
+    "gap_threshold_ms": 30.0,
+    "gap_count": 0,
+    "total_gap_missing_ms": 0.0,
+    "gaps": []
+  },
+  "rag_eligible_metric_groups": [],
+  "rag_excluded_metric_groups": [
+    "left_foot",
+    "right_heel_contact_timing",
+    "right_ball_contact_timing",
+    "right_gyro_activity_rest",
+    "right_gyro_pressure_alignment",
+    "right_heel_ball_onset_timing",
+    "bilateral_heel_gait_timing",
+    "bilateral_heel_only_support",
+    "bilateral_observed_sites_support",
+    "bilateral_gyro_activity_ratio",
+    "pressure_load_distribution",
+    "sensor_site_saturation_diagnostics"
+  ],
+  "rag_excluded": [
+    {
+      "metric_group": "left_foot",
+      "quality": "unavailable",
+      "rag_eligible": false,
+      "reasons": [
+        "left_foot_data_missing"
+      ]
+    },
+    {
+      "metric_group": "right_heel_contact_timing",
+      "quality": "limited",
+      "rag_eligible": false,
+      "reasons": [
+        "pressure_calibration_unconfirmed",
+        "pressure_thresholds_unvalidated",
+        "pressure_saturation_ratio_0.466_above_0.10"
+      ],
+      "saturation_ratio": 0.4663768115942029
+    },
+    {
+      "metric_group": "right_ball_contact_timing",
+      "quality": "limited",
+      "rag_eligible": false,
+      "reasons": [
+        "pressure_calibration_unconfirmed",
+        "pressure_thresholds_unvalidated",
+        "pressure_saturation_ratio_0.746_above_0.10"
+      ],
+      "saturation_ratio": 0.7455072463768115
+    },
+    {
+      "metric_group": "right_gyro_activity_rest",
+      "quality": "limited",
+      "rag_eligible": false,
+      "reasons": [
+        "gyro_calibration_unconfirmed",
+        "gyro_axis_calibration_unconfirmed",
+        "gyro_rest_threshold_unvalidated",
+        "gyro_activity_threshold_unvalidated"
+      ]
+    },
+    {
+      "metric_group": "right_gyro_pressure_alignment",
+      "quality": "limited",
+      "rag_eligible": false,
+      "reasons": [
+        "heel_contact_quality_not_valid",
+        "gyro_quality_not_valid"
+      ]
+    },
+    {
+      "metric_group": "right_heel_ball_onset_timing",
+      "quality": "limited",
+      "rag_eligible": false,
+      "reasons": [
+        "heel_contact_quality_not_valid",
+        "ball_contact_quality_not_valid"
+      ]
+    },
+    {
+      "metric_group": "bilateral_heel_gait_timing",
+      "quality": "unavailable",
+      "rag_eligible": false,
+      "reasons": [
+        "left_foot_data_missing"
+      ]
+    },
+    {
+      "metric_group": "bilateral_heel_only_support",
+      "quality": "unavailable",
+      "rag_eligible": false,
+      "reasons": [
+        "left_foot_data_missing"
+      ]
+    },
+    {
+      "metric_group": "bilateral_observed_sites_support",
+      "quality": "unavailable",
+      "rag_eligible": false,
+      "reasons": [
+        "left_foot_data_missing"
+      ]
+    },
+    {
+      "metric_group": "bilateral_gyro_activity_ratio",
+      "quality": "unavailable",
+      "rag_eligible": false,
+      "reasons": [
+        "left_foot_data_missing"
+      ]
+    },
+    {
+      "metric_group": "pressure_load_distribution",
+      "quality": "blocked",
+      "rag_eligible": false,
+      "reasons": [
+        "load_force_calibration_and_load_mapping_not_available",
+        "pressure_calibration_unconfirmed",
+        "pressure_thresholds_unvalidated",
+        "left_heel_saturation_unknown",
+        "left_ball_saturation_unknown",
+        "right_heel_saturation_0.466_above_0.10",
+        "right_ball_saturation_0.746_above_0.10"
+      ]
+    },
+    {
+      "metric_group": "sensor_site_saturation_diagnostics",
+      "quality": "diagnostic_only",
+      "rag_eligible": false,
+      "reasons": [
+        "diagnostic_sensitivity_analysis_not_a_validated_metric_group"
+      ]
+    }
+  ],
+  "sides": {
+    "left": {
+      "available": false,
+      "reason": "left_foot_data_missing"
+    },
+    "right": {
+      "available": true,
+      "heel": {
+        "sensor": "right_heel",
+        "available": true,
+        "quality": "limited",
+        "quality_reasons": [
+          "pressure_calibration_unconfirmed",
+          "pressure_thresholds_unvalidated",
+          "pressure_saturation_ratio_0.466_above_0.10"
+        ],
+        "rag_eligible": false,
+        "saturation_ratio": 0.4663768115942029,
+        "near_saturation_ratio": 0.4681159420289855,
+        "contact_high_adc": 2048.0,
+        "contact_low_adc": 1024.0,
+        "initial_contact_at_start": true,
+        "open_contact_at_end": false,
+        "tainted_open_at_end": false,
+        "contact_ratio": 0.48695652173913045,
+        "contact_count_all": 59,
+        "gait_contact_count": 58,
+        "gap_affected_contact_event_count": 0,
+        "nonfinite_affected_contact_event_count": 0,
+        "discontinuity_excluded_interval_count": 0,
+        "nonfinite_sample_count": 0,
+        "contact_duration_ms": {
+          "count": 58,
+          "mean": 340.7068965517241,
+          "median": 210.0,
+          "std": 342.55560880658686,
+          "cv": 1.0054261075240138,
+          "min": 60.0,
+          "max": 1700.0
+        },
+        "contact_interval_ms": {
+          "count": 57,
+          "mean": 953.3333333333334,
+          "median": 920.0,
+          "std": 563.6514206285727,
+          "cv": 0.5912427489110903,
+          "min": 80.0,
+          "max": 2520.0
+        },
+        "threshold_sensitivity": {
+          "thresholds": [
+            {
+              "high_frac": 0.35,
+              "low_frac": 0.175,
+              "high_adc": 1433.25,
+              "low_adc": 716.625,
+              "gait_contact_count": 58,
+              "median_contact_duration_ms": 210.0
+            },
+            {
+              "high_frac": 0.5,
+              "low_frac": 0.25,
+              "high_adc": 2047.5,
+              "low_adc": 1023.75,
+              "gait_contact_count": 58,
+              "median_contact_duration_ms": 210.0
+            },
+            {
+              "high_frac": 0.65,
+              "low_frac": 0.325,
+              "high_adc": 2661.75,
+              "low_adc": 1330.875,
+              "gait_contact_count": 57,
+              "median_contact_duration_ms": 220.0
+            }
+          ],
+          "gait_contact_count_range": [
+            57,
+            58
+          ],
+          "stability": "low"
+        },
+        "periodicity_autocorr": {
+          "peak_lag_ms": 1680.0,
+          "peak_corr": 0.4337606590167387,
+          "method": "binary_contact_autocorrelation"
+        }
+      },
+      "ball": {
+        "sensor": "right_ball",
+        "available": true,
+        "quality": "limited",
+        "quality_reasons": [
+          "pressure_calibration_unconfirmed",
+          "pressure_thresholds_unvalidated",
+          "pressure_saturation_ratio_0.746_above_0.10"
+        ],
+        "rag_eligible": false,
+        "saturation_ratio": 0.7455072463768115,
+        "near_saturation_ratio": 0.7533333333333333,
+        "contact_high_adc": 2048.0,
+        "contact_low_adc": 1024.0,
+        "initial_contact_at_start": true,
+        "open_contact_at_end": false,
+        "tainted_open_at_end": false,
+        "contact_ratio": 0.9698550724637681,
+        "contact_count_all": 23,
+        "gait_contact_count": 22,
+        "gap_affected_contact_event_count": 0,
+        "nonfinite_affected_contact_event_count": 0,
+        "discontinuity_excluded_interval_count": 0,
+        "nonfinite_sample_count": 0,
+        "contact_duration_ms": {
+          "count": 22,
+          "mean": 2245.4545454545455,
+          "median": 1070.0,
+          "std": 2852.464209436413,
+          "cv": 1.270328190437269,
+          "min": 360.0,
+          "max": 12280.0
+        },
+        "contact_interval_ms": {
+          "count": 21,
+          "mean": 2399.0476190476193,
+          "median": 1220.0,
+          "std": 2879.718744140038,
+          "cv": 1.2003591430516234,
+          "min": 440.0,
+          "max": 12300.0
+        },
+        "threshold_sensitivity": {
+          "thresholds": [
+            {
+              "high_frac": 0.35,
+              "low_frac": 0.175,
+              "high_adc": 1433.25,
+              "low_adc": 716.625,
+              "gait_contact_count": 22,
+              "median_contact_duration_ms": 1070.0
+            },
+            {
+              "high_frac": 0.5,
+              "low_frac": 0.25,
+              "high_adc": 2047.5,
+              "low_adc": 1023.75,
+              "gait_contact_count": 22,
+              "median_contact_duration_ms": 1070.0
+            },
+            {
+              "high_frac": 0.65,
+              "low_frac": 0.325,
+              "high_adc": 2661.75,
+              "low_adc": 1330.875,
+              "gait_contact_count": 22,
+              "median_contact_duration_ms": 1070.0
+            }
+          ],
+          "gait_contact_count_range": [
+            22,
+            22
+          ],
+          "stability": "low"
+        },
+        "periodicity_autocorr": {
+          "peak_lag_ms": 640.0,
+          "peak_corr": 0.1678113869636518,
+          "method": "binary_contact_autocorrelation"
+        }
+      },
+      "heel_ball_pattern": {
+        "available": true,
+        "pair_count": 18,
+        "candidate_pair_count_before_cycle_gate": 18,
+        "legacy_pairing_comparison": {
+          "legacy_pair_count": 18,
+          "legacy_cross_cycle_pair_count": 4,
+          "legacy_cross_cycle_pairs": [
+            {
+              "reason": "ball_onset_not_before_next_heel_onset",
+              "heel_start_ms": 50301.0,
+              "next_heel_start_ms": 51001.0,
+              "candidate_ball_start_ms": 51101.0,
+              "candidate_delay_ms": 800.0
+            },
+            {
+              "reason": "ball_onset_not_before_next_heel_onset",
+              "heel_start_ms": 87021.0,
+              "next_heel_start_ms": 87101.0,
+              "candidate_ball_start_ms": 87121.0,
+              "candidate_delay_ms": 100.0
+            },
+            {
+              "reason": "ball_onset_not_before_next_heel_onset",
+              "heel_start_ms": 92761.0,
+              "next_heel_start_ms": 93101.0,
+              "candidate_ball_start_ms": 93541.0,
+              "candidate_delay_ms": 780.0
+            },
+            {
+              "reason": "ball_onset_not_before_next_heel_onset",
+              "heel_start_ms": 93101.0,
+              "next_heel_start_ms": 93901.0,
+              "candidate_ball_start_ms": 94021.0,
+              "candidate_delay_ms": 920.0
+            }
+          ],
+          "legacy_valid_pair_count": 14,
+          "new_valid_pair_count": 18,
+          "reassigned_valid_pair_count": 4
+        },
+        "rejected_pair_count": 4,
+        "rejected_reason_counts": {
+          "ball_onset_not_before_next_heel_onset": 4
+        },
+        "rejected_pairs": [
+          {
+            "reason": "ball_onset_not_before_next_heel_onset",
+            "heel_start_ms": 50301.0,
+            "next_heel_start_ms": 51001.0,
+            "candidate_ball_start_ms": 51101.0,
+            "candidate_delay_ms": 800.0
+          },
+          {
+            "reason": "ball_onset_not_before_next_heel_onset",
+            "heel_start_ms": 87021.0,
+            "next_heel_start_ms": 87101.0,
+            "candidate_ball_start_ms": 87121.0,
+            "candidate_delay_ms": 100.0
+          },
+          {
+            "reason": "ball_onset_not_before_next_heel_onset",
+            "heel_start_ms": 92761.0,
+            "next_heel_start_ms": 93101.0,
+            "candidate_ball_start_ms": 93541.0,
+            "candidate_delay_ms": 780.0
+          },
+          {
+            "reason": "ball_onset_not_before_next_heel_onset",
+            "heel_start_ms": 93101.0,
+            "next_heel_start_ms": 93901.0,
+            "candidate_ball_start_ms": 94021.0,
+            "candidate_delay_ms": 920.0
+          }
+        ],
+        "unpaired_heel_count": 40,
+        "pairs": [
+          {
+            "heel_start_ms": 43481.0,
+            "heel_end_ms": 43881.0,
+            "ball_start_ms": 43641.0,
+            "delay_ms": 160.0,
+            "next_heel_start_ms": 43921.0
+          },
+          {
+            "heel_start_ms": 43921.0,
+            "heel_end_ms": 44301.0,
+            "ball_start_ms": 44861.0,
+            "delay_ms": 940.0,
+            "next_heel_start_ms": 45181.0
+          },
+          {
+            "heel_start_ms": 45181.0,
+            "heel_end_ms": 45381.0,
+            "ball_start_ms": 45301.0,
+            "delay_ms": 120.0,
+            "next_heel_start_ms": 46081.0
+          },
+          {
+            "heel_start_ms": 46081.0,
+            "heel_end_ms": 46261.0,
+            "ball_start_ms": 46721.0,
+            "delay_ms": 640.0,
+            "next_heel_start_ms": 47241.0
+          },
+          {
+            "heel_start_ms": 47241.0,
+            "heel_end_ms": 47481.0,
+            "ball_start_ms": 47401.0,
+            "delay_ms": 160.0,
+            "next_heel_start_ms": 48201.0
+          },
+          {
+            "heel_start_ms": 48201.0,
+            "heel_end_ms": 48261.0,
+            "ball_start_ms": 48581.0,
+            "delay_ms": 380.0,
+            "next_heel_start_ms": 48981.0
+          },
+          {
+            "heel_start_ms": 51001.0,
+            "heel_end_ms": 51241.0,
+            "ball_start_ms": 51101.0,
+            "delay_ms": 100.0,
+            "next_heel_start_ms": 51721.0
+          },
+          {
+            "heel_start_ms": 52801.0,
+            "heel_end_ms": 53881.0,
+            "ball_start_ms": 52921.0,
+            "delay_ms": 120.0,
+            "next_heel_start_ms": 54721.0
+          },
+          {
+            "heel_start_ms": 54721.0,
+            "heel_end_ms": 54821.0,
+            "ball_start_ms": 54821.0,
+            "delay_ms": 100.0,
+            "next_heel_start_ms": 54841.0
+          },
+          {
+            "heel_start_ms": 56401.0,
+            "heel_end_ms": 57401.0,
+            "ball_start_ms": 56521.0,
+            "delay_ms": 120.0,
+            "next_heel_start_ms": 58201.0
+          },
+          {
+            "heel_start_ms": 58201.0,
+            "heel_end_ms": 58301.0,
+            "ball_start_ms": 58261.0,
+            "delay_ms": 60.0,
+            "next_heel_start_ms": 59061.0
+          },
+          {
+            "heel_start_ms": 60061.0,
+            "heel_end_ms": 60701.0,
+            "ball_start_ms": 60121.0,
+            "delay_ms": 60.0,
+            "next_heel_start_ms": 61001.0
+          },
+          {
+            "heel_start_ms": 79381.0,
+            "heel_end_ms": 79461.0,
+            "ball_start_ms": 79461.0,
+            "delay_ms": 80.0,
+            "next_heel_start_ms": 79821.0
+          },
+          {
+            "heel_start_ms": 86061.0,
+            "heel_end_ms": 86141.0,
+            "ball_start_ms": 86441.0,
+            "delay_ms": 380.0,
+            "next_heel_start_ms": 87021.0
+          },
+          {
+            "heel_start_ms": 87101.0,
+            "heel_end_ms": 87161.0,
+            "ball_start_ms": 87121.0,
+            "delay_ms": 20.0,
+            "next_heel_start_ms": 87821.0
+          },
+          {
+            "heel_start_ms": 90561.0,
+            "heel_end_ms": 90641.0,
+            "ball_start_ms": 90641.0,
+            "delay_ms": 80.0,
+            "next_heel_start_ms": 90661.0
+          },
+          {
+            "heel_start_ms": 93101.0,
+            "heel_end_ms": 93161.0,
+            "ball_start_ms": 93541.0,
+            "delay_ms": 440.0,
+            "next_heel_start_ms": 93901.0
+          },
+          {
+            "heel_start_ms": 93901.0,
+            "heel_end_ms": 94021.0,
+            "ball_start_ms": 94021.0,
+            "delay_ms": 120.0,
+            "next_heel_start_ms": 94041.0
+          }
+        ],
+        "cycle_gate": {
+          "require_ball_onset_before_next_heel_onset": true,
+          "reject_pair_spanning_sample_gap": true,
+          "max_pair_ms": 1000.0
+        },
+        "quality": "limited",
+        "quality_reasons": [
+          "heel_contact_quality_not_valid",
+          "ball_contact_quality_not_valid"
+        ],
+        "rag_eligible": false,
+        "delay_ms": {
+          "count": 18,
+          "mean": 226.66666666666666,
+          "median": 120.0,
+          "std": 235.70226039551585,
+          "cv": 1.039862913509629,
+          "min": 20.0,
+          "max": 940.0
+        },
+        "not_clinically_validated": true,
+        "note": "heel 접촉 시작 후 최대 1초 이내이면서 다음 heel 접촉 시작 전에 시작하는 첫 ball 접촉만 1:1로 쌍으로 본다. 기존 방식에서 다음 heel이 먼저 시작한 쌍은 제거하고, 해당 ball이 같은 주기의 다음 heel에 속하면 그 heel과 다시 연결한다. 쌍 간격에 시간 gap이 있으면 제외한다."
+      },
+      "gyro": {
+        "available": true,
+        "quality": "limited",
+        "quality_reasons": [
+          "gyro_calibration_unconfirmed",
+          "gyro_axis_calibration_unconfirmed",
+          "gyro_rest_threshold_unvalidated",
+          "gyro_activity_threshold_unvalidated"
+        ],
+        "rag_eligible": false,
+        "input_source": "gyro_bias_corrected",
+        "gyro_bias_correction": "not_applied_by_this_module_use_bias_corrected_input_if_available",
+        "magnitude_rad_s": {
+          "count": 3450,
+          "mean": 0.748714376229601,
+          "median": 0.07854029677323371,
+          "std": 1.1605547070315096,
+          "cv": 1.5500633404100865,
+          "min": 0.0004931528770495614,
+          "max": 7.283451060046207,
+          "p05": 0.00655676038848841,
+          "p95": 3.228826995618227
+        },
+        "high_activity_threshold_rad_s": 0.5,
+        "high_activity_ratio": 0.33507246376811595,
+        "rest_threshold_rad_s": 0.2,
+        "rest_min_ms": 1000.0,
+        "rest_ratio": 0.6171014492753624,
+        "stop_period_count": 4,
+        "stop_duration_ms": {
+          "count": 4,
+          "mean": 6310.0,
+          "median": 4570.0,
+          "std": 5774.088672682469,
+          "cv": 0.9150695202349397,
+          "min": 1060.0,
+          "max": 15040.0
+        },
+        "stop_periods": [
+          {
+            "start_ms": 26001.0,
+            "end_ms": 41041.0,
+            "duration_ms": 15040.0,
+            "started_at_recording_start": true,
+            "open_at_end": false
+          },
+          {
+            "start_ms": 49201.0,
+            "end_ms": 50261.0,
+            "duration_ms": 1060.0,
+            "started_at_recording_start": false,
+            "open_at_end": false
+          },
+          {
+            "start_ms": 60221.0,
+            "end_ms": 68221.0,
+            "duration_ms": 8000.0,
+            "started_at_recording_start": false,
+            "open_at_end": false
+          },
+          {
+            "start_ms": 85001.0,
+            "end_ms": 86141.0,
+            "duration_ms": 1140.0,
+            "started_at_recording_start": false,
+            "open_at_end": false
+          }
+        ],
+        "stop_period_note": "저회전 구간은 자이로 크기 기준 휴지 후보이며, 독립 관찰로 '정지'가 검증된 것은 아니다.",
+        "gyro_contact_alignment": {
+          "available": true,
+          "quality": "limited",
+          "quality_reasons": [
+            "heel_contact_quality_not_valid",
+            "gyro_quality_not_valid"
+          ],
+          "rag_eligible": false,
+          "contact_events_checked": 58,
+          "aligned_event_count": 39,
+          "aligned_event_rate": 0.6724137931034483,
+          "gyro_peak_magnitude_rad_s": {
+            "count": 58,
+            "mean": 2.3309108988287823,
+            "median": 2.7316096034170436,
+            "std": 1.8468381058956942,
+            "cv": 0.7923246258892516,
+            "min": 0.020271286699677867,
+            "max": 7.283451060046207
+          },
+          "gyro_peak_lag_ms": {
+            "count": 58,
+            "mean": 18.275862068965516,
+            "median": 50.0,
+            "std": 127.91616234774274,
+            "cv": 6.9991862416689425,
+            "min": -200.0,
+            "max": 200.0
+          },
+          "definition": "heel 접촉 시작 ±200.0ms 구간의 최대 자이로 크기가 0.5 rad/s 이상이면 정렬로 셈(탐색적, 정확도 라벨 아님)"
+        }
+      }
+    }
+  },
+  "bilateral": {
+    "schema_version": "bilateral_analysis_v3",
+    "available": false,
+    "reason": "left_foot_data_missing",
+    "quality": "unavailable",
+    "quality_reasons": [
+      "left_foot_data_missing"
+    ],
+    "rag_eligible": false,
+    "rag_eligible_groups": [],
+    "gait_timing": {
+      "available": false,
+      "reason": "left_foot_data_missing",
+      "quality": "unavailable",
+      "quality_reasons": [
+        "left_foot_data_missing"
+      ],
+      "rag_eligible": false,
+      "left_right_heel_contact_duration_asymmetry_ms": null,
+      "left_right_heel_contact_duration_asymmetry_pct": null,
+      "left_right_mean_heel_contact_duration_ms": {
+        "left": null,
+        "right": null
+      },
+      "left_right_alternating_step_interval_ms": {
+        "count": 0,
+        "mean": null,
+        "median": null,
+        "std": null,
+        "cv": null,
+        "min": null,
+        "max": null
+      },
+      "left_right_alternating_step_interval_cv": null,
+      "left_step_interval_ms": {
+        "count": 0,
+        "mean": null,
+        "median": null,
+        "std": null,
+        "cv": null,
+        "min": null,
+        "max": null
+      },
+      "right_step_interval_ms": {
+        "count": 0,
+        "mean": null,
+        "median": null,
+        "std": null,
+        "cv": null,
+        "min": null,
+        "max": null
+      },
+      "gap_excluded_alternating_interval_count": 0,
+      "gap_excluded_left_interval_count": 0,
+      "gap_excluded_right_interval_count": 0
+    },
+    "heel_only_support": {
+      "available": false,
+      "reason": "left_foot_data_missing",
+      "quality": "unavailable",
+      "quality_reasons": [
+        "left_foot_data_missing"
+      ],
+      "rag_eligible": false,
+      "basis": "heel_contact_only_not_whole_foot",
+      "heel_double_support_ratio": null,
+      "heel_left_single_support_ratio": null,
+      "heel_right_single_support_ratio": null,
+      "heel_neither_contact_ratio": null,
+      "left_heel_contact_ratio": null,
+      "right_heel_contact_ratio": null
+    },
+    "observed_sites_support": {
+      "available": false,
+      "reason": "left_foot_data_missing",
+      "quality": "unavailable",
+      "quality_reasons": [
+        "left_foot_data_missing"
+      ],
+      "rag_eligible": false,
+      "basis": "heel_or_ball_contact_at_two_measured_sites_not_whole_plantar_foot",
+      "observed_sites_double_support_ratio": null,
+      "observed_sites_left_single_support_ratio": null,
+      "observed_sites_right_single_support_ratio": null,
+      "observed_sites_neither_contact_ratio": null,
+      "left_observed_site_contact_ratio": null,
+      "right_observed_site_contact_ratio": null
+    },
+    "gyro_activity_ratio": {
+      "available": false,
+      "reason": "left_foot_data_missing",
+      "quality": "unavailable",
+      "quality_reasons": [
+        "left_foot_data_missing"
+      ],
+      "rag_eligible": false,
+      "left_right_gyro_activity_ratio": null
+    },
+    "support_basis_note": "heel_only_support는 뒤꿈치 센서 접촉 상태만의 비율이고, observed_sites_support는 heel 또는 ball 두 관측 지점 중 하나 이상 접촉한 비율이다. 어느 것도 발 전체 접지면(중족/외측 등)을 직접 관측한 값이 아니다."
+  },
+  "pressure_load": {
+    "available": false,
+    "quality": "blocked",
+    "quality_reasons": [
+      "load_force_calibration_and_load_mapping_not_available",
+      "pressure_calibration_unconfirmed",
+      "pressure_thresholds_unvalidated",
+      "left_heel_saturation_unknown",
+      "left_ball_saturation_unknown",
+      "right_heel_saturation_0.466_above_0.10",
+      "right_ball_saturation_0.746_above_0.10"
+    ],
+    "rag_eligible": false,
+    "reasons": [
+      "load_force_calibration_and_load_mapping_not_available",
+      "pressure_calibration_unconfirmed",
+      "pressure_thresholds_unvalidated",
+      "left_heel_saturation_unknown",
+      "left_ball_saturation_unknown",
+      "right_heel_saturation_0.466_above_0.10",
+      "right_ball_saturation_0.746_above_0.10"
+    ],
+    "left_load_ratio": null,
+    "right_load_ratio": null,
+    "left_right_load_asymmetry_index": null,
+    "note": "ADC 값을 kgf/하중으로 바꾸는 힘 보정이 없으므로 절대/상대 하중 비율을 산출하지 않는다. 힘 보정·비포화·검증 후 별도 구현이 필요하다."
+  },
+  "sensor_design_validation": {
+    "schema_version": "pressure_sensor_design_validation_v1",
+    "not_for_rag_evidence": true,
+    "sides": {
+      "left": {
+        "side": "left",
+        "available": false,
+        "reason": "left_pressure_data_missing"
+      },
+      "right": {
+        "side": "right",
+        "available": true,
+        "not_for_rag_evidence": true,
+        "site_effect": {
+          "available": true,
+          "full_plantar_contact_available": false,
+          "full_plantar_contact_reason": "heel_and_ball_two_point_sensors_do_not_observe_the_whole_plantar_surface",
+          "heel_contact_ratio": 0.48695652173913045,
+          "ball_contact_ratio": 0.9698550724637681,
+          "heel_vs_ball_contact_ratio_delta_pp": -48.289855072463766,
+          "both_heel_and_ball_contact_ratio": 0.4727536231884058,
+          "either_heel_or_ball_contact_ratio": 0.9840579710144928,
+          "heel_only_contact_ratio": 0.014202898550724638,
+          "ball_only_contact_ratio": 0.4971014492753623,
+          "neither_contact_ratio": 0.015942028985507246,
+          "basis": "two_measured_sites_only_heel_ball"
+        },
+        "saturation_ablation": {
+          "heel": {
+            "available": true,
+            "method": "samples_at_or_above_saturation_adc_set_missing_and_reanalyzed_without_filling",
+            "raw_quality": "limited",
+            "raw_saturation_ratio": 0.4663768115942029,
+            "masked_missing_ratio": 0.4663768115942029,
+            "masked_quality": "unavailable",
+            "masked_quality_reasons": [
+              "too_few_contact_events",
+              "pressure_calibration_unconfirmed",
+              "pressure_thresholds_unvalidated",
+              "threshold_sensitivity_high",
+              "nonfinite_values_1609"
+            ],
+            "raw_gait_contact_count": 58,
+            "masked_gait_contact_count": 0,
+            "raw_contact_duration_ms": {
+              "count": 58,
+              "mean": 340.7068965517241,
+              "median": 210.0,
+              "std": 342.55560880658686,
+              "cv": 1.0054261075240138,
+              "min": 60.0,
+              "max": 1700.0
+            },
+            "masked_contact_duration_ms": {
+              "count": 0,
+              "mean": null,
+              "median": null,
+              "std": null,
+              "cv": null,
+              "min": null,
+              "max": null
+            },
+            "gap_affected_contact_event_count": 0,
+            "nonfinite_affected_contact_event_count": 45
+          },
+          "ball": {
+            "available": true,
+            "method": "samples_at_or_above_saturation_adc_set_missing_and_reanalyzed_without_filling",
+            "raw_quality": "limited",
+            "raw_saturation_ratio": 0.7455072463768115,
+            "masked_missing_ratio": 0.7455072463768115,
+            "masked_quality": "limited",
+            "masked_quality_reasons": [
+              "pressure_calibration_unconfirmed",
+              "pressure_thresholds_unvalidated",
+              "nonfinite_values_2572"
+            ],
+            "raw_gait_contact_count": 22,
+            "masked_gait_contact_count": 7,
+            "raw_contact_duration_ms": {
+              "count": 22,
+              "mean": 2245.4545454545455,
+              "median": 1070.0,
+              "std": 2852.464209436413,
+              "cv": 1.270328190437269,
+              "min": 360.0,
+              "max": 12280.0
+            },
+            "masked_contact_duration_ms": {
+              "count": 7,
+              "mean": 497.14285714285717,
+              "median": 500.0,
+              "std": 84.46711713768276,
+              "cv": 0.16990512067924693,
+              "min": 360.0,
+              "max": 600.0
+            },
+            "gap_affected_contact_event_count": 0,
+            "nonfinite_affected_contact_event_count": 16
+          }
+        },
+        "note": "측정 위치 영향은 두 관측 지점의 접촉 상태 비율 차이로, 포화 영향은 포화 샘플을 결측 처리해 재분석한 민감도 분석으로 확인한다. 이는 보정/정답이 아니며, 발 전체 접지면은 두 센서로 관측되지 않는다."
+      }
+    },
+    "note": "센서 측정 위치와 포화가 접촉/지지 비율에 미치는 영향을 확인하는 진단용 민감도 분석이다. 보정값이나 정답이 아니고, 두 지점 센서로 발 전체 접지면을 관측했다고 해석하지 않는다."
+  },
+  "limitations": [
+    "single_person_single_session_right_foot_only",
+    "no_left_foot_no_bilateral_balance",
+    "severe_fsr_saturation_no_validated_load_distribution",
+    "no_independent_contact_gait_or_balance_labels",
+    "fsr_thresholds_gyro_axes_and_thresholds_unvalidated",
+    "exploratory_contact_events_and_rest_periods_are_not_clinical_or_crisis_evidence"
+  ]
+}

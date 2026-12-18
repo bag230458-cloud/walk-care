@@ -1,0 +1,3 @@
+# Render 전용 추가 패키지 (서버 requirements.txt와 함께 설치)
+# CNN-LSTM 참고 추론(CPU)용. 모델 로딩/추론 실패 시 서비스는 계속 동작한다.
+onnxruntime==1.32.0

@@ -221,3 +221,37 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- 효자신 제출 저장소 추가 제외 ---
+# 로컬 런타임·DB·비밀 설정·대용량 데이터·원본 AI 기록
+v3_runtime/pgdata/
+v3_runtime/env.sh
+v3_runtime/backups/
+v3_runtime/*.log
+v3_runtime/*.pid
+v3_runtime/.s.PGSQL.*
+v3_runtime/screenshots/archive_example_mode/
+data/presentation.db
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+AI_RECORDS/
+키*
+secrets.h
+secrets.left.h
+secrets.right.h
+*.zip
+deploy/.env.render.local
+web_v3/js/local-config.js
+ml/data/raw/
+ml/data/processed/
+ml/experiments/right_foot/data/
+ml/experiments/right_foot/analysis/data/
+ml/reports/screenshots/
+web/screenshots/
+telescopefish-backend-v3/gps/var/
+telescopefish-backend-v3/server/.venv/
+
+# Local wearable measurements (derived arrays include the entire raw session)
+/ml/experiments/right_foot/outputs/actual_processed.npz

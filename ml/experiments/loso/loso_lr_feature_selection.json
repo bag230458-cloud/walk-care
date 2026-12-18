@@ -1,0 +1,1570 @@
+[
+  {
+    "held_out": 0,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        8,
+        9,
+        11,
+        15,
+        31
+      ],
+      "n_inner_train": 22214,
+      "n_inner_val": 5466
+    },
+    "selected": {
+      "alpha": 10.0,
+      "k": 36,
+      "mean_macro_f1": 0.9979569884722186,
+      "mean_balanced_accuracy": 0.9974253610735077,
+      "mean_accuracy": 0.9987193560190267
+    }
+  },
+  {
+    "held_out": 1,
+    "inner": {
+      "inner_train_participants": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        0,
+        8,
+        9,
+        11,
+        31
+      ],
+      "n_inner_train": 22072,
+      "n_inner_val": 5704
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 24,
+      "mean_macro_f1": 0.9970588575829222,
+      "mean_balanced_accuracy": 0.9965918116561016,
+      "mean_accuracy": 0.9980715287517532
+    }
+  },
+  {
+    "held_out": 2,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        8,
+        9,
+        15,
+        27,
+        31
+      ],
+      "n_inner_train": 22359,
+      "n_inner_val": 5404
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 36,
+      "mean_macro_f1": 0.9985067142867485,
+      "mean_balanced_accuracy": 0.9983231858231858,
+      "mean_accuracy": 0.9990747594374537
+    }
+  },
+  {
+    "held_out": 3,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        6,
+        8,
+        9,
+        27,
+        31
+      ],
+      "n_inner_train": 22510,
+      "n_inner_val": 5502
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 24,
+      "mean_macro_f1": 0.9982670414935737,
+      "mean_balanced_accuracy": 0.9979170010858789,
+      "mean_accuracy": 0.9989094874591058
+    }
+  },
+  {
+    "held_out": 4,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31
+      ],
+      "inner_val_participants": [
+        0,
+        9,
+        10,
+        17,
+        22,
+        27
+      ],
+      "n_inner_train": 21785,
+      "n_inner_val": 5603
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 16,
+      "mean_macro_f1": 0.9997135481890627,
+      "mean_balanced_accuracy": 0.9995378927911276,
+      "mean_accuracy": 0.9998215241834731
+    }
+  },
+  {
+    "held_out": 5,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "inner_val_participants": [
+        1,
+        2,
+        4,
+        16,
+        23,
+        25
+      ],
+      "n_inner_train": 22314,
+      "n_inner_val": 5839
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 36,
+      "mean_macro_f1": 0.9969656277705081,
+      "mean_balanced_accuracy": 0.9961120045652625,
+      "mean_accuracy": 0.997944853570817
+    }
+  },
+  {
+    "held_out": 6,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        8,
+        9,
+        11,
+        15,
+        31
+      ],
+      "n_inner_train": 22354,
+      "n_inner_val": 5466
+    },
+    "selected": {
+      "alpha": 10.0,
+      "k": 36,
+      "mean_macro_f1": 0.9979569884722186,
+      "mean_balanced_accuracy": 0.9974253610735077,
+      "mean_accuracy": 0.9987193560190267
+    }
+  },
+  {
+    "held_out": 7,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        28,
+        29,
+        30,
+        31
+      ],
+      "inner_val_participants": [
+        0,
+        9,
+        22,
+        25,
+        27
+      ],
+      "n_inner_train": 20754,
+      "n_inner_val": 5269
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 16,
+      "mean_macro_f1": 0.9997113083146657,
+      "mean_balanced_accuracy": 0.9998802968637779,
+      "mean_accuracy": 0.9998102106661606
+    }
+  },
+  {
+    "held_out": 8,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "inner_val_participants": [
+        0,
+        9,
+        10,
+        11,
+        17,
+        22
+      ],
+      "n_inner_train": 21782,
+      "n_inner_val": 5665
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 16,
+      "mean_macro_f1": 1.0,
+      "mean_balanced_accuracy": 1.0,
+      "mean_accuracy": 1.0
+    }
+  },
+  {
+    "held_out": 9,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "inner_val_participants": [
+        8,
+        10,
+        15,
+        16,
+        22,
+        26
+      ],
+      "n_inner_train": 20745,
+      "n_inner_val": 5156
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 16,
+      "mean_macro_f1": 0.9993834282346818,
+      "mean_balanced_accuracy": 0.9997589780670041,
+      "mean_accuracy": 0.9996121024049651
+    }
+  },
+  {
+    "held_out": 10,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        0,
+        8,
+        9,
+        27,
+        31
+      ],
+      "n_inner_train": 22097,
+      "n_inner_val": 5642
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 36,
+      "mean_macro_f1": 0.9986352124005733,
+      "mean_balanced_accuracy": 0.9984741178466596,
+      "mean_accuracy": 0.9991137894363701
+    }
+  },
+  {
+    "held_out": 11,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        0,
+        8,
+        9,
+        27,
+        31
+      ],
+      "n_inner_train": 22372,
+      "n_inner_val": 5642
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 49,
+      "mean_macro_f1": 0.9983617251926129,
+      "mean_balanced_accuracy": 0.9980397129813251,
+      "mean_accuracy": 0.9989365473236441
+    }
+  },
+  {
+    "held_out": 12,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "inner_val_participants": [
+        6,
+        9,
+        13,
+        17,
+        22
+      ],
+      "n_inner_train": 21616,
+      "n_inner_val": 5149
+    },
+    "selected": {
+      "alpha": 1.0,
+      "k": 16,
+      "mean_macro_f1": 0.999680543987244,
+      "mean_balanced_accuracy": 0.99988058275615,
+      "mean_accuracy": 0.9998057875315596
+    }
+  },
+  {
+    "held_out": 13,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        0,
+        8,
+        9,
+        27,
+        31
+      ],
+      "n_inner_train": 22131,
+      "n_inner_val": 5642
+    },
+    "selected": {
+      "alpha": 1.0,
+      "k": 49,
+      "mean_macro_f1": 0.9983617251926129,
+      "mean_balanced_accuracy": 0.9980397129813251,
+      "mean_accuracy": 0.9989365473236441
+    }
+  },
+  {
+    "held_out": 14,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        6,
+        8,
+        9,
+        27,
+        31
+      ],
+      "n_inner_train": 22497,
+      "n_inner_val": 5502
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 36,
+      "mean_macro_f1": 0.9982670414935737,
+      "mean_balanced_accuracy": 0.9979170010858789,
+      "mean_accuracy": 0.9989094874591058
+    }
+  },
+  {
+    "held_out": 15,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        30,
+        31
+      ],
+      "inner_val_participants": [
+        3,
+        7,
+        14,
+        17,
+        22,
+        27,
+        28,
+        29
+      ],
+      "n_inner_train": 22121,
+      "n_inner_val": 5797
+    },
+    "selected": {
+      "alpha": 10.0,
+      "k": 24,
+      "mean_macro_f1": 0.9997313490453437,
+      "mean_balanced_accuracy": 0.9998920785668033,
+      "mean_accuracy": 0.9998274969811972
+    }
+  },
+  {
+    "held_out": 16,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "inner_val_participants": [
+        0,
+        9,
+        13,
+        17,
+        22
+      ],
+      "n_inner_train": 20952,
+      "n_inner_val": 5289
+    },
+    "selected": {
+      "alpha": 10.0,
+      "k": 8,
+      "mean_macro_f1": 0.9997000147185064,
+      "mean_balanced_accuracy": 0.9998824359275805,
+      "mean_accuracy": 0.9998109283418416
+    }
+  },
+  {
+    "held_out": 17,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "inner_val_participants": [
+        0,
+        8,
+        9,
+        10,
+        11,
+        22
+      ],
+      "n_inner_train": 21782,
+      "n_inner_val": 5635
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 16,
+      "mean_macro_f1": 0.999148393824407,
+      "mean_balanced_accuracy": 0.9993220056779379,
+      "mean_accuracy": 0.9994676131322094
+    }
+  },
+  {
+    "held_out": 18,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        29,
+        30,
+        31
+      ],
+      "inner_val_participants": [
+        6,
+        8,
+        10,
+        16,
+        22,
+        28
+      ],
+      "n_inner_train": 21302,
+      "n_inner_val": 5114
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 24,
+      "mean_macro_f1": 0.9996766723119404,
+      "mean_balanced_accuracy": 0.9998799519807924,
+      "mean_accuracy": 0.9998044583496285
+    }
+  },
+  {
+    "held_out": 19,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        6,
+        8,
+        9,
+        27,
+        31
+      ],
+      "n_inner_train": 22505,
+      "n_inner_val": 5502
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 24,
+      "mean_macro_f1": 0.9976877616738722,
+      "mean_balanced_accuracy": 0.9969884959791008,
+      "mean_accuracy": 0.9985459832788077
+    }
+  },
+  {
+    "held_out": 20,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "inner_val_participants": [
+        6,
+        9,
+        13,
+        17,
+        22
+      ],
+      "n_inner_train": 21518,
+      "n_inner_val": 5149
+    },
+    "selected": {
+      "alpha": 1.0,
+      "k": 16,
+      "mean_macro_f1": 1.0,
+      "mean_balanced_accuracy": 1.0,
+      "mean_accuracy": 1.0
+    }
+  },
+  {
+    "held_out": 21,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        0,
+        8,
+        9,
+        11,
+        31
+      ],
+      "n_inner_train": 22337,
+      "n_inner_val": 5704
+    },
+    "selected": {
+      "alpha": 10.0,
+      "k": 24,
+      "mean_macro_f1": 0.9975936107496637,
+      "mean_balanced_accuracy": 0.9971260621319067,
+      "mean_accuracy": 0.998422159887798
+    }
+  },
+  {
+    "held_out": 22,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        0,
+        8,
+        9,
+        27,
+        31
+      ],
+      "n_inner_train": 22078,
+      "n_inner_val": 5642
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 36,
+      "mean_macro_f1": 0.9983617251926129,
+      "mean_balanced_accuracy": 0.9980397129813251,
+      "mean_accuracy": 0.9989365473236441
+    }
+  },
+  {
+    "held_out": 23,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        0,
+        8,
+        9,
+        11,
+        31
+      ],
+      "n_inner_train": 22291,
+      "n_inner_val": 5704
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 24,
+      "mean_macro_f1": 0.9981283639164051,
+      "mean_balanced_accuracy": 0.9976603126077118,
+      "mean_accuracy": 0.9987727910238429
+    }
+  },
+  {
+    "held_out": 24,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        23,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31
+      ],
+      "inner_val_participants": [
+        6,
+        9,
+        13,
+        17,
+        22,
+        27
+      ],
+      "n_inner_train": 21229,
+      "n_inner_val": 5429
+    },
+    "selected": {
+      "alpha": 1.0,
+      "k": 16,
+      "mean_macro_f1": 0.9996934351587127,
+      "mean_balanced_accuracy": 0.9998871331828443,
+      "mean_accuracy": 0.9998158040154724
+    }
+  },
+  {
+    "held_out": 25,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        0,
+        4,
+        11,
+        16,
+        31
+      ],
+      "n_inner_train": 21711,
+      "n_inner_val": 5423
+    },
+    "selected": {
+      "alpha": 1.0,
+      "k": 16,
+      "mean_macro_f1": 0.9966485052691949,
+      "mean_balanced_accuracy": 0.9950418190270618,
+      "mean_accuracy": 0.9977872026553568
+    }
+  },
+  {
+    "held_out": 26,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        8,
+        9,
+        15,
+        27,
+        31
+      ],
+      "n_inner_train": 22511,
+      "n_inner_val": 5404
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 24,
+      "mean_macro_f1": 0.9982073966450056,
+      "mean_balanced_accuracy": 0.9978405603405603,
+      "mean_accuracy": 0.9988897113249445
+    }
+  },
+  {
+    "held_out": 27,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        8,
+        9,
+        11,
+        15,
+        31
+      ],
+      "n_inner_train": 22610,
+      "n_inner_val": 5466
+    },
+    "selected": {
+      "alpha": 10.0,
+      "k": 36,
+      "mean_macro_f1": 0.9979569884722186,
+      "mean_balanced_accuracy": 0.9974253610735077,
+      "mean_accuracy": 0.9987193560190267
+    }
+  },
+  {
+    "held_out": 28,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        6,
+        8,
+        9,
+        27,
+        31
+      ],
+      "n_inner_train": 22553,
+      "n_inner_val": 5502
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 24,
+      "mean_macro_f1": 0.9982670414935737,
+      "mean_balanced_accuracy": 0.9979170010858789,
+      "mean_accuracy": 0.9989094874591058
+    }
+  },
+  {
+    "held_out": 29,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30
+      ],
+      "inner_val_participants": [
+        0,
+        8,
+        9,
+        11,
+        31
+      ],
+      "n_inner_train": 22045,
+      "n_inner_val": 5704
+    },
+    "selected": {
+      "alpha": 10.0,
+      "k": 36,
+      "mean_macro_f1": 0.9981283639164051,
+      "mean_balanced_accuracy": 0.9976603126077118,
+      "mean_accuracy": 0.9987727910238429
+    }
+  },
+  {
+    "held_out": 30,
+    "inner": {
+      "inner_train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29
+      ],
+      "inner_val_participants": [
+        8,
+        9,
+        15,
+        27,
+        31
+      ],
+      "n_inner_train": 22336,
+      "n_inner_val": 5404
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 24,
+      "mean_macro_f1": 0.9982073966450056,
+      "mean_balanced_accuracy": 0.9978405603405603,
+      "mean_accuracy": 0.9988897113249445
+    }
+  },
+  {
+    "held_out": 31,
+    "inner": {
+      "inner_train_participants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30
+      ],
+      "inner_val_participants": [
+        0,
+        8,
+        9,
+        10,
+        22,
+        27
+      ],
+      "n_inner_train": 21461,
+      "n_inner_val": 5573
+    },
+    "selected": {
+      "alpha": 0.1,
+      "k": 24,
+      "mean_macro_f1": 0.9994191858555237,
+      "mean_balanced_accuracy": 0.9997782705099778,
+      "mean_accuracy": 0.9996411268616544
+    }
+  }
+]

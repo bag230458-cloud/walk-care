@@ -1,0 +1,37 @@
+services:
+  - type: web
+    name: hyojasin
+    runtime: python
+    plan: free
+    buildCommand: pip install -r telescopefish-backend-v3/server/requirements.txt -r deploy/requirements-render.txt
+    startCommand: bash deploy/start_render.sh
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: CARE_APP_SCHEMA
+        value: care_app
+      - key: V3_LEGACY_MODEL_DIR
+        value: /opt/render/project/src/ml
+      - key: DATABASE_URL
+        sync: false
+      - key: MIGRATION_DATABASE_URL
+        sync: false
+      - key: SECRET_KEY
+        sync: false
+      - key: DEMO_PASSWORD
+        sync: false
+      - key: DEVICE_KEYS
+        sync: false
+      - key: DATA_GO_KR_KEY
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: AGENT_MODEL
+        sync: false
+      - key: REFRESH_PUBLIC_DATA
+        value: "0"
+      - key: LOCATION_TTL_S
+        value: "1800"
+      - key: LOCATION_MAX_ACCURACY_M
+        value: "200"

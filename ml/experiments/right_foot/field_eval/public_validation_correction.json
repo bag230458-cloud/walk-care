@@ -1,0 +1,643 @@
+{
+  "schema_version": "field_eval_public_correction_v1",
+  "execution_kind": "reaggregation_of_existing_prediction_csv_only_no_model_execution",
+  "note": "기존 예측 CSV를 다시 집계한 정정표다. 모델 재실행 재현성은 results/reproduction_check.json에서 별도 확인한다.",
+  "sources": {
+    "magnitude_predictions_csv": {
+      "path": "ml/experiments/right_foot/analysis/outputs/magnitude_validation_continuous_predictions.csv",
+      "sha256": "6354e1e52de478ccc5c61721f25d7b79680a2f0477e41a79abdf45bdc0feb5aa"
+    },
+    "actual_predictions_csv": {
+      "path": "ml/experiments/right_foot/outputs/actual_predictions_right_models.csv",
+      "sha256": "835b962dab15d2744e4920aa8a30a90c20fca691ef96e27a9df124808e5c2dac"
+    },
+    "existing_comparison_json": {
+      "path": "ml/experiments/right_foot/analysis/outputs/magnitude_validation_continuous_comparison.json"
+    },
+    "existing_analysis_report": {
+      "path": "ml/experiments/right_foot/analysis/REPORT.md"
+    }
+  },
+  "public_simul_validation_continuous": {
+    "dataset": "SIMUL 공개 데이터 검증 참여자 5명, 8개 파일, causal 연속 50Hz, 오른발 6채널/2채널 magnitude",
+    "validation_participants": [
+      5,
+      10,
+      18,
+      22,
+      28
+    ],
+    "file_count": 8,
+    "total_candidate_windows": 3776,
+    "true_label_counts_all": {
+      "standing": 831,
+      "walking": 2945
+    },
+    "category_counts_all": {
+      "stable": 3642,
+      "transition": 134
+    },
+    "category_definition_note": "category(stable/transition)는 기존 예측 CSV의 라벨 기반 구간 분류다. 3773/3764 같은 보류 집계와는 별개다.",
+    "hold_and_common_counts": {
+      "total_candidate_windows": 3776,
+      "cnn_lstm_6ch_hold_windows": 7,
+      "cnn_lstm_6ch_hold_rate_over_all": 0.001853813559322034,
+      "mag_2ch_hold_windows": 8,
+      "mag_2ch_hold_rate_over_all": 0.00211864406779661,
+      "both_hold_windows": 3,
+      "both_hold_rate_over_all": 0.0007944915254237289,
+      "either_classified_windows_union": 3773,
+      "either_classified_rate": 0.9992055084745762,
+      "both_classified_windows_intersection": 3764,
+      "both_classified_rate": 0.996822033898305,
+      "at_least_one_hold_windows": 12,
+      "true_label_counts_both_classified": {
+        "standing": 826,
+        "walking": 2938
+      },
+      "category_counts_both_classified": {
+        "stable": 3641,
+        "transition": 123
+      }
+    },
+    "models": {
+      "cnn_lstm_6ch": {
+        "display_name": "오른발 6채널 CNN-LSTM",
+        "total_candidate_windows": 3776,
+        "hold_windows": 7,
+        "hold_rate_over_all_candidates": 0.001853813559322034,
+        "classified_windows_own": 3769,
+        "own_classified_metrics": {
+          "metric_denominator_windows": 3769,
+          "metric_denominator_definition": "Rows in this scope where this model has a classified label (hold excluded); accuracy/Macro F1 computed on these classified rows only.",
+          "classified_windows": 3769,
+          "hold_windows_in_metric_denominator": 0,
+          "hold_rate_in_metric_denominator": 0.0,
+          "true_label_counts": {
+            "standing": 828,
+            "walking": 2941
+          },
+          "predicted_label_counts": {
+            "standing": 827,
+            "walking": 2942
+          },
+          "confusion_matrix": {
+            "labels": [
+              "standing",
+              "walking"
+            ],
+            "matrix": [
+              [
+                797,
+                31
+              ],
+              [
+                30,
+                2911
+              ]
+            ],
+            "tn": 797,
+            "fp": 31,
+            "fn": 30,
+            "tp": 2911
+          },
+          "accuracy": 0.9838153356327939,
+          "balanced_accuracy": 0.9761798872183538,
+          "macro_f1": 0.9763865672661203,
+          "walking_precision": 0.9894629503738953,
+          "walking_recall": 0.9897993879632778,
+          "walking_f1": 0.9896311405745367,
+          "standing_precision": 0.9637243047158404,
+          "standing_recall": 0.9625603864734299,
+          "standing_f1": 0.963141993957704,
+          "null_reasons": {}
+        },
+        "common_both_models_classified_metrics": {
+          "metric_denominator_windows": 3764,
+          "metric_denominator_definition": "Rows in this scope where this model has a classified label (hold excluded); accuracy/Macro F1 computed on these classified rows only.",
+          "classified_windows": 3764,
+          "hold_windows_in_metric_denominator": 0,
+          "hold_rate_in_metric_denominator": 0.0,
+          "true_label_counts": {
+            "standing": 826,
+            "walking": 2938
+          },
+          "predicted_label_counts": {
+            "standing": 825,
+            "walking": 2939
+          },
+          "confusion_matrix": {
+            "labels": [
+              "standing",
+              "walking"
+            ],
+            "matrix": [
+              [
+                797,
+                29
+              ],
+              [
+                28,
+                2910
+              ]
+            ],
+            "tn": 797,
+            "fp": 29,
+            "fn": 28,
+            "tp": 2910
+          },
+          "accuracy": 0.9848565356004251,
+          "balanced_accuracy": 0.9776803742230471,
+          "macro_f1": 0.9778883217404397,
+          "walking_precision": 0.9901326981966655,
+          "walking_recall": 0.9904697072838666,
+          "walking_f1": 0.9903011740684022,
+          "standing_precision": 0.9660606060606061,
+          "standing_recall": 0.9648910411622276,
+          "standing_f1": 0.9654754694124772,
+          "null_reasons": {}
+        }
+      },
+      "mag_cnn_lstm_2ch": {
+        "display_name": "오른발 2채널 magnitude 경량 CNN-LSTM",
+        "total_candidate_windows": 3776,
+        "hold_windows": 8,
+        "hold_rate_over_all_candidates": 0.00211864406779661,
+        "classified_windows_own": 3768,
+        "own_classified_metrics": {
+          "metric_denominator_windows": 3768,
+          "metric_denominator_definition": "Rows in this scope where this model has a classified label (hold excluded); accuracy/Macro F1 computed on these classified rows only.",
+          "classified_windows": 3768,
+          "hold_windows_in_metric_denominator": 0,
+          "hold_rate_in_metric_denominator": 0.0,
+          "true_label_counts": {
+            "standing": 826,
+            "walking": 2942
+          },
+          "predicted_label_counts": {
+            "standing": 824,
+            "walking": 2944
+          },
+          "confusion_matrix": {
+            "labels": [
+              "standing",
+              "walking"
+            ],
+            "matrix": [
+              [
+                797,
+                29
+              ],
+              [
+                27,
+                2915
+              ]
+            ],
+            "tn": 797,
+            "fp": 29,
+            "fn": 27,
+            "tp": 2915
+          },
+          "accuracy": 0.9851380042462845,
+          "balanced_accuracy": 0.9778568054213586,
+          "macro_f1": 0.9782732524016928,
+          "walking_precision": 0.9901494565217391,
+          "walking_recall": 0.9908225696804894,
+          "walking_f1": 0.9904858987427795,
+          "standing_precision": 0.9672330097087378,
+          "standing_recall": 0.9648910411622276,
+          "standing_f1": 0.9660606060606061,
+          "null_reasons": {}
+        },
+        "common_both_models_classified_metrics": {
+          "metric_denominator_windows": 3764,
+          "metric_denominator_definition": "Rows in this scope where this model has a classified label (hold excluded); accuracy/Macro F1 computed on these classified rows only.",
+          "classified_windows": 3764,
+          "hold_windows_in_metric_denominator": 0,
+          "hold_rate_in_metric_denominator": 0.0,
+          "true_label_counts": {
+            "standing": 826,
+            "walking": 2938
+          },
+          "predicted_label_counts": {
+            "standing": 822,
+            "walking": 2942
+          },
+          "confusion_matrix": {
+            "labels": [
+              "standing",
+              "walking"
+            ],
+            "matrix": [
+              [
+                797,
+                29
+              ],
+              [
+                25,
+                2913
+              ]
+            ],
+            "tn": 797,
+            "fp": 29,
+            "fn": 25,
+            "tp": 2913
+          },
+          "accuracy": 0.9856535600425079,
+          "balanced_accuracy": 0.9781909256185541,
+          "macro_f1": 0.979024668119675,
+          "walking_precision": 0.9901427600271924,
+          "walking_recall": 0.9914908100748808,
+          "walking_f1": 0.9908163265306124,
+          "standing_precision": 0.9695863746958637,
+          "standing_recall": 0.9648910411622276,
+          "standing_f1": 0.9672330097087378,
+          "null_reasons": {}
+        }
+      }
+    },
+    "reconciliation_of_existing_table": {
+      "reported_table_source": "magnitude_validation_continuous_comparison.csv/json (generated by compare_magnitude_validation.py)",
+      "reported_windows": 3773,
+      "code_location": "ml/experiments/right_foot/analysis/compare_magnitude_validation.py:142",
+      "code_line": "common = all_df[all_df[\"cnn_lstm_6ch_label\"].notna() | all_df[\"mag_2ch_label\"].notna()].copy()",
+      "explanation": "OR(둘 중 하나라도 판정) 마스크여서 두 모델이 모두 보류한 3개 창만 빠진 3773창이 만들어졌다. 그래서 windows=3773, hold_count/hold_rate는 각 모델의 전체 3776 기준 보류(7, 8)가 아니라 OR 집합 안의 보류(4, 5)로 표시됐다. metrics_block(51-61행)은 valid=df[df[col].notna()]로 다시 걸러 accuracy·macro_f1을 계산했기 때문에 그 두 값은 우연히 own-classified 지표와 같았지만, 테이블의 windows/hold는 공통 창으로 오해되기 쉽다. 실제 두 모델 모두 판정한 공통 구간은 AND 마스크 3764창이며 그 지표는 별도로 계산해야 한다.",
+      "reported_rows": [
+        {
+          "model": "cnn_lstm_6ch",
+          "reported_windows": 3773,
+          "reported_classified": 3769,
+          "reported_hold_count": 4,
+          "reported_hold_rate": 0.0010601643254704478,
+          "reported_accuracy": 0.9838153356327939,
+          "reported_macro_f1": 0.9763865672661204,
+          "corrected_total_candidate_windows": 3776,
+          "corrected_own_hold_count": 7,
+          "corrected_own_hold_rate_over_all": 0.001853813559322034,
+          "corrected_own_denominator": 3769,
+          "corrected_both_classified_denominator": 3764,
+          "corrected_both_classified_accuracy": 0.9848565356004251,
+          "corrected_both_classified_macro_f1": 0.9778883217404397,
+          "note": "기존 표는 OR(둘 중 하나라도 판정) 3773창을 공통 창으로 표기했다. 이 때문에 hold_count/hold_rate가 실제 모델별 보류(7/3776, 8/3776)가 아니라 OR 집합 내 보류(4/3773, 5/3773)로 계산됐다. accuracy·macro_f1은 metrics_block이 notna 행만 다시 걸러 own-classified 값과 같았지만, 두 모델 모두 판정한 실제 공통 구간(AND, 3764창)의 지표는 별도로 계산해야 한다."
+        },
+        {
+          "model": "mag_cnn_lstm_2ch",
+          "reported_windows": 3773,
+          "reported_classified": 3768,
+          "reported_hold_count": 5,
+          "reported_hold_rate": 0.0013252054068380599,
+          "reported_accuracy": 0.9851380042462845,
+          "reported_macro_f1": 0.9782732524016928,
+          "corrected_total_candidate_windows": 3776,
+          "corrected_own_hold_count": 8,
+          "corrected_own_hold_rate_over_all": 0.00211864406779661,
+          "corrected_own_denominator": 3768,
+          "corrected_both_classified_denominator": 3764,
+          "corrected_both_classified_accuracy": 0.9856535600425079,
+          "corrected_both_classified_macro_f1": 0.979024668119675,
+          "note": "기존 표는 OR(둘 중 하나라도 판정) 3773창을 공통 창으로 표기했다. 이 때문에 hold_count/hold_rate가 실제 모델별 보류(7/3776, 8/3776)가 아니라 OR 집합 내 보류(4/3773, 5/3773)로 계산됐다. accuracy·macro_f1은 metrics_block이 notna 행만 다시 걸러 own-classified 값과 같았지만, 두 모델 모두 판정한 실제 공통 구간(AND, 3764창)의 지표는 별도로 계산해야 한다."
+        }
+      ],
+      "existing_csv_rows": [
+        {
+          "model": "cnn_lstm_6ch",
+          "windows": 3773,
+          "macro_f1": 0.9763865672661204,
+          "accuracy": 0.9838153356327939,
+          "hold_rate": 0.0010601643254704478,
+          "stable_macro_f1": 0.9987595146734564,
+          "transition_macro_f1": 0.5430521091811414,
+          "transition_detected": 67,
+          "transition_total": 68,
+          "transition_delay_mean_sec": 1.4247761194029858,
+          "short_walk_detected": 30,
+          "short_walk_total": 55,
+          "short_walk_rate": 0.5454545454545454
+        },
+        {
+          "model": "mag_cnn_lstm_2ch",
+          "windows": 3773,
+          "macro_f1": 0.9782732524016928,
+          "accuracy": 0.9851380042462845,
+          "hold_rate": 0.0013252054068380599,
+          "stable_macro_f1": 0.9995860777048446,
+          "transition_macro_f1": 0.5659603554340396,
+          "transition_detected": 67,
+          "transition_total": 68,
+          "transition_delay_mean_sec": 1.350149253731344,
+          "short_walk_detected": 30,
+          "short_walk_total": 55,
+          "short_walk_rate": 0.5454545454545454
+        }
+      ]
+    }
+  },
+  "actual_arduino_csv_reaggregation": {
+    "execution_kind": "reaggregation_of_existing_actual_predictions_csv_only",
+    "source": "ml/experiments/right_foot/outputs/actual_predictions_right_models.csv",
+    "window_count": 68,
+    "variant_separation": "raw와 bias_corrected를 input_variant로 분리해 각각 집계했다(혼합 없음).",
+    "variants": {
+      "raw": {
+        "windows": 68,
+        "variant": "raw",
+        "right_cnn_lstm": {
+          "windows": 68,
+          "prob_walking_min": 0.5643126368522644,
+          "prob_walking_median": 0.9415223002433777,
+          "prob_walking_max": 0.9916073083877563,
+          "argmax_before_threshold": {
+            "standing": 0,
+            "walking": 68
+          },
+          "at_threshold_0_70": {
+            "walking": 47,
+            "standing": 0,
+            "hold": 21
+          },
+          "hold_rate": 0.3088235294117647,
+          "prob_standing_min": 0.008392734453082085,
+          "prob_standing_median": 0.05847771465778351,
+          "prob_standing_max": 0.4356873035430908
+        },
+        "right_cnn1d": {
+          "windows": 68,
+          "prob_walking_min": 0.012052076868712902,
+          "prob_walking_median": 0.11203089356422424,
+          "prob_walking_max": 0.6379758715629578,
+          "argmax_before_threshold": {
+            "standing": 66,
+            "walking": 2
+          },
+          "at_threshold_0_70": {
+            "walking": 0,
+            "standing": 55,
+            "hold": 13
+          },
+          "hold_rate": 0.19117647058823528,
+          "prob_standing_min": 0.362024188041687,
+          "prob_standing_median": 0.8879691660404205,
+          "prob_standing_max": 0.9879480004310608
+        },
+        "right_lr": {
+          "windows": 68,
+          "prob_walking_min": 7.567877136761506e-06,
+          "prob_walking_median": 0.38008060818175476,
+          "prob_walking_max": 0.9675242828585479,
+          "argmax_before_threshold": {
+            "standing": 41,
+            "walking": 27
+          },
+          "at_threshold_0_70": {
+            "walking": 14,
+            "standing": 32,
+            "hold": 22
+          },
+          "hold_rate": 0.3235294117647059,
+          "prob_standing_min": 0.03247571714145214,
+          "prob_standing_median": 0.6199193918182453,
+          "prob_standing_max": 0.9999924321228633
+        },
+        "deep_models_cnn_lstm_vs_cnn1d": {
+          "both_classified": 34,
+          "disagree_among_both_classified": 34,
+          "agree_among_both_classified": 0,
+          "both_hold": 0,
+          "either_hold": 34,
+          "cross_table_predicted_label": {
+            "hold": {
+              "hold": 0,
+              "walking": 13
+            },
+            "standing": {
+              "hold": 21,
+              "walking": 34
+            }
+          }
+        }
+      },
+      "bias_corrected": {
+        "windows": 68,
+        "variant": "bias_corrected",
+        "right_cnn_lstm": {
+          "windows": 68,
+          "prob_walking_min": 0.5783479809761047,
+          "prob_walking_median": 0.9439968764781952,
+          "prob_walking_max": 0.9915366172790527,
+          "argmax_before_threshold": {
+            "standing": 0,
+            "walking": 68
+          },
+          "at_threshold_0_70": {
+            "walking": 47,
+            "standing": 0,
+            "hold": 21
+          },
+          "hold_rate": 0.3088235294117647,
+          "prob_standing_min": 0.008463392034173012,
+          "prob_standing_median": 0.0560031533241272,
+          "prob_standing_max": 0.4216519594192505
+        },
+        "right_cnn1d": {
+          "windows": 68,
+          "prob_walking_min": 0.01204056665301323,
+          "prob_walking_median": 0.10971204563975334,
+          "prob_walking_max": 0.617072582244873,
+          "argmax_before_threshold": {
+            "standing": 67,
+            "walking": 1
+          },
+          "at_threshold_0_70": {
+            "walking": 0,
+            "standing": 55,
+            "hold": 13
+          },
+          "hold_rate": 0.19117647058823528,
+          "prob_standing_min": 0.38292741775512695,
+          "prob_standing_median": 0.8902879357337952,
+          "prob_standing_max": 0.9879593849182129
+        },
+        "right_lr": {
+          "windows": 68,
+          "prob_walking_min": 4.634264549479848e-06,
+          "prob_walking_median": 0.20250511830789442,
+          "prob_walking_max": 0.9369448163992441,
+          "argmax_before_threshold": {
+            "standing": 59,
+            "walking": 9
+          },
+          "at_threshold_0_70": {
+            "walking": 2,
+            "standing": 45,
+            "hold": 21
+          },
+          "hold_rate": 0.3088235294117647,
+          "prob_standing_min": 0.0630551836007559,
+          "prob_standing_median": 0.7974948816921056,
+          "prob_standing_max": 0.9999953657354506
+        },
+        "deep_models_cnn_lstm_vs_cnn1d": {
+          "both_classified": 34,
+          "disagree_among_both_classified": 34,
+          "agree_among_both_classified": 0,
+          "both_hold": 0,
+          "either_hold": 34,
+          "cross_table_predicted_label": {
+            "hold": {
+              "hold": 0,
+              "walking": 13
+            },
+            "standing": {
+              "hold": 21,
+              "walking": 34
+            }
+          }
+        }
+      }
+    },
+    "report_reconciliation": [
+      {
+        "item": "CNN-LSTM raw walking probability min/median/max",
+        "source": "ml/experiments/right_foot/analysis/REPORT.md:10",
+        "reported": {
+          "min": 0.57,
+          "median": 0.942,
+          "max": 1.0
+        },
+        "recomputed": {
+          "min": 0.5643126368522644,
+          "median": 0.9415223002433777,
+          "max": 0.9916073083877563
+        },
+        "rounded_recomputed": {
+          "min": 0.564,
+          "median": 0.942,
+          "max": 0.992
+        },
+        "status": "differs",
+        "note": "Source CSV values are authoritative. Median 0.941522 rounds to report's 0.942; min/max differ. 0.70 counts match."
+      },
+      {
+        "item": "1D-CNN raw argmax before 0.70 (walking/standing)",
+        "source": "ml/experiments/right_foot/analysis/REPORT.md:11",
+        "reported": {
+          "standing": 68,
+          "walking": 0
+        },
+        "recomputed": {
+          "standing": 66,
+          "walking": 2
+        },
+        "status": "differs",
+        "note": "After 0.70: 55 standing / 0 walking / 13 hold (matches report). 2 windows were raw walking argmax but held at 0.70."
+      },
+      {
+        "item": "CNN-LSTM raw 0.70 counts (walking/standing/hold)",
+        "source": "analysis/REPORT.md:10, right_foot/REPORT.md",
+        "reported": {
+          "walking": 47,
+          "standing": 0,
+          "hold": 21
+        },
+        "recomputed": {
+          "walking": 47,
+          "standing": 0,
+          "hold": 21
+        },
+        "status": "match"
+      },
+      {
+        "item": "CNN-LSTM bias_corrected 0.70 counts",
+        "source": "right_foot/REPORT.md:46",
+        "reported": {
+          "walking": 47,
+          "standing": 0,
+          "hold": 21
+        },
+        "recomputed": {
+          "walking": 47,
+          "standing": 0,
+          "hold": 21
+        },
+        "status": "match"
+      },
+      {
+        "item": "1D-CNN raw 0.70 counts (walking/standing/hold)",
+        "source": "analysis/REPORT.md:11, right_foot/REPORT.md",
+        "reported": {
+          "walking": 0,
+          "standing": 55,
+          "hold": 13
+        },
+        "recomputed": {
+          "walking": 0,
+          "standing": 55,
+          "hold": 13
+        },
+        "status": "match"
+      },
+      {
+        "item": "1D-CNN bias_corrected 0.70 counts",
+        "source": "right_foot/REPORT.md:46",
+        "reported": {
+          "walking": 0,
+          "standing": 55,
+          "hold": 13
+        },
+        "recomputed": {
+          "walking": 0,
+          "standing": 55,
+          "hold": 13
+        },
+        "status": "match"
+      },
+      {
+        "item": "Both deep models classified / disagree (raw)",
+        "source": "analysis/REPORT.md:12, analysis/REPORT.md:60",
+        "reported": {
+          "both_classified": 34,
+          "disagree": 34
+        },
+        "recomputed": {
+          "both_classified": 34,
+          "disagree": 34
+        },
+        "status": "match"
+      },
+      {
+        "item": "Both deep models classified / disagree (bias_corrected)",
+        "source": "analysis/REPORT.md:12",
+        "reported": {
+          "both_classified": 34,
+          "disagree": 34
+        },
+        "recomputed": {
+          "both_classified": 34,
+          "disagree": 34
+        },
+        "status": "match"
+      },
+      {
+        "item": "CNN-LSTM raw argmax (walking/standing)",
+        "source": "analysis/REPORT.md:10",
+        "reported": {
+          "walking": 68,
+          "standing": 0
+        },
+        "recomputed": {
+          "standing": 0,
+          "walking": 68
+        },
+        "status": "match"
+      },
+      {
+        "item": "Ground-truth accuracy/F1 on actual free-walking recording",
+        "source": "right_foot/REPORT.md, analysis/REPORT.md",
+        "reported": "not computed (no independent labels)",
+        "recomputed": "not computed (no independent labels)",
+        "status": "match"
+      }
+    ],
+    "ground_truth_status": "실제 자유 보행 파일에는 구간 정답·직접 계수 걸음 수가 없어 실측 정확도·F1은 계산하지 않는다. 초기 정지 추정 구간이나 모델의 걷기 판정을 정답으로 확대하지 않는다. 초기 정지 추정 구간은 실제 자세가 확정되지 않았다."
+  }
+}

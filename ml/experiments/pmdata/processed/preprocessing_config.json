@@ -1,0 +1,9 @@
+{
+  "minutes_per_day": 1440,
+  "min_observed_minutes": 360,
+  "valid_day_rule": "observed_minutes >= 360 and no conflicting duplicate minute values; missing minutes not filled with 0; actual 0-minute values preserved",
+  "baseline_days": 28,
+  "scenario_min_prior_valid_days": 28,
+  "followup_days": 8,
+  "note": "분석용 기준이며 PMData 공식/임상 유효 기준이 아니다."
+}

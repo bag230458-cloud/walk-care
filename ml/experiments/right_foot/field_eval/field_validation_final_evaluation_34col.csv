@@ -1,0 +1,6 @@
+record_type,record_id,date,start_datetime,observer,participant_id,foot,device_id,firmware_version,mpu_accel_range_g,mpu_gyro_range_dps,output_format,source_fs_hz,sampling_hz,packet_period_sec,firmware_filter,firmware_calibration,mount_axis_mapping,mount_notes,clock_sync_method,fsr_heel_gpio,fsr_ball_gpio,segment_id,segment_label,action_expected,segment_start_time,segment_end_time,observed_right_heel_contacts,observed_right_ball_contacts,observed_right_total_contacts,observed_both_feet_total_steps,contact_definition,video_ref,notes
+final_evaluation,,,,,,,,,,,,,,,,,,,,,,EV-01,정지 10초,standing,,,,,,,,,
+final_evaluation,,,,,,,,,,,,,,,,,,,,,,EV-02,보통 20걸음,walking,,,,,,,,,
+final_evaluation,,,,,,,,,,,,,,,,,,,,,,EV-03,정지 10초,standing,,,,,,,,,
+final_evaluation,,,,,,,,,,,,,,,,,,,,,,EV-04,느린 20걸음,walking,,,,,,,,,
+final_evaluation,,,,,,,,,,,,,,,,,,,,,,EV-05,정지 10초,standing,,,,,,,,,

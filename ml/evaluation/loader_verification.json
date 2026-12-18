@@ -1,0 +1,145 @@
+{
+  "model_path": "ml/models/imu_walking_standing_v1.json",
+  "loader_status": "connected",
+  "loader_contract_version": "imu-v1",
+  "test_windows": 4725,
+  "label_match_count": 4725,
+  "label_match_all": true,
+  "max_abs_probability_diff": 4.999939441763246e-05,
+  "mean_abs_probability_diff": 2.2325660980268373e-05,
+  "default_threshold_hold_count": 6,
+  "default_threshold_hold_rate": 0.0012698412698412698,
+  "default_threshold_covered_metrics": {
+    "accuracy": 0.9991523627887264,
+    "balanced_accuracy": 0.9980842911877394,
+    "macro_f1": 0.9987683462640881,
+    "walking_precision": 0.9989127480293558,
+    "walking_recall": 1.0,
+    "walking_f1": 0.9994560783247213,
+    "standing_precision": 1.0,
+    "standing_recall": 0.9961685823754789,
+    "standing_f1": 0.9980806142034548,
+    "confusion_matrix": {
+      "labels": [
+        "standing",
+        "walking"
+      ],
+      "matrix": [
+        [
+          1040,
+          4
+        ],
+        [
+          0,
+          3675
+        ]
+      ],
+      "tn": 1040,
+      "fp": 4,
+      "fn": 0,
+      "tp": 3675
+    },
+    "per_class": {
+      "standing": {
+        "precision": 1.0,
+        "recall": 0.9961685823754789,
+        "f1": 0.9980806142034548,
+        "support": 1044
+      },
+      "walking": {
+        "precision": 0.9989127480293558,
+        "recall": 1.0,
+        "f1": 0.9994560783247213,
+        "support": 3675
+      }
+    }
+  },
+  "held_examples": [
+    {
+      "true": "standing",
+      "sklearn": "standing",
+      "probabilities": {
+        "standing": 0.5906,
+        "walking": 0.4094
+      },
+      "hold_reason": "low_confidence"
+    },
+    {
+      "true": "standing",
+      "sklearn": "walking",
+      "probabilities": {
+        "standing": 0.4515,
+        "walking": 0.5485
+      },
+      "hold_reason": "low_confidence"
+    },
+    {
+      "true": "standing",
+      "sklearn": "standing",
+      "probabilities": {
+        "standing": 0.5637,
+        "walking": 0.4363
+      },
+      "hold_reason": "low_confidence"
+    },
+    {
+      "true": "standing",
+      "sklearn": "standing",
+      "probabilities": {
+        "standing": 0.6877,
+        "walking": 0.3123
+      },
+      "hold_reason": "low_confidence"
+    },
+    {
+      "true": "standing",
+      "sklearn": "standing",
+      "probabilities": {
+        "standing": 0.5778,
+        "walking": 0.4222
+      },
+      "hold_reason": "low_confidence"
+    },
+    {
+      "true": "standing",
+      "sklearn": "standing",
+      "probabilities": {
+        "standing": 0.5856,
+        "walking": 0.4144
+      },
+      "hold_reason": "low_confidence"
+    }
+  ],
+  "examples": [
+    {
+      "true": "standing",
+      "sklearn": "standing",
+      "loader": "standing",
+      "probabilities": {
+        "standing": 1.0,
+        "walking": 0.0
+      },
+      "used": true
+    },
+    {
+      "true": "standing",
+      "sklearn": "standing",
+      "loader": "standing",
+      "probabilities": {
+        "standing": 1.0,
+        "walking": 0.0
+      },
+      "used": true
+    },
+    {
+      "true": "standing",
+      "sklearn": "standing",
+      "loader": "standing",
+      "probabilities": {
+        "standing": 1.0,
+        "walking": 0.0
+      },
+      "used": true
+    }
+  ]
+}

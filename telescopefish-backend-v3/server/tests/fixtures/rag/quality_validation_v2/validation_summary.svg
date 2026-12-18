@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="564" viewBox="0 0 820 564">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="32" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="20" font-weight="700" fill="#17212b">RAG 추천 품질 추가 검증 (기존 평가 별도 보존)</text>
+<rect x="24" y="48" width="14" height="14" fill="#2f6f8f"/><text x="46" y="60" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" fill="#17212b">실제: 로컬 PostgreSQL·규칙·원문 대조 (공공 샘플 데이터)</text>
+<rect x="410" y="48" width="14" height="14" fill="#b06d2f"/><text x="432" y="60" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="12" fill="#17212b">모의: 가짜 LLM 응답 필터 검증</text>
+<text x="24" y="110" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" fill="#17212b">상황 분류 정확도</text>
+<rect x="245" y="92" width="500" height="24" rx="4" fill="#e9eef3"/>
+<rect x="245" y="92" width="500.0" height="24" rx="4" fill="#2f6f8f"/>
+<text x="759" y="110" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" fill="#17212b">1.00</text>
+<text x="24" y="128" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10" fill="#66717d">실제 검증 · 49개 신규 상황</text>
+<text x="24" y="164" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" fill="#17212b">개인화 적합성</text>
+<rect x="245" y="146" width="500" height="24" rx="4" fill="#e9eef3"/>
+<rect x="245" y="146" width="500.0" height="24" rx="4" fill="#2f6f8f"/>
+<text x="759" y="164" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" fill="#17212b">1.00</text>
+<text x="24" y="182" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10" fill="#66717d">실제 검증 · 49개 신규 상황</text>
+<text x="24" y="218" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" fill="#17212b">원문·근거 일치</text>
+<rect x="245" y="200" width="500" height="24" rx="4" fill="#e9eef3"/>
+<rect x="245" y="200" width="500.0" height="24" rx="4" fill="#2f6f8f"/>
+<text x="759" y="218" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" fill="#17212b">1.00</text>
+<text x="24" y="236" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10" fill="#66717d">실제 검증 · 49개 신규 상황</text>
+<text x="24" y="272" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" fill="#17212b">자격·그룹 규칙 일치</text>
+<rect x="245" y="254" width="500" height="24" rx="4" fill="#e9eef3"/>
+<rect x="245" y="254" width="500.0" height="24" rx="4" fill="#2f6f8f"/>
+<text x="759" y="272" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" fill="#17212b">1.00</text>
+<text x="24" y="290" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10" fill="#66717d">실제 검증 · 49개 신규 상황</text>
+<text x="24" y="326" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" fill="#17212b">신규 질의 Recall@5</text>
+<rect x="245" y="308" width="500" height="24" rx="4" fill="#e9eef3"/>
+<rect x="245" y="308" width="500.0" height="24" rx="4" fill="#2f6f8f"/>
+<text x="759" y="326" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" fill="#17212b">1.00</text>
+<text x="24" y="344" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10" fill="#66717d">실제 검증 · 49개 신규 상황</text>
+<text x="24" y="380" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" fill="#17212b">무중복 추천</text>
+<rect x="245" y="362" width="500" height="24" rx="4" fill="#e9eef3"/>
+<rect x="245" y="362" width="500.0" height="24" rx="4" fill="#2f6f8f"/>
+<text x="759" y="380" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" fill="#17212b">1.00</text>
+<text x="24" y="398" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10" fill="#66717d">실제 검증 · 49개 신규 상황</text>
+<text x="24" y="434" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" fill="#17212b">규칙+검색 응답(ms)</text>
+<rect x="245" y="416" width="500" height="24" rx="4" fill="#e9eef3"/>
+<rect x="245" y="416" width="1.0" height="24" rx="4" fill="#2f6f8f"/>
+<text x="759" y="434" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" fill="#17212b">0.98</text>
+<text x="24" y="452" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10" fill="#66717d">실제 검증 · 49개 신규 상황</text>
+<text x="24" y="488" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="14" fill="#17212b">모의 LLM 필터 통과</text>
+<rect x="245" y="470" width="500" height="24" rx="4" fill="#e9eef3"/>
+<rect x="245" y="470" width="500.0" height="24" rx="4" fill="#b06d2f"/>
+<text x="759" y="488" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="13" fill="#17212b">6/6</text>
+<text x="24" y="506" font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="10" fill="#66717d">모의 검증 · 49개 신규 상황</text>
+</svg>

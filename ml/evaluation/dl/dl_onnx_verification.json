@@ -1,0 +1,32 @@
+{
+  "cnn1d": {
+    "onnx_path": "ml/models/dl/cnn1d.onnx",
+    "status": "verified",
+    "export_error": null,
+    "label_match_all": true,
+    "label_match_count": 4725,
+    "test_windows": 4725,
+    "max_abs_logit_diff": 1.9073486328125e-06,
+    "mean_abs_logit_diff": 3.3403159704903373e-07,
+    "opset": 17,
+    "onnx_size_bytes": 315016,
+    "onnx_cpu_single_window_ms_mean": 0.06452294066548347,
+    "onnx_cpu_single_window_ms_p95": 0.08938780520111321,
+    "onnx_cpu_batch_ms_per_window": 0.0370774603209818
+  },
+  "cnn_lstm": {
+    "onnx_path": "ml/models/dl/cnn_lstm.onnx",
+    "status": "verified",
+    "export_error": null,
+    "label_match_all": true,
+    "label_match_count": 4725,
+    "test_windows": 4725,
+    "max_abs_logit_diff": 1.430511474609375e-06,
+    "mean_abs_logit_diff": 2.613028868836409e-07,
+    "opset": 17,
+    "onnx_size_bytes": 317011,
+    "onnx_cpu_single_window_ms_mean": 0.05894001020351425,
+    "onnx_cpu_single_window_ms_p95": 0.06510209932457654,
+    "onnx_cpu_batch_ms_per_window": 0.020532063491859293
+  }
+}

@@ -1,0 +1,479 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 910" width="900" height="910" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">슬리퍼 한 짝 브레드보드 배선도</title>
+  <desc id="svg-desc">170홀 미니 브레드보드에 ESP32-C3 Super Mini, MPU-6050(GY-521), 10kΩ 저항 2개, FSR402 뒤꿈치·발볼 신호선을 배치하고 점퍼선 연결을 그린 배선도.</desc>
+  <style>
+    text { font-family: "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Arial, sans-serif; }
+    .title { font-size: 25px; font-weight: 800; fill: #0f172a; letter-spacing: -0.3px; }
+    .subtitle { font-size: 12.5px; font-weight: 500; fill: #475569; }
+    .meta { font-size: 12px; font-weight: 500; fill: #64748b; }
+    .row-label { font-size: 12px; font-weight: 600; fill: #64748b; text-anchor: end; }
+    .col-label { font-size: 13px; font-weight: 700; fill: #475569; text-anchor: middle; }
+    .groove-label { font-size: 10.5px; font-weight: 600; fill: #64748b; text-anchor: middle; }
+    .hole { fill: #1e293b; }
+    .fsr-ring { fill: none; stroke: #0f766e; stroke-width: 2.4; }
+    .wire { fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .wire-vcc { stroke: #dc2626; }
+    .wire-gnd { stroke: #334155; }
+    .wire-sig { stroke: #ea580c; }
+    .wire-i2c { stroke: #7c3aed; }
+    .res-lead { fill: none; stroke: #8b5e34; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .res-body { fill: #f1dfb6; stroke: #9a6b2f; stroke-width: 1.5; }
+    .pin-lead { stroke: #64748b; stroke-width: 2.5; stroke-linecap: round; }
+    .pin-name { font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+    .usb-label { font-size: 11.5px; font-weight: 600; fill: #475569; text-anchor: middle; }
+    .esp-title { font-size: 14.5px; font-weight: 800; fill: #0f172a; text-anchor: middle; }
+    .esp-sub { font-size: 10.5px; font-weight: 600; fill: #475569; text-anchor: middle; }
+    .mpu-title { font-size: 14px; font-weight: 800; fill: #1d4ed8; }
+    .mpu-sub { font-size: 10.5px; font-weight: 600; fill: #475569; }
+    .mpu-note { font-size: 11.5px; font-weight: 500; fill: #64748b; }
+    .notes-head { font-size: 11.5px; font-weight: 700; fill: #64748b; }
+    .note-text { font-size: 13px; font-weight: 600; fill: #1f2937; }
+    .legend-title { font-size: 15px; font-weight: 800; fill: #0f172a; }
+    .legend-text { font-size: 12.5px; font-weight: 600; fill: #1f2937; }
+    .legend-sub { font-size: 11.5px; font-weight: 500; fill: #475569; }
+    .legend-foot { font-size: 11.5px; font-weight: 500; fill: #64748b; }
+    .warn-badge { font-size: 14px; font-weight: 800; fill: #ffffff; text-anchor: middle; }
+    .warn-text { font-size: 13px; font-weight: 700; fill: #991b1b; }
+  </style>
+
+  <rect width="900" height="910" fill="#ffffff"/>
+
+  <!-- 머리글 -->
+  <g id="header">
+    <text x="36" y="38" class="title">슬리퍼 한 짝 브레드보드 배선도</text>
+    <text x="36" y="62" class="subtitle">170홀 미니 브레드보드 · ESP32-C3 Super Mini · MPU-6050(GY-521) · FSR402 2개 · 10kΩ 2개</text>
+    <text x="864" y="62" class="meta" text-anchor="end">행 1~17 · 열 a~j</text>
+  </g>
+
+  <!-- 브레드보드 판 -->
+  <g id="breadboard">
+    <rect x="276" y="138" width="330" height="468" rx="12" fill="#f2f6fa" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="290" y="175" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="175" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="199" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="199" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="223" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="223" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="247" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="247" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="271" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="271" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="295" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="295" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="319" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="319" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="343" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="343" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="367" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="367" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="391" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="391" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="415" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="415" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="439" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="439" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="463" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="463" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="487" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="487" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="511" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="511" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="535" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="535" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="290" y="559" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="464" y="559" width="124" height="18" rx="9" fill="#e4edf6"/>
+    <rect x="423" y="148" width="32" height="448" rx="10" fill="#d8e2ed"/>
+    <text x="270" y="179" class="row-label">1</text>
+    <text x="270" y="203" class="row-label">2</text>
+    <text x="270" y="227" class="row-label">3</text>
+    <text x="270" y="251" class="row-label">4</text>
+    <text x="270" y="275" class="row-label">5</text>
+    <text x="270" y="299" class="row-label">6</text>
+    <text x="270" y="323" class="row-label">7</text>
+    <text x="270" y="347" class="row-label">8</text>
+    <text x="270" y="371" class="row-label">9</text>
+    <text x="270" y="395" class="row-label">10</text>
+    <text x="270" y="419" class="row-label">11</text>
+    <text x="270" y="443" class="row-label">12</text>
+    <text x="270" y="467" class="row-label">13</text>
+    <text x="270" y="491" class="row-label">14</text>
+    <text x="270" y="515" class="row-label">15</text>
+    <text x="270" y="539" class="row-label">16</text>
+    <text x="270" y="563" class="row-label">17</text>
+    <text x="302" y="629" class="col-label">a</text>
+    <text x="327" y="629" class="col-label">b</text>
+    <text x="352" y="629" class="col-label">c</text>
+    <text x="377" y="629" class="col-label">d</text>
+    <text x="402" y="629" class="col-label">e</text>
+    <text x="476" y="629" class="col-label">f</text>
+    <text x="501" y="629" class="col-label">g</text>
+    <text x="526" y="629" class="col-label">h</text>
+    <text x="551" y="629" class="col-label">i</text>
+    <text x="576" y="629" class="col-label">j</text>
+    <text x="439" y="629" class="groove-label">가운데 홈</text>
+  </g>
+
+  <!-- 점퍼선: j열 4개는 판 오른쪽 바깥으로 -->
+  <g id="jumpers-right">
+    <path class="wire wire-sig" d="M 576 280 A 62 62 0 0 1 638 342 V 384 A 16 16 0 0 1 622 400 H 576"/>
+    <path class="wire wire-sig" d="M 576 256 A 85 85 0 0 1 661 341 V 430 A 18 18 0 0 1 643 448 H 576"/>
+    <path class="wire wire-vcc" d="M 576 232 A 108 108 0 0 1 684 340 V 504"/>
+    <path class="wire wire-vcc" d="M 684 531 V 536 A 8 8 0 0 1 676 544 H 576"/>
+    <path class="wire wire-gnd" d="M 576 208 A 131 131 0 0 1 707 339 V 510 A 10 10 0 0 1 697 520 H 691 A 7 7 0 0 0 677 520 H 576"/>
+  </g>
+
+  <!-- 점퍼선: I2C 2개는 홀이 아닌 열 사이 통로로 -->
+  <g id="jumpers-left">
+    <path class="wire wire-i2c" d="M 352 208 H 347.5 Q 339.5 208 339.5 216 V 464 Q 339.5 472 347.5 472 H 352"/>
+    <path class="wire wire-i2c" d="M 377 232 H 372.5 Q 364.5 232 364.5 240 V 488 Q 364.5 496 372.5 496 H 377"/>
+  </g>
+
+  <!-- 짧은 점퍼선: MPU GND·VCC -->
+  <g id="jumpers-short">
+    <line class="wire wire-gnd" x1="402" y1="520" x2="476" y2="520"/>
+    <line class="wire wire-vcc" x1="402" y1="544" x2="476" y2="544"/>
+  </g>
+
+  <!-- 10kΩ 저항 2개 -->
+  <g id="resistors">
+    <!-- 뒤꿈치 10kΩ: g10 <-> g15, g/h 열 사이 -->
+    <path class="res-lead" d="M 501 400 H 505.5 Q 513.5 400 513.5 408 V 418"/>
+    <path class="res-lead" d="M 513.5 504 V 512 Q 513.5 520 505.5 520 H 501"/>
+    <rect x="507" y="418" width="13" height="86" rx="4" class="res-body"/>
+    <rect x="508.3" y="429" width="10.4" height="4.2" rx="1.5" fill="#7c4a2d"/>
+    <rect x="508.3" y="438" width="10.4" height="4.2" rx="1.5" fill="#1f2937"/>
+    <rect x="508.3" y="447" width="10.4" height="4.2" rx="1.5" fill="#ea580c"/>
+    <rect x="508.3" y="457" width="10.4" height="4.2" rx="1.5" fill="#d4a72c"/>
+    <!-- 발볼 10kΩ: h12 <-> h15, h/i 열 사이 -->
+    <path class="res-lead" d="M 526 448 H 530.5 Q 538.5 448 538.5 456 V 460"/>
+    <path class="res-lead" d="M 538.5 506 V 512 Q 538.5 520 530.5 520 H 526"/>
+    <rect x="532" y="460" width="13" height="46" rx="4" class="res-body"/>
+    <rect x="533.3" y="470" width="10.4" height="4.2" rx="1.5" fill="#7c4a2d"/>
+    <rect x="533.3" y="478" width="10.4" height="4.2" rx="1.5" fill="#1f2937"/>
+    <rect x="533.3" y="486" width="10.4" height="4.2" rx="1.5" fill="#ea580c"/>
+    <rect x="533.3" y="496" width="10.4" height="4.2" rx="1.5" fill="#d4a72c"/>
+  </g>
+
+  <!-- MPU 핀 리드 (a9~a16까지) -->
+  <g id="mpu-pin-leads">
+    <line class="pin-lead" x1="250" y1="376" x2="302" y2="376"/>
+    <line class="pin-lead" x1="250" y1="400" x2="302" y2="400"/>
+    <line class="pin-lead" x1="250" y1="424" x2="302" y2="424"/>
+    <line class="pin-lead" x1="250" y1="448" x2="302" y2="448"/>
+    <line class="pin-lead" x1="250" y1="472" x2="302" y2="472"/>
+    <line class="pin-lead" x1="250" y1="496" x2="302" y2="496"/>
+    <line class="pin-lead" x1="250" y1="520" x2="302" y2="520"/>
+    <line class="pin-lead" x1="250" y1="544" x2="302" y2="544"/>
+  </g>
+
+  <!-- 170홀 -->
+  <g id="holes">
+    <circle class="hole" cx="302" cy="184" r="3.2"/>
+    <circle class="hole" cx="327" cy="184" r="3.2"/>
+    <circle class="hole" cx="352" cy="184" r="3.2"/>
+    <circle class="hole" cx="377" cy="184" r="3.2"/>
+    <circle class="hole" cx="402" cy="184" r="3.2"/>
+    <circle class="hole" cx="476" cy="184" r="3.2"/>
+    <circle class="hole" cx="501" cy="184" r="3.2"/>
+    <circle class="hole" cx="526" cy="184" r="3.2"/>
+    <circle class="hole" cx="551" cy="184" r="3.2"/>
+    <circle class="hole" cx="576" cy="184" r="3.2"/>
+    <circle class="hole" cx="302" cy="208" r="3.2"/>
+    <circle class="hole" cx="327" cy="208" r="3.2"/>
+    <circle class="hole" cx="352" cy="208" r="3.2"/>
+    <circle class="hole" cx="377" cy="208" r="3.2"/>
+    <circle class="hole" cx="402" cy="208" r="3.2"/>
+    <circle class="hole" cx="476" cy="208" r="3.2"/>
+    <circle class="hole" cx="501" cy="208" r="3.2"/>
+    <circle class="hole" cx="526" cy="208" r="3.2"/>
+    <circle class="hole" cx="551" cy="208" r="3.2"/>
+    <circle class="hole" cx="576" cy="208" r="3.2"/>
+    <circle class="hole" cx="302" cy="232" r="3.2"/>
+    <circle class="hole" cx="327" cy="232" r="3.2"/>
+    <circle class="hole" cx="352" cy="232" r="3.2"/>
+    <circle class="hole" cx="377" cy="232" r="3.2"/>
+    <circle class="hole" cx="402" cy="232" r="3.2"/>
+    <circle class="hole" cx="476" cy="232" r="3.2"/>
+    <circle class="hole" cx="501" cy="232" r="3.2"/>
+    <circle class="hole" cx="526" cy="232" r="3.2"/>
+    <circle class="hole" cx="551" cy="232" r="3.2"/>
+    <circle class="hole" cx="576" cy="232" r="3.2"/>
+    <circle class="hole" cx="302" cy="256" r="3.2"/>
+    <circle class="hole" cx="327" cy="256" r="3.2"/>
+    <circle class="hole" cx="352" cy="256" r="3.2"/>
+    <circle class="hole" cx="377" cy="256" r="3.2"/>
+    <circle class="hole" cx="402" cy="256" r="3.2"/>
+    <circle class="hole" cx="476" cy="256" r="3.2"/>
+    <circle class="hole" cx="501" cy="256" r="3.2"/>
+    <circle class="hole" cx="526" cy="256" r="3.2"/>
+    <circle class="hole" cx="551" cy="256" r="3.2"/>
+    <circle class="hole" cx="576" cy="256" r="3.2"/>
+    <circle class="hole" cx="302" cy="280" r="3.2"/>
+    <circle class="hole" cx="327" cy="280" r="3.2"/>
+    <circle class="hole" cx="352" cy="280" r="3.2"/>
+    <circle class="hole" cx="377" cy="280" r="3.2"/>
+    <circle class="hole" cx="402" cy="280" r="3.2"/>
+    <circle class="hole" cx="476" cy="280" r="3.2"/>
+    <circle class="hole" cx="501" cy="280" r="3.2"/>
+    <circle class="hole" cx="526" cy="280" r="3.2"/>
+    <circle class="hole" cx="551" cy="280" r="3.2"/>
+    <circle class="hole" cx="576" cy="280" r="3.2"/>
+    <circle class="hole" cx="302" cy="304" r="3.2"/>
+    <circle class="hole" cx="327" cy="304" r="3.2"/>
+    <circle class="hole" cx="352" cy="304" r="3.2"/>
+    <circle class="hole" cx="377" cy="304" r="3.2"/>
+    <circle class="hole" cx="402" cy="304" r="3.2"/>
+    <circle class="hole" cx="476" cy="304" r="3.2"/>
+    <circle class="hole" cx="501" cy="304" r="3.2"/>
+    <circle class="hole" cx="526" cy="304" r="3.2"/>
+    <circle class="hole" cx="551" cy="304" r="3.2"/>
+    <circle class="hole" cx="576" cy="304" r="3.2"/>
+    <circle class="hole" cx="302" cy="328" r="3.2"/>
+    <circle class="hole" cx="327" cy="328" r="3.2"/>
+    <circle class="hole" cx="352" cy="328" r="3.2"/>
+    <circle class="hole" cx="377" cy="328" r="3.2"/>
+    <circle class="hole" cx="402" cy="328" r="3.2"/>
+    <circle class="hole" cx="476" cy="328" r="3.2"/>
+    <circle class="hole" cx="501" cy="328" r="3.2"/>
+    <circle class="hole" cx="526" cy="328" r="3.2"/>
+    <circle class="hole" cx="551" cy="328" r="3.2"/>
+    <circle class="hole" cx="576" cy="328" r="3.2"/>
+    <circle class="hole" cx="302" cy="352" r="3.2"/>
+    <circle class="hole" cx="327" cy="352" r="3.2"/>
+    <circle class="hole" cx="352" cy="352" r="3.2"/>
+    <circle class="hole" cx="377" cy="352" r="3.2"/>
+    <circle class="hole" cx="402" cy="352" r="3.2"/>
+    <circle class="hole" cx="476" cy="352" r="3.2"/>
+    <circle class="hole" cx="501" cy="352" r="3.2"/>
+    <circle class="hole" cx="526" cy="352" r="3.2"/>
+    <circle class="hole" cx="551" cy="352" r="3.2"/>
+    <circle class="hole" cx="576" cy="352" r="3.2"/>
+    <circle class="hole" cx="302" cy="376" r="3.2"/>
+    <circle class="hole" cx="327" cy="376" r="3.2"/>
+    <circle class="hole" cx="352" cy="376" r="3.2"/>
+    <circle class="hole" cx="377" cy="376" r="3.2"/>
+    <circle class="hole" cx="402" cy="376" r="3.2"/>
+    <circle class="hole" cx="476" cy="376" r="3.2"/>
+    <circle class="hole" cx="501" cy="376" r="3.2"/>
+    <circle class="hole" cx="526" cy="376" r="3.2"/>
+    <circle class="hole" cx="551" cy="376" r="3.2"/>
+    <circle class="hole" cx="576" cy="376" r="3.2"/>
+    <circle class="hole" cx="302" cy="400" r="3.2"/>
+    <circle class="hole" cx="327" cy="400" r="3.2"/>
+    <circle class="hole" cx="352" cy="400" r="3.2"/>
+    <circle class="hole" cx="377" cy="400" r="3.2"/>
+    <circle class="hole" cx="402" cy="400" r="3.2"/>
+    <circle class="hole" cx="476" cy="400" r="3.2"/>
+    <circle class="hole" cx="501" cy="400" r="3.2"/>
+    <circle class="hole" cx="526" cy="400" r="3.2"/>
+    <circle class="hole" cx="551" cy="400" r="3.2"/>
+    <circle class="hole" cx="576" cy="400" r="3.2"/>
+    <circle class="hole" cx="302" cy="424" r="3.2"/>
+    <circle class="hole" cx="327" cy="424" r="3.2"/>
+    <circle class="hole" cx="352" cy="424" r="3.2"/>
+    <circle class="hole" cx="377" cy="424" r="3.2"/>
+    <circle class="hole" cx="402" cy="424" r="3.2"/>
+    <circle class="hole" cx="476" cy="424" r="3.2"/>
+    <circle class="hole" cx="501" cy="424" r="3.2"/>
+    <circle class="hole" cx="526" cy="424" r="3.2"/>
+    <circle class="hole" cx="551" cy="424" r="3.2"/>
+    <circle class="hole" cx="576" cy="424" r="3.2"/>
+    <circle class="hole" cx="302" cy="448" r="3.2"/>
+    <circle class="hole" cx="327" cy="448" r="3.2"/>
+    <circle class="hole" cx="352" cy="448" r="3.2"/>
+    <circle class="hole" cx="377" cy="448" r="3.2"/>
+    <circle class="hole" cx="402" cy="448" r="3.2"/>
+    <circle class="hole" cx="476" cy="448" r="3.2"/>
+    <circle class="hole" cx="501" cy="448" r="3.2"/>
+    <circle class="hole" cx="526" cy="448" r="3.2"/>
+    <circle class="hole" cx="551" cy="448" r="3.2"/>
+    <circle class="hole" cx="576" cy="448" r="3.2"/>
+    <circle class="hole" cx="302" cy="472" r="3.2"/>
+    <circle class="hole" cx="327" cy="472" r="3.2"/>
+    <circle class="hole" cx="352" cy="472" r="3.2"/>
+    <circle class="hole" cx="377" cy="472" r="3.2"/>
+    <circle class="hole" cx="402" cy="472" r="3.2"/>
+    <circle class="hole" cx="476" cy="472" r="3.2"/>
+    <circle class="hole" cx="501" cy="472" r="3.2"/>
+    <circle class="hole" cx="526" cy="472" r="3.2"/>
+    <circle class="hole" cx="551" cy="472" r="3.2"/>
+    <circle class="hole" cx="576" cy="472" r="3.2"/>
+    <circle class="hole" cx="302" cy="496" r="3.2"/>
+    <circle class="hole" cx="327" cy="496" r="3.2"/>
+    <circle class="hole" cx="352" cy="496" r="3.2"/>
+    <circle class="hole" cx="377" cy="496" r="3.2"/>
+    <circle class="hole" cx="402" cy="496" r="3.2"/>
+    <circle class="hole" cx="476" cy="496" r="3.2"/>
+    <circle class="hole" cx="501" cy="496" r="3.2"/>
+    <circle class="hole" cx="526" cy="496" r="3.2"/>
+    <circle class="hole" cx="551" cy="496" r="3.2"/>
+    <circle class="hole" cx="576" cy="496" r="3.2"/>
+    <circle class="hole" cx="302" cy="520" r="3.2"/>
+    <circle class="hole" cx="327" cy="520" r="3.2"/>
+    <circle class="hole" cx="352" cy="520" r="3.2"/>
+    <circle class="hole" cx="377" cy="520" r="3.2"/>
+    <circle class="hole" cx="402" cy="520" r="3.2"/>
+    <circle class="hole" cx="476" cy="520" r="3.2"/>
+    <circle class="hole" cx="501" cy="520" r="3.2"/>
+    <circle class="hole" cx="526" cy="520" r="3.2"/>
+    <circle class="hole" cx="551" cy="520" r="3.2"/>
+    <circle class="hole" cx="576" cy="520" r="3.2"/>
+    <circle class="hole" cx="302" cy="544" r="3.2"/>
+    <circle class="hole" cx="327" cy="544" r="3.2"/>
+    <circle class="hole" cx="352" cy="544" r="3.2"/>
+    <circle class="hole" cx="377" cy="544" r="3.2"/>
+    <circle class="hole" cx="402" cy="544" r="3.2"/>
+    <circle class="hole" cx="476" cy="544" r="3.2"/>
+    <circle class="hole" cx="501" cy="544" r="3.2"/>
+    <circle class="hole" cx="526" cy="544" r="3.2"/>
+    <circle class="hole" cx="551" cy="544" r="3.2"/>
+    <circle class="hole" cx="576" cy="544" r="3.2"/>
+    <circle class="hole" cx="302" cy="568" r="3.2"/>
+    <circle class="hole" cx="327" cy="568" r="3.2"/>
+    <circle class="hole" cx="352" cy="568" r="3.2"/>
+    <circle class="hole" cx="377" cy="568" r="3.2"/>
+    <circle class="hole" cx="402" cy="568" r="3.2"/>
+    <circle class="hole" cx="476" cy="568" r="3.2"/>
+    <circle class="hole" cx="501" cy="568" r="3.2"/>
+    <circle class="hole" cx="526" cy="568" r="3.2"/>
+    <circle class="hole" cx="551" cy="568" r="3.2"/>
+    <circle class="hole" cx="576" cy="568" r="3.2"/>
+  </g>
+
+  <!-- FSR 선이 꽂히는 구멍 표시 -->
+  <g id="fsr-rings">
+    <circle class="fsr-ring" cx="476" cy="400" r="8.2"><title>뒤꿈치 f10 FSR 선</title></circle>
+    <circle class="fsr-ring" cx="476" cy="448" r="8.2"><title>발볼 f12 FSR 선</title></circle>
+    <circle class="fsr-ring" cx="501" cy="544" r="8.2"><title>뒤꿈치 g16 FSR 선</title></circle>
+    <circle class="fsr-ring" cx="526" cy="544" r="8.2"><title>발볼 h16 FSR 선</title></circle>
+  </g>
+
+  <!-- ESP32-C3 Super Mini -->
+  <g id="esp32">
+    <rect x="384" y="126" width="110" height="244" rx="9" fill="#f1f5f9" stroke="#334155" stroke-width="1.8"/>
+    <rect x="414" y="94" width="50" height="36" rx="6" fill="#dbe3ec" stroke="#64748b" stroke-width="1.5"/>
+    <rect x="423" y="100" width="32" height="6" rx="3" fill="#475569"/>
+    <text x="439" y="87" class="usb-label">USB-C</text>
+    <text x="439" y="148" class="esp-title">ESP32-C3</text>
+    <text x="439" y="163" class="esp-sub">Super Mini</text>
+    <circle cx="402" cy="184" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <circle cx="476" cy="184" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="413" y="184" class="pin-name" dominant-baseline="central">5</text>
+    <text x="465" y="184" class="pin-name" text-anchor="end" dominant-baseline="central">5V</text>
+    <circle cx="402" cy="208" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <circle cx="476" cy="208" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="413" y="208" class="pin-name" dominant-baseline="central">6</text>
+    <text x="465" y="208" class="pin-name" text-anchor="end" dominant-baseline="central">G</text>
+    <circle cx="402" cy="232" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <circle cx="476" cy="232" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="413" y="232" class="pin-name" dominant-baseline="central">7</text>
+    <text x="465" y="232" class="pin-name" text-anchor="end" dominant-baseline="central">3.3</text>
+    <circle cx="402" cy="256" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <circle cx="476" cy="256" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="413" y="256" class="pin-name" dominant-baseline="central">8</text>
+    <text x="465" y="256" class="pin-name" text-anchor="end" dominant-baseline="central">4</text>
+    <circle cx="402" cy="280" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <circle cx="476" cy="280" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="413" y="280" class="pin-name" dominant-baseline="central">9</text>
+    <text x="465" y="280" class="pin-name" text-anchor="end" dominant-baseline="central">3</text>
+    <circle cx="402" cy="304" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <circle cx="476" cy="304" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="413" y="304" class="pin-name" dominant-baseline="central">10</text>
+    <text x="465" y="304" class="pin-name" text-anchor="end" dominant-baseline="central">2</text>
+    <circle cx="402" cy="328" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <circle cx="476" cy="328" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="413" y="328" class="pin-name" dominant-baseline="central">20</text>
+    <text x="465" y="328" class="pin-name" text-anchor="end" dominant-baseline="central">1</text>
+    <circle cx="402" cy="352" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <circle cx="476" cy="352" r="4.3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="413" y="352" class="pin-name" dominant-baseline="central">21</text>
+    <text x="465" y="352" class="pin-name" text-anchor="end" dominant-baseline="central">0</text>
+  </g>
+
+  <!-- MPU-6050 (GY-521), 180도 회전 -->
+  <g id="mpu6050">
+    <rect x="94" y="360" width="146" height="198" rx="9" fill="#e6efff" stroke="#2563eb" stroke-width="1.8"/>
+    <text x="106" y="375" class="mpu-title">MPU-6050</text>
+    <text x="106" y="391" class="mpu-sub">GY-521</text>
+    <text x="106" y="406" class="mpu-sub">180° 회전</text>
+    <rect x="234" y="365" width="16" height="190" rx="3" fill="#334155"/>
+    <circle cx="242" cy="376" r="2.4" fill="#cbd5e1"/>
+    <text x="224" y="376" class="pin-name" text-anchor="end" dominant-baseline="central">INT</text>
+    <circle cx="242" cy="400" r="2.4" fill="#cbd5e1"/>
+    <text x="224" y="400" class="pin-name" text-anchor="end" dominant-baseline="central">AD0</text>
+    <circle cx="242" cy="424" r="2.4" fill="#cbd5e1"/>
+    <text x="224" y="424" class="pin-name" text-anchor="end" dominant-baseline="central">XCL</text>
+    <circle cx="242" cy="448" r="2.4" fill="#cbd5e1"/>
+    <text x="224" y="448" class="pin-name" text-anchor="end" dominant-baseline="central">XDA</text>
+    <circle cx="242" cy="472" r="2.4" fill="#cbd5e1"/>
+    <text x="224" y="472" class="pin-name" text-anchor="end" dominant-baseline="central">SDA</text>
+    <circle cx="242" cy="496" r="2.4" fill="#cbd5e1"/>
+    <text x="224" y="496" class="pin-name" text-anchor="end" dominant-baseline="central">SCL</text>
+    <circle cx="242" cy="520" r="2.4" fill="#cbd5e1"/>
+    <text x="224" y="520" class="pin-name" text-anchor="end" dominant-baseline="central">GND</text>
+    <circle cx="242" cy="544" r="2.4" fill="#cbd5e1"/>
+    <text x="224" y="544" class="pin-name" text-anchor="end" dominant-baseline="central">VCC</text>
+    <text x="94" y="575" class="mpu-note">INT·AD0·XCL·XDA 미연결</text>
+  </g>
+
+  <!-- 판 오른쪽 행 설명 -->
+  <g id="row-notes">
+    <text x="730" y="181" class="notes-head">행 설명</text>
+    <rect x="730" y="202.5" width="10" height="10" rx="2" fill="#334155"/>
+    <text x="746" y="212.5" class="note-text">2행 G</text>
+    <rect x="730" y="226.5" width="10" height="10" rx="2" fill="#dc2626"/>
+    <text x="746" y="236.5" class="note-text">3행 3.3V</text>
+    <rect x="730" y="250.5" width="10" height="10" rx="2" fill="#ea580c"/>
+    <text x="746" y="260.5" class="note-text">4행 4번 핀</text>
+    <rect x="730" y="274.5" width="10" height="10" rx="2" fill="#ea580c"/>
+    <text x="746" y="284.5" class="note-text">5행 3번 핀</text>
+    <rect x="730" y="394.5" width="10" height="10" rx="2" fill="#ea580c"/>
+    <text x="746" y="404.5" class="note-text">10행 = 3번 핀</text>
+    <rect x="730" y="442.5" width="10" height="10" rx="2" fill="#ea580c"/>
+    <text x="746" y="452.5" class="note-text">12행 = 4번 핀</text>
+    <rect x="730" y="514.5" width="10" height="10" rx="2" fill="#334155"/>
+    <text x="746" y="524.5" class="note-text">15행 = GND</text>
+    <rect x="730" y="538.5" width="10" height="10" rx="2" fill="#dc2626"/>
+    <text x="746" y="548.5" class="note-text">16행 = 3.3V</text>
+  </g>
+
+  <!-- 범례 -->
+  <g id="legend">
+    <rect x="36" y="646" width="828" height="158" rx="10" fill="#ffffff" stroke="#d7e0ea" stroke-width="1.5"/>
+    <text x="54" y="671" class="legend-title">범례</text>
+    <line x1="54" y1="694" x2="90" y2="694" class="wire wire-vcc"/>
+    <text x="102" y="698.5" class="legend-text">3.3V (빨강)</text>
+    <line x1="54" y1="718" x2="90" y2="718" class="wire wire-gnd"/>
+    <text x="102" y="722.5" class="legend-text">GND (검정·진회색)</text>
+    <line x1="54" y1="742" x2="90" y2="742" class="wire wire-sig"/>
+    <text x="102" y="746.5" class="legend-text">압력 신호 (주황) — GPIO3·GPIO4</text>
+    <line x1="54" y1="766" x2="90" y2="766" class="wire wire-i2c"/>
+    <text x="102" y="770.5" class="legend-text">SDA·SCL (보라) — I2C</text>
+    <line x1="368" y1="684" x2="368" y2="774" stroke="#e2e8f0" stroke-width="1"/>
+    <rect x="389" y="687.5" width="34" height="13" rx="3" class="res-body"/>
+    <rect x="397" y="689.5" width="3" height="9" rx="1" fill="#7c4a2d"/>
+    <rect x="403.5" y="689.5" width="3" height="9" rx="1" fill="#1f2937"/>
+    <rect x="410" y="689.5" width="3" height="9" rx="1" fill="#ea580c"/>
+    <rect x="418" y="689.5" width="3" height="9" rx="1" fill="#d4a72c"/>
+    <text x="440" y="698" class="legend-text">10kΩ 저항 (베이지)</text>
+    <text x="440" y="716" class="legend-sub">뒤꿈치 g10↔g15 · 발볼 h12↔h15</text>
+    <circle cx="406" cy="739" r="7.2" class="fsr-ring"/>
+    <circle cx="406" cy="739" r="2.8" fill="#1e293b"/>
+    <text x="440" y="743.5" class="legend-text">뒤꿈치 FSR 선 — f10, g16</text>
+    <circle cx="406" cy="764" r="7.2" class="fsr-ring"/>
+    <circle cx="406" cy="764" r="2.8" fill="#1e293b"/>
+    <text x="440" y="768.5" class="legend-text">발볼 FSR 선 — f12, h16</text>
+    <text x="54" y="792" class="legend-foot">FSR 본체는 슬리퍼 안에 있고, 선 끝 구멍만 동그라미로 표시했다. · j열 점퍼의 겹침 한 곳은 반원 점프로 표시했다.</text>
+  </g>
+
+  <!-- 경고 -->
+  <g id="warnings">
+    <rect x="36" y="820" width="828" height="64" rx="10" fill="#fff5f5" stroke="#f2b8b5" stroke-width="1.5"/>
+    <rect x="54" y="837" width="54" height="30" rx="6" fill="#dc2626"/>
+    <text x="81" y="857" class="warn-badge">주의</text>
+    <circle cx="128" cy="842" r="3" fill="#dc2626"/>
+    <text x="140" y="847" class="warn-text">1행(5V)에는 아무것도 꽂지 않는다</text>
+    <circle cx="128" cy="864" r="3" fill="#dc2626"/>
+    <text x="140" y="869" class="warn-text">15행 GND와 16행 3.3V가 바뀌면 MPU가 손상될 수 있다</text>
+  </g>
+</svg>

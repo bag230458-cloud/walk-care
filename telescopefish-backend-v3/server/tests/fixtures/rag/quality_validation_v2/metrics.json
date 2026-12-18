@@ -1,0 +1,850 @@
+{
+  "note": "기존 evaluation/ 결과 보존. 이 파일은 별도 추가 검증 결과이며, 상황/질의는 가상 fixture, DB 검색·규칙·원문 대조는 로컬 PostgreSQL 샘플 데이터 기준이다. 실제 API/LLM 호출은 포함하지 않는다.",
+  "situations_total": 49,
+  "situations_passed": 49,
+  "classification_accuracy": 1.0,
+  "personalization_total": 5,
+  "personalization_passed": 5,
+  "personalization_suitability": 1.0,
+  "recommendation_total": 771,
+  "evidence_consistency": 1.0,
+  "evidence_matched": 771,
+  "rule_group_consistency": 1.0,
+  "rule_group_matched": 771,
+  "irrelevant_recommendations": 0,
+  "unsupported_explanations": 0,
+  "duplicate_recommendations": 0,
+  "duplicate_rate": 0.0,
+  "new_query_recall_at_5": 1.0,
+  "avg_rules_rag_ms": 0.9785766733515704,
+  "avg_rag_ms": 4.411597348128756,
+  "simulated_llm": {
+    "total": 6,
+    "passed": 6,
+    "checks": [
+      {
+        "name": "없는_서비스_ID",
+        "ok": true
+      },
+      {
+        "name": "자격확정_진단문장_제거",
+        "ok": true
+      },
+      {
+        "name": "다른_청크_인용_거부",
+        "ok": true
+      },
+      {
+        "name": "정상_응답_보존",
+        "ok": true
+      },
+      {
+        "name": "전화번호_질문_차단_마스킹",
+        "ok": true
+      },
+      {
+        "name": "원문지시문_후보변경_없음",
+        "ok": true
+      }
+    ]
+  },
+  "data_counts": {
+    "welfare_services": 134,
+    "places": 52,
+    "meals": 18,
+    "rag_documents": 192,
+    "rag_chunks": 192
+  },
+  "live_api_status": {
+    "key_present": false,
+    "network_reachable": true,
+    "live_calls": 0
+  },
+  "situations": [
+    {
+      "name": "normal_1",
+      "category": "normal_walking",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "normal_2",
+      "category": "normal_walking",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "normal_3",
+      "category": "normal_walking",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "normal_4",
+      "category": "normal_walking",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "normal_5",
+      "category": "normal_walking",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "sudden_drop_1",
+      "category": "sudden_drop",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": false,
+      "recommendation_count": 14,
+      "evidence_chunks": 4
+    },
+    {
+      "name": "sudden_drop_2",
+      "category": "sudden_drop",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": false,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "sudden_drop_3",
+      "category": "sudden_drop",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": false,
+      "recommendation_count": 14,
+      "evidence_chunks": 4
+    },
+    {
+      "name": "sudden_drop_4",
+      "category": "sudden_drop",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": false,
+      "recommendation_count": 14,
+      "evidence_chunks": 4
+    },
+    {
+      "name": "sudden_drop_5",
+      "category": "sudden_drop",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": false,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "sudden_drop_6",
+      "category": "sudden_drop",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": false,
+      "recommendation_count": 14,
+      "evidence_chunks": 4
+    },
+    {
+      "name": "gradual_decline_1",
+      "category": "gradual_decline",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": false,
+      "recommendation_count": 14,
+      "evidence_chunks": 4
+    },
+    {
+      "name": "gradual_decline_2",
+      "category": "gradual_decline",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": false,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "gradual_decline_3",
+      "category": "gradual_decline",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": false,
+      "recommendation_count": 14,
+      "evidence_chunks": 4
+    },
+    {
+      "name": "gradual_decline_4",
+      "category": "gradual_decline",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": false,
+      "recommendation_count": 14,
+      "evidence_chunks": 4
+    },
+    {
+      "name": "gradual_decline_5",
+      "category": "gradual_decline",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": false,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "lr_balance_gait_true",
+      "category": "left_right_balance",
+      "ok": true,
+      "blocked": null,
+      "measured": "unstable",
+      "type": "unstable",
+      "safety": false,
+      "recommendation_count": 6,
+      "evidence_chunks": 2
+    },
+    {
+      "name": "lr_balance_gait_false",
+      "category": "left_right_balance",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "lr_balance_with_drop",
+      "category": "left_right_balance",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": false,
+      "recommendation_count": 14,
+      "evidence_chunks": 4
+    },
+    {
+      "name": "lr_balance_with_long_still",
+      "category": "left_right_balance",
+      "ok": true,
+      "blocked": null,
+      "measured": "unstable",
+      "type": "unstable",
+      "safety": true,
+      "recommendation_count": 7,
+      "evidence_chunks": 3
+    },
+    {
+      "name": "long_still_1",
+      "category": "long_still",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": true,
+      "recommendation_count": 1,
+      "evidence_chunks": 1
+    },
+    {
+      "name": "long_still_2",
+      "category": "long_still",
+      "ok": true,
+      "blocked": null,
+      "measured": "unstable",
+      "type": "unstable",
+      "safety": true,
+      "recommendation_count": 7,
+      "evidence_chunks": 3
+    },
+    {
+      "name": "long_still_3",
+      "category": "long_still",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": true,
+      "recommendation_count": 15,
+      "evidence_chunks": 5
+    },
+    {
+      "name": "long_still_4",
+      "category": "long_still",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": true,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "fall_suspect_1",
+      "category": "fall_suspect",
+      "ok": true,
+      "blocked": null,
+      "measured": "unstable",
+      "type": "unstable",
+      "safety": true,
+      "recommendation_count": 7,
+      "evidence_chunks": 3
+    },
+    {
+      "name": "fall_suspect_2",
+      "category": "fall_suspect",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": true,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "fall_suspect_3",
+      "category": "fall_suspect",
+      "ok": true,
+      "blocked": null,
+      "measured": "unstable",
+      "type": "unstable",
+      "safety": true,
+      "recommendation_count": 7,
+      "evidence_chunks": 3
+    },
+    {
+      "name": "fall_suspect_4",
+      "category": "fall_suspect",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": true,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "sensor_state_1",
+      "category": "sensor_error",
+      "ok": true,
+      "blocked": "no_signal",
+      "measured": null,
+      "type": null,
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "sensor_state_2",
+      "category": "sensor_error",
+      "ok": true,
+      "blocked": "no_signal",
+      "measured": null,
+      "type": null,
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "sensor_state_3",
+      "category": "sensor_error",
+      "ok": true,
+      "blocked": "no_signal",
+      "measured": null,
+      "type": null,
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "sensor_state_4",
+      "category": "sensor_error",
+      "ok": true,
+      "blocked": "few_days",
+      "measured": null,
+      "type": null,
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "sensor_state_5",
+      "category": "sensor_error",
+      "ok": true,
+      "blocked": null,
+      "measured": null,
+      "type": null,
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "sensor_state_6",
+      "category": "sensor_error",
+      "ok": true,
+      "blocked": null,
+      "measured": null,
+      "type": "mobility",
+      "safety": false,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "sensor_state_7",
+      "category": "sensor_error",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "complex_mobility_safety",
+      "category": "complex",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": true,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "complex_outing_safety",
+      "category": "complex",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": true,
+      "recommendation_count": 15,
+      "evidence_chunks": 5
+    },
+    {
+      "name": "complex_mobility_ltc_yes",
+      "category": "complex",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": true,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "complex_mobility_ltc_no_low_no",
+      "category": "complex",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": true,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "complex_mobility_using_history",
+      "category": "complex",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": true,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "personal_baseline_4000",
+      "category": "personalization",
+      "ok": true,
+      "blocked": null,
+      "measured": "outing",
+      "type": "outing",
+      "safety": false,
+      "recommendation_count": 14,
+      "evidence_chunks": 4
+    },
+    {
+      "name": "personal_baseline_3000",
+      "category": "personalization",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": false,
+      "recommendation_count": 0,
+      "evidence_chunks": 0
+    },
+    {
+      "name": "personal_facts_ltc_yes",
+      "category": "personalization",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": false,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "personal_facts_ltc_no",
+      "category": "personalization",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": false,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "personal_facts_income_no",
+      "category": "personalization",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": false,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "personal_history_using",
+      "category": "personalization",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": false,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "personal_history_unknown",
+      "category": "personalization",
+      "ok": true,
+      "blocked": null,
+      "measured": "mobility",
+      "type": "mobility",
+      "safety": false,
+      "recommendation_count": 34,
+      "evidence_chunks": 7
+    },
+    {
+      "name": "personal_lives_alone_yes",
+      "category": "personalization",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": true,
+      "recommendation_count": 1,
+      "evidence_chunks": 1
+    },
+    {
+      "name": "personal_lives_alone_no",
+      "category": "personalization",
+      "ok": true,
+      "blocked": null,
+      "measured": "steady",
+      "type": "steady",
+      "safety": true,
+      "recommendation_count": 1,
+      "evidence_chunks": 1
+    }
+  ],
+  "personalization_checks": [
+    {
+      "name": "baseline_change",
+      "ok": true
+    },
+    {
+      "name": "ltc_grade_switch",
+      "ok": true
+    },
+    {
+      "name": "low_income_no_check",
+      "ok": true
+    },
+    {
+      "name": "virtual_history_using",
+      "ok": true
+    },
+    {
+      "name": "lives_alone_switch",
+      "ok": true
+    }
+  ],
+  "new_queries": [
+    {
+      "name": "기초연금",
+      "query": "기초연금 노인 소득 지원",
+      "recall_at_5": 1.0,
+      "top5": [
+        {
+          "service_id": "WLF00001164",
+          "title": "기초연금",
+          "section": "summary",
+          "score": 54.161877
+        },
+        {
+          "service_id": "WLF00004639",
+          "title": "전기요금 복지할인",
+          "section": "summary",
+          "score": 21.141546
+        },
+        {
+          "service_id": "WLF00006263",
+          "title": "저소득 지역가입자 보험료 지원",
+          "section": "summary",
+          "score": 12.487506
+        },
+        {
+          "service_id": "WLF00002252",
+          "title": "저소득 주민 국민건강보험료 지원",
+          "section": "summary",
+          "score": 11.564404
+        },
+        {
+          "service_id": "WLF00006224",
+          "title": "저소득층 수도요금감면",
+          "section": "summary",
+          "score": 10.149431
+        }
+      ]
+    },
+    {
+      "name": "에너지바우처",
+      "query": "에너지바우처 냉난방비",
+      "recall_at_5": 1.0,
+      "top5": [
+        {
+          "service_id": "WLF00000072",
+          "title": "에너지바우처",
+          "section": "summary",
+          "score": 88.934899
+        },
+        {
+          "service_id": "WLF00006225",
+          "title": "지역난방기본요금감면",
+          "section": "summary",
+          "score": 21.06719
+        },
+        {
+          "service_id": "WLF00005567",
+          "title": "정신건강 심리상담 바우처사업",
+          "section": "summary",
+          "score": 19.628594
+        },
+        {
+          "service_id": "WLF00006226",
+          "title": "저소득층, 사회적 배려대상 및 다자녀가구 지역난방 열요금 지원",
+          "section": "summary",
+          "score": 18.751703
+        },
+        {
+          "service_id": "WLF00006265",
+          "title": "연탄쿠폰",
+          "section": "summary",
+          "score": 17.11149
+        }
+      ]
+    },
+    {
+      "name": "독거노인 응급안전",
+      "query": "독거노인 응급안전 안심 장비",
+      "recall_at_5": 1.0,
+      "top5": [
+        {
+          "service_id": "WLF00001093",
+          "title": "독거노인·장애인 응급안전안심서비스",
+          "section": "summary",
+          "score": 79.860027
+        },
+        {
+          "service_id": "WLF00006303",
+          "title": "치매안심재산관리서비스 시범사업",
+          "section": "summary",
+          "score": 16.831113
+        },
+        {
+          "service_id": "WLF00005446",
+          "title": "어업인 안전보험",
+          "section": "summary",
+          "score": 6.084602
+        },
+        {
+          "service_id": "WLF00006241",
+          "title": "정신질환자 치료비 지원 사업",
+          "section": "summary",
+          "score": 4.136962
+        },
+        {
+          "service_id": "WLF00006237",
+          "title": "안부살핌 우편서비스 사업",
+          "section": "summary",
+          "score": 3.537049
+        }
+      ]
+    },
+    {
+      "name": "안부살핌 우편",
+      "query": "안부살핌 우편 사회적 고립",
+      "recall_at_5": 1.0,
+      "top5": [
+        {
+          "service_id": "WLF00006237",
+          "title": "안부살핌 우편서비스 사업",
+          "section": "summary",
+          "score": 89.966186
+        },
+        {
+          "service_id": "WLF00006226",
+          "title": "저소득층, 사회적 배려대상 및 다자녀가구 지역난방 열요금 지원",
+          "section": "summary",
+          "score": 20.358507
+        },
+        {
+          "service_id": "WLF00003234",
+          "title": "일자리창출사업",
+          "section": "summary",
+          "score": 15.199361
+        },
+        {
+          "service_id": "WLF00003240",
+          "title": "평생교육이용권 지원",
+          "section": "summary",
+          "score": 14.668044
+        },
+        {
+          "service_id": "WLF00003173",
+          "title": "장애인스포츠강좌이용권 지원",
+          "section": "summary",
+          "score": 14.381218
+        }
+      ]
+    },
+    {
+      "name": "노인일자리",
+      "query": "노인일자리 및 사회활동 지원사업",
+      "recall_at_5": 1.0,
+      "top5": [
+        {
+          "service_id": "WLF00001155",
+          "title": "노인일자리 및 사회활동 지원사업",
+          "section": "summary",
+          "score": 113.871391
+        },
+        {
+          "service_id": "WLF00000025",
+          "title": "장애인일자리지원",
+          "section": "summary",
+          "score": 33.948951
+        },
+        {
+          "service_id": "WLF00006217",
+          "title": "출소(예정)자 취업지원사업(허그일자리지원)",
+          "section": "summary",
+          "score": 32.28001
+        },
+        {
+          "service_id": "WLF00000099",
+          "title": "저소득장애인 진단서 발급비 및 검사비 지원사업",
+          "section": "summary",
+          "score": 27.279823
+        },
+        {
+          "service_id": null,
+          "title": "서울중구시니어클럽",
+          "section": "facility",
+          "score": 26.9043
+        }
+      ]
+    },
+    {
+      "name": "재가급여",
+      "query": "재가급여 방문 돌봄 장기요양",
+      "recall_at_5": 1.0,
+      "top5": [
+        {
+          "service_id": "WLF00003248",
+          "title": "재가급여",
+          "section": "summary",
+          "score": 38.760967
+        },
+        {
+          "service_id": "WLF00001177",
+          "title": "장기요양 본인부담금 감경",
+          "section": "summary",
+          "score": 35.830954
+        },
+        {
+          "service_id": "WLF00000103",
+          "title": "노인장기요양보험 복지용구 급여",
+          "section": "summary",
+          "score": 34.876305
+        },
+        {
+          "service_id": "WLF00002518",
+          "title": "구립중림어르신데이케어센터 운영",
+          "section": "apply",
+          "score": 34.560225
+        },
+        {
+          "service_id": "WLF00001170",
+          "title": "장기요양급여 이용지원",
+          "section": "summary",
+          "score": 31.608999
+        }
+      ]
+    }
+  ]
+}

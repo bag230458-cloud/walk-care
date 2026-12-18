@@ -1,0 +1,1778 @@
+[
+  {
+    "model": "logistic_regression",
+    "family": "linear",
+    "params": {
+      "alpha": 100.0,
+      "class_weight": null
+    },
+    "fit_time_sec": 0.0169,
+    "validation": {
+      "accuracy": 0.9991885312415472,
+      "balanced_accuracy": 0.999016156395313,
+      "macro_f1": 0.9987819199625537,
+      "walking_precision": 0.9996570644718793,
+      "walking_recall": 0.9993143640726774,
+      "walking_f1": 0.9994856848962798,
+      "standing_precision": 0.9974391805377721,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9980781550288277,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            2,
+            2915
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 2,
+        "tp": 2915
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9974391805377721,
+          "recall": 0.9987179487179487,
+          "f1": 0.9980781550288277,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996570644718793,
+          "recall": 0.9993143640726774,
+          "f1": 0.9994856848962798,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "family": "linear",
+    "params": {
+      "alpha": 100.0,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.0102,
+    "validation": {
+      "accuracy": 0.9989180416553962,
+      "balanced_accuracy": 0.9993143640726774,
+      "macro_f1": 0.9983781744482415,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9993138936535163,
+      "standing_precision": 0.9948979591836735,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9974424552429667,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948979591836735,
+          "recall": 1.0,
+          "f1": 0.9974424552429667,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9986287281453549,
+          "f1": 0.9993138936535163,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "family": "linear",
+    "params": {
+      "alpha": 10.0,
+      "class_weight": null
+    },
+    "fit_time_sec": 0.0128,
+    "validation": {
+      "accuracy": 0.9994590208276981,
+      "balanced_accuracy": 0.9996571820363387,
+      "macro_f1": 0.9991883273703827,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9993143640726774,
+      "walking_f1": 0.9996570644718793,
+      "standing_precision": 0.9974424552429667,
+      "standing_recall": 1.0,
+      "standing_f1": 0.998719590268886,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            2,
+            2915
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 2,
+        "tp": 2915
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9974424552429667,
+          "recall": 1.0,
+          "f1": 0.998719590268886,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9993143640726774,
+          "f1": 0.9996570644718793,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "family": "linear",
+    "params": {
+      "alpha": 10.0,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.0115,
+    "validation": {
+      "accuracy": 0.9991885312415472,
+      "balanced_accuracy": 0.999485773054508,
+      "macro_f1": 0.9987830613462824,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9989715461090161,
+      "walking_f1": 0.9994855084891099,
+      "standing_precision": 0.9961685823754789,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9980806142034548,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            3,
+            2914
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 3,
+        "tp": 2914
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9961685823754789,
+          "recall": 1.0,
+          "f1": 0.9980806142034548,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9989715461090161,
+          "f1": 0.9994855084891099,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "family": "linear",
+    "params": {
+      "alpha": 1.0,
+      "class_weight": null
+    },
+    "fit_time_sec": 0.0113,
+    "validation": {
+      "accuracy": 0.999729510413849,
+      "balanced_accuracy": 0.9998285910181693,
+      "macro_f1": 0.9995939733208512,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9996571820363387,
+      "walking_f1": 0.9998285616320932,
+      "standing_precision": 0.998719590268886,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9993593850096092,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            1,
+            2916
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 1,
+        "tp": 2916
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.998719590268886,
+          "recall": 1.0,
+          "f1": 0.9993593850096092,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9996571820363387,
+          "f1": 0.9998285616320932,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "family": "linear",
+    "params": {
+      "alpha": 1.0,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.0127,
+    "validation": {
+      "accuracy": 0.9989180416553962,
+      "balanced_accuracy": 0.9993143640726774,
+      "macro_f1": 0.9983781744482415,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9993138936535163,
+      "standing_precision": 0.9948979591836735,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9974424552429667,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948979591836735,
+          "recall": 1.0,
+          "f1": 0.9974424552429667,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9986287281453549,
+          "f1": 0.9993138936535163,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "family": "linear",
+    "params": {
+      "alpha": 0.1,
+      "class_weight": null
+    },
+    "fit_time_sec": 0.0124,
+    "validation": {
+      "accuracy": 0.9989180416553962,
+      "balanced_accuracy": 0.9988447474134824,
+      "macro_f1": 0.9983766547407653,
+      "walking_precision": 0.9996569468267581,
+      "walking_recall": 0.9989715461090161,
+      "walking_f1": 0.9993141289437586,
+      "standing_precision": 0.9961636828644501,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9974391805377721,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            3,
+            2914
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 3,
+        "tp": 2914
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9961636828644501,
+          "recall": 0.9987179487179487,
+          "f1": 0.9974391805377721,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996569468267581,
+          "recall": 0.9989715461090161,
+          "f1": 0.9993141289437586,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "family": "linear",
+    "params": {
+      "alpha": 0.1,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.0147,
+    "validation": {
+      "accuracy": 0.9989180416553962,
+      "balanced_accuracy": 0.9993143640726774,
+      "macro_f1": 0.9983781744482415,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9993138936535163,
+      "standing_precision": 0.9948979591836735,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9974424552429667,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948979591836735,
+          "recall": 1.0,
+          "f1": 0.9974424552429667,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9986287281453549,
+          "f1": 0.9993138936535163,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "random_forest",
+    "family": "tree",
+    "params": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "class_weight": "balanced_subsample"
+    },
+    "fit_time_sec": 0.4274,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "random_forest",
+    "family": "tree",
+    "params": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "min_samples_leaf": 2,
+      "class_weight": "balanced_subsample"
+    },
+    "fit_time_sec": 0.411,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "random_forest",
+    "family": "tree",
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 16,
+      "min_samples_leaf": 1,
+      "class_weight": "balanced_subsample"
+    },
+    "fit_time_sec": 0.4248,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "random_forest",
+    "family": "tree",
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 16,
+      "min_samples_leaf": 2,
+      "class_weight": "balanced_subsample"
+    },
+    "fit_time_sec": 0.4105,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "random_forest",
+    "family": "tree",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "class_weight": "balanced_subsample"
+    },
+    "fit_time_sec": 0.8214,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "random_forest",
+    "family": "tree",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "min_samples_leaf": 2,
+      "class_weight": "balanced_subsample"
+    },
+    "fit_time_sec": 0.785,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "random_forest",
+    "family": "tree",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 16,
+      "min_samples_leaf": 1,
+      "class_weight": "balanced_subsample"
+    },
+    "fit_time_sec": 0.819,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "random_forest",
+    "family": "tree",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 16,
+      "min_samples_leaf": 2,
+      "class_weight": "balanced_subsample"
+    },
+    "fit_time_sec": 0.7289,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "gradient_boosting",
+    "family": "boosting",
+    "params": {
+      "learning_rate": 0.05,
+      "max_iter": 150,
+      "max_leaf_nodes": 31,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.3785,
+    "validation": {
+      "accuracy": 0.9989180416553962,
+      "balanced_accuracy": 0.9993143640726774,
+      "macro_f1": 0.9983781744482415,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9993138936535163,
+      "standing_precision": 0.9948979591836735,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9974424552429667,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948979591836735,
+          "recall": 1.0,
+          "f1": 0.9974424552429667,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9986287281453549,
+          "f1": 0.9993138936535163,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "gradient_boosting",
+    "family": "boosting",
+    "params": {
+      "learning_rate": 0.05,
+      "max_iter": 150,
+      "max_leaf_nodes": 63,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.3646,
+    "validation": {
+      "accuracy": 0.9989180416553962,
+      "balanced_accuracy": 0.9993143640726774,
+      "macro_f1": 0.9983781744482415,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9993138936535163,
+      "standing_precision": 0.9948979591836735,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9974424552429667,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948979591836735,
+          "recall": 1.0,
+          "f1": 0.9974424552429667,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9986287281453549,
+          "f1": 0.9993138936535163,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "gradient_boosting",
+    "family": "boosting",
+    "params": {
+      "learning_rate": 0.05,
+      "max_iter": 300,
+      "max_leaf_nodes": 31,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.5063,
+    "validation": {
+      "accuracy": 0.9989180416553962,
+      "balanced_accuracy": 0.9993143640726774,
+      "macro_f1": 0.9983781744482415,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9993138936535163,
+      "standing_precision": 0.9948979591836735,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9974424552429667,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948979591836735,
+          "recall": 1.0,
+          "f1": 0.9974424552429667,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9986287281453549,
+          "f1": 0.9993138936535163,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "gradient_boosting",
+    "family": "boosting",
+    "params": {
+      "learning_rate": 0.05,
+      "max_iter": 300,
+      "max_leaf_nodes": 63,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.4932,
+    "validation": {
+      "accuracy": 0.9989180416553962,
+      "balanced_accuracy": 0.9993143640726774,
+      "macro_f1": 0.9983781744482415,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9993138936535163,
+      "standing_precision": 0.9948979591836735,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9974424552429667,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948979591836735,
+          "recall": 1.0,
+          "f1": 0.9974424552429667,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9986287281453549,
+          "f1": 0.9993138936535163,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "gradient_boosting",
+    "family": "boosting",
+    "params": {
+      "learning_rate": 0.1,
+      "max_iter": 150,
+      "max_leaf_nodes": 31,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.3566,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "gradient_boosting",
+    "family": "boosting",
+    "params": {
+      "learning_rate": 0.1,
+      "max_iter": 150,
+      "max_leaf_nodes": 63,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.3412,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "gradient_boosting",
+    "family": "boosting",
+    "params": {
+      "learning_rate": 0.1,
+      "max_iter": 300,
+      "max_leaf_nodes": 31,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.3551,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "gradient_boosting",
+    "family": "boosting",
+    "params": {
+      "learning_rate": 0.1,
+      "max_iter": 300,
+      "max_leaf_nodes": 63,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.3342,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "xgboost",
+    "family": "boosting",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "scale_pos_weight": 0.253001445722547
+    },
+    "fit_time_sec": 0.2998,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "xgboost",
+    "family": "boosting",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "scale_pos_weight": 0.253001445722547
+    },
+    "fit_time_sec": 0.2506,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "xgboost",
+    "family": "boosting",
+    "params": {
+      "n_estimators": 350,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "scale_pos_weight": 0.253001445722547
+    },
+    "fit_time_sec": 0.367,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "xgboost",
+    "family": "boosting",
+    "params": {
+      "n_estimators": 350,
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "scale_pos_weight": 0.253001445722547
+    },
+    "fit_time_sec": 0.3841,
+    "validation": {
+      "accuracy": 0.9986475520692454,
+      "balanced_accuracy": 0.9986733384316517,
+      "macro_f1": 0.9979717689104707,
+      "walking_precision": 0.9996568291008923,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9991425141485165,
+      "standing_precision": 0.9948914431673053,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9968010236724248,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948914431673053,
+          "recall": 0.9987179487179487,
+          "f1": 0.9968010236724248,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996568291008923,
+          "recall": 0.9986287281453549,
+          "f1": 0.9991425141485165,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "lightgbm",
+    "family": "boosting",
+    "params": {
+      "n_estimators": 200,
+      "num_leaves": 31,
+      "learning_rate": 0.05,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 0.9434,
+    "validation": {
+      "accuracy": 0.9989180416553962,
+      "balanced_accuracy": 0.9993143640726774,
+      "macro_f1": 0.9983781744482415,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9993138936535163,
+      "standing_precision": 0.9948979591836735,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9974424552429667,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948979591836735,
+          "recall": 1.0,
+          "f1": 0.9974424552429667,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9986287281453549,
+          "f1": 0.9993138936535163,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "lightgbm",
+    "family": "boosting",
+    "params": {
+      "n_estimators": 200,
+      "num_leaves": 63,
+      "learning_rate": 0.05,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 1.7869,
+    "validation": {
+      "accuracy": 0.9989180416553962,
+      "balanced_accuracy": 0.9993143640726774,
+      "macro_f1": 0.9983781744482415,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9986287281453549,
+      "walking_f1": 0.9993138936535163,
+      "standing_precision": 0.9948979591836735,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9974424552429667,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            4,
+            2913
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 4,
+        "tp": 2913
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9948979591836735,
+          "recall": 1.0,
+          "f1": 0.9974424552429667,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9986287281453549,
+          "f1": 0.9993138936535163,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "lightgbm",
+    "family": "boosting",
+    "params": {
+      "n_estimators": 350,
+      "num_leaves": 31,
+      "learning_rate": 0.05,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 1.4828,
+    "validation": {
+      "accuracy": 0.9989180416553962,
+      "balanced_accuracy": 0.9988447474134824,
+      "macro_f1": 0.9983766547407653,
+      "walking_precision": 0.9996569468267581,
+      "walking_recall": 0.9989715461090161,
+      "walking_f1": 0.9993141289437586,
+      "standing_precision": 0.9961636828644501,
+      "standing_recall": 0.9987179487179487,
+      "standing_f1": 0.9974391805377721,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            779,
+            1
+          ],
+          [
+            3,
+            2914
+          ]
+        ],
+        "tn": 779,
+        "fp": 1,
+        "fn": 3,
+        "tp": 2914
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9961636828644501,
+          "recall": 0.9987179487179487,
+          "f1": 0.9974391805377721,
+          "support": 780
+        },
+        "walking": {
+          "precision": 0.9996569468267581,
+          "recall": 0.9989715461090161,
+          "f1": 0.9993141289437586,
+          "support": 2917
+        }
+      }
+    }
+  },
+  {
+    "model": "lightgbm",
+    "family": "boosting",
+    "params": {
+      "n_estimators": 350,
+      "num_leaves": 63,
+      "learning_rate": 0.05,
+      "class_weight": "balanced"
+    },
+    "fit_time_sec": 2.576,
+    "validation": {
+      "accuracy": 0.9991885312415472,
+      "balanced_accuracy": 0.999485773054508,
+      "macro_f1": 0.9987830613462824,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9989715461090161,
+      "walking_f1": 0.9994855084891099,
+      "standing_precision": 0.9961685823754789,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9980806142034548,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            3,
+            2914
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 3,
+        "tp": 2914
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.9961685823754789,
+          "recall": 1.0,
+          "f1": 0.9980806142034548,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9989715461090161,
+          "f1": 0.9994855084891099,
+          "support": 2917
+        }
+      }
+    }
+  }
+]

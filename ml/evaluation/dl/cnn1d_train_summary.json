@@ -1,0 +1,62 @@
+{
+  "model": "cnn1d",
+  "device": "mps",
+  "parameters": 78466,
+  "epochs_requested": 30,
+  "epochs_completed": 11,
+  "best_epoch": 5,
+  "best_val_macro_f1": 0.9991883273703827,
+  "best_val_loss": 0.001512688853570463,
+  "best_val_metrics": {
+    "accuracy": 0.9994590208276981,
+    "balanced_accuracy": 0.9996571820363387,
+    "macro_f1": 0.9991883273703827,
+    "walking_precision": 1.0,
+    "walking_recall": 0.9993143640726774,
+    "walking_f1": 0.9996570644718793,
+    "standing_precision": 0.9974424552429667,
+    "standing_recall": 1.0,
+    "standing_f1": 0.998719590268886,
+    "confusion_matrix": {
+      "labels": [
+        "standing",
+        "walking"
+      ],
+      "matrix": [
+        [
+          780,
+          0
+        ],
+        [
+          2,
+          2915
+        ]
+      ],
+      "tn": 780,
+      "fp": 0,
+      "fn": 2,
+      "tp": 2915
+    },
+    "per_class": {
+      "standing": {
+        "precision": 0.9974424552429667,
+        "recall": 1.0,
+        "f1": 0.998719590268886,
+        "support": 780
+      },
+      "walking": {
+        "precision": 1.0,
+        "recall": 0.9993143640726774,
+        "f1": 0.9996570644718793,
+        "support": 2917
+      }
+    }
+  },
+  "stopped_early": true,
+  "resumed_from": null,
+  "best_checkpoint": "ml/models/dl/cnn1d_best.pt",
+  "best_state_dict": "ml/models/dl/cnn1d_best_state_dict.pt",
+  "last_checkpoint": "ml/models/dl/cnn1d_last.pt",
+  "history_json": "ml/evaluation/dl/cnn1d_history.json",
+  "history_csv": "ml/evaluation/dl/cnn1d_history.csv"
+}

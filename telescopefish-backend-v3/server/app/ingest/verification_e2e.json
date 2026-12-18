@@ -1,0 +1,108 @@
+{
+  "ok": true,
+  "note": "SYNTHETIC TEST DATA ONLY — NOT REAL DEVICE MEASUREMENTS",
+  "checks": {
+    "synthetic": true,
+    "url": "http://127.0.0.1:8199/api/v1",
+    "health": {
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "db": true
+      }
+    },
+    "worker_login": {
+      "ok": true,
+      "detail": null
+    },
+    "live_initial": {
+      "ok": true,
+      "detail": {
+        "hz": 25,
+        "window_s": 10,
+        "source": "slipper",
+        "received_at": null,
+        "L": null,
+        "R": null,
+        "deviation": null
+      }
+    },
+    "auth_wrong_key_401": {
+      "ok": true,
+      "detail": null
+    },
+    "auth_missing_key_401": {
+      "ok": true,
+      "detail": null
+    },
+    "left_stored": {
+      "ok": true,
+      "detail": {
+        "stored": true,
+        "seq": 1,
+        "duplicate": false,
+        "server_ms": 1797624441022
+      }
+    },
+    "duplicate_true": {
+      "ok": true,
+      "detail": {
+        "stored": true,
+        "seq": 1,
+        "duplicate": true,
+        "server_ms": 1797624441026
+      }
+    },
+    "partial_one_side": {
+      "ok": true,
+      "detail": {
+        "source": "slipper",
+        "L_len": 25,
+        "R": null,
+        "max_heel": 1500,
+        "deviation": null
+      }
+    },
+    "right_stored": {
+      "ok": true,
+      "detail": {
+        "stored": true,
+        "seq": 1,
+        "duplicate": false,
+        "server_ms": 1797624441039
+      }
+    },
+    "both_sides": {
+      "ok": true,
+      "detail": {
+        "L": true,
+        "R": true
+      }
+    },
+    "stale_both_null": {
+      "ok": true,
+      "detail": {
+        "L": null,
+        "R": null,
+        "received_at": "2026-12-19T05:07:21+09:00"
+      }
+    },
+    "recover_and_1s_refresh": {
+      "ok": true,
+      "detail": [
+        {
+          "step": 2,
+          "received_at": "2026-12-19T05:07:24+09:00",
+          "L_max": 3000,
+          "R_max": 3000
+        },
+        {
+          "step": 3,
+          "received_at": "2026-12-19T05:07:25+09:00",
+          "L_max": 3500,
+          "R_max": 3500
+        }
+      ]
+    }
+  }
+}

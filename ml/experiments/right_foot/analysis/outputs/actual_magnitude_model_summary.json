@@ -1,0 +1,128 @@
+{
+  "applied_to_main_results": false,
+  "note": "2채널 크기 모델은 좌표 회전에 불변이다. 아래 스케일·바이어스 후보는 민감도 탐색용이며 어떤 배율/보정도 최종 결과에 적용하지 않았다. 실측 정답 라벨이 없어 정확도/F1을 계산하지 않는다.",
+  "simul_gravity_ratio_actual_over_simul": 0.9707418243223278,
+  "accel_scale_to_simul_rest_equivalent": 1.0301400176077684,
+  "candidates": {
+    "mag_raw": {
+      "description": "원본 크기(accel_mag, gyro_mag)",
+      "input_variant": "raw",
+      "accel_scale": 1.0,
+      "predicted_windows": 62,
+      "hold_windows": 6,
+      "hold_rate": 0.08823529411764706,
+      "label_counts": {
+        "walking": 7,
+        "standing": 55,
+        "null": 6
+      },
+      "prob_walking_min": 0.00022243968851398677,
+      "prob_walking_median": 0.00791817158460617,
+      "prob_walking_max": 0.9943283200263977,
+      "argmax_counts_before_threshold": {
+        "walking": 9,
+        "standing": 59
+      }
+    },
+    "mag_gyro_bias_corrected": {
+      "description": "자이로 bias만 보정한 크기(accel_mag, |gyro-bias|)",
+      "input_variant": "bias_corrected",
+      "accel_scale": 1.0,
+      "predicted_windows": 64,
+      "hold_windows": 4,
+      "hold_rate": 0.058823529411764705,
+      "label_counts": {
+        "walking": 8,
+        "standing": 56,
+        "null": 4
+      },
+      "prob_walking_min": 0.00021921808365732431,
+      "prob_walking_median": 0.007465912960469723,
+      "prob_walking_max": 0.9940377473831177,
+      "argmax_counts_before_threshold": {
+        "walking": 9,
+        "standing": 59
+      }
+    },
+    "mag_accel_scale_simul_rest": {
+      "description": "가속도 크기 채널에 SIMUL 서기 수준으로 스케일 1.0301배(탐색용, 적용 안 함)",
+      "input_variant": "raw",
+      "accel_scale": 1.0301400176077684,
+      "predicted_windows": 62,
+      "hold_windows": 6,
+      "hold_rate": 0.08823529411764706,
+      "label_counts": {
+        "walking": 11,
+        "standing": 51,
+        "null": 6
+      },
+      "prob_walking_min": 0.0002291184209752828,
+      "prob_walking_median": 0.013080393895506859,
+      "prob_walking_max": 0.9969099164009094,
+      "argmax_counts_before_threshold": {
+        "walking": 13,
+        "standing": 55
+      }
+    },
+    "mag_bias_plus_accel_scale": {
+      "description": "bias 보정 + 가속도 크기 스케일(탐색용, 적용 안 함)",
+      "input_variant": "bias_corrected",
+      "accel_scale": 1.0301400176077684,
+      "predicted_windows": 64,
+      "hold_windows": 4,
+      "hold_rate": 0.058823529411764705,
+      "label_counts": {
+        "walking": 10,
+        "standing": 54,
+        "null": 4
+      },
+      "prob_walking_min": 0.00022505577362608165,
+      "prob_walking_median": 0.013677380979061127,
+      "prob_walking_max": 0.9967870712280273,
+      "argmax_counts_before_threshold": {
+        "walking": 13,
+        "standing": 55
+      }
+    },
+    "mag_accel_scale_0_9": {
+      "description": "가속도 크기 ×0.9 탐색용",
+      "input_variant": "raw",
+      "accel_scale": 0.9,
+      "predicted_windows": 65,
+      "hold_windows": 3,
+      "hold_rate": 0.04411764705882353,
+      "label_counts": {
+        "walking": 3,
+        "standing": 62,
+        "null": 3
+      },
+      "prob_walking_min": 0.00021150366228539497,
+      "prob_walking_median": 0.001836360665038228,
+      "prob_walking_max": 0.9635879993438721,
+      "argmax_counts_before_threshold": {
+        "walking": 4,
+        "standing": 64
+      }
+    },
+    "mag_accel_scale_1_1": {
+      "description": "가속도 크기 ×1.1 탐색용",
+      "input_variant": "raw",
+      "accel_scale": 1.1,
+      "predicted_windows": 57,
+      "hold_windows": 11,
+      "hold_rate": 0.16176470588235295,
+      "label_counts": {
+        "walking": 16,
+        "standing": 41,
+        "null": 11
+      },
+      "prob_walking_min": 0.0002562723821029067,
+      "prob_walking_median": 0.1024189442396164,
+      "prob_walking_max": 0.9989604949951172,
+      "argmax_counts_before_threshold": {
+        "walking": 24,
+        "standing": 44
+      }
+    }
+  }
+}

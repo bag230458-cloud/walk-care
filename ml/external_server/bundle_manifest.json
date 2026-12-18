@@ -1,0 +1,128 @@
+{
+  "bundle": "ml/external_server/farming_ml_bundle.tar.gz",
+  "bundle_size_bytes": 42734,
+  "excluded": [
+    ".env",
+    "data/*.db",
+    "static/",
+    "tests/",
+    "ml/data/raw/",
+    "ml/data/processed/",
+    "ml/models/",
+    ".venv/",
+    "CONTRACT.md",
+    "PROGRESS.md"
+  ],
+  "files": [
+    {
+      "path": "app/__init__.py",
+      "size_bytes": 69,
+      "sha256": "bd027b6a0dd108517d134b56ceb3cccc702cad12264c833226c6e46c85202d95"
+    },
+    {
+      "path": "app/imu_contract.py",
+      "size_bytes": 1903,
+      "sha256": "c99c4e0e74b853bf6117ed2e2f3978a3489349c79ae291bce8fd08fa015b4681"
+    },
+    {
+      "path": "app/imu_preprocess.py",
+      "size_bytes": 2749,
+      "sha256": "c1886915c11b227c0e97b9ef6e572b8ba049d7646b7711b101ef2cfaff0ed002"
+    },
+    {
+      "path": "app/imu_features.py",
+      "size_bytes": 9242,
+      "sha256": "bcd1ab6406749bf8963beae178ad7653370418732b7064d056e7df5cf4316090"
+    },
+    {
+      "path": "app/ml_model.py",
+      "size_bytes": 21227,
+      "sha256": "f6ec5d794bb25864c94027a9d67261ad7582d0ba67310e24b312d92aa2ed9fad"
+    },
+    {
+      "path": "ml/data/download_simul.sh",
+      "size_bytes": 697,
+      "sha256": "724e858adde8ed7f7dca1668997164645adb6cb2169abc6d92006089e0f523ee"
+    },
+    {
+      "path": "ml/preprocessing/prepare_dataset.py",
+      "size_bytes": 9166,
+      "sha256": "dc59dd9788445197902b224adebd587edb47910283ca3023af30e18e0db93e7d"
+    },
+    {
+      "path": "ml/preprocessing/prepare_dl_windows.py",
+      "size_bytes": 7775,
+      "sha256": "9f5b5d31d232ee966e4bbbda454dffdb781cc58447ea437f7dddb64e5a043fae"
+    },
+    {
+      "path": "ml/training/eda_simul.py",
+      "size_bytes": 21617,
+      "sha256": "b6217bc3abfca8ae0fc6bf3814a07c85336aae26b52a24d0fd7eeb65a222bd5f"
+    },
+    {
+      "path": "ml/training/metrics_utils.py",
+      "size_bytes": 2164,
+      "sha256": "67503c5c249894b17a4efdbd00a9e6844f1b61e0906f3752a95b7115e060d482"
+    },
+    {
+      "path": "ml/training/train_models.py",
+      "size_bytes": 33089,
+      "sha256": "4bf7d9ff7c9d6bfb2060d94ef807e96fa8be1a83faca7f22f556d65c8347b597"
+    },
+    {
+      "path": "ml/training/dl_models.py",
+      "size_bytes": 3507,
+      "sha256": "684008cdd29bea6c4b0f6f2c3ff639ffe850a34c8851ff6fdc57563377b846b6"
+    },
+    {
+      "path": "ml/training/train_dl.py",
+      "size_bytes": 12597,
+      "sha256": "d4288207ab565cc3f3ce28e64381f2dbd8e770db073a16b6b85b36b3ff145553"
+    },
+    {
+      "path": "ml/training/train_cnn1d.py",
+      "size_bytes": 311,
+      "sha256": "76607bef0b3d793bdacac3d2485d00e68d4dcbf93bb2cbced14bd695486350d8"
+    },
+    {
+      "path": "ml/training/train_cnn_lstm.py",
+      "size_bytes": 314,
+      "sha256": "fadeb2d1fd132c9286bb1e70124516b2dda7755fc5ae672df5a90df2e29a39e4"
+    },
+    {
+      "path": "ml/training/evaluate_dl.py",
+      "size_bytes": 11987,
+      "sha256": "e24d162cbd8257d5247689c9a2c1adc1e52374c57b7cdd1b8299c3ec878a633e"
+    },
+    {
+      "path": "ml/training/compare_models.py",
+      "size_bytes": 11025,
+      "sha256": "0f0cfcbff11628e5c785b35d13ffd1859fbdbc926b0d4a30a850e6e61eebdf9c"
+    },
+    {
+      "path": "ml/training/make_figures.py",
+      "size_bytes": 18998,
+      "sha256": "6529c52ce20e66345c87afd4657068d22b70d051357575aaed04c267d30ac0e6"
+    },
+    {
+      "path": "ml/inference/local_inference_test.py",
+      "size_bytes": 7482,
+      "sha256": "c967247801903ff9a7de78e14c1df05b576253bf74490de6b351db1f666b4bd5"
+    },
+    {
+      "path": "ml/external_server/requirements.txt",
+      "size_bytes": 191,
+      "sha256": "5825c8e3b8921a7b46183f2318285693ff05be87699db6c539656de1238e98fb"
+    },
+    {
+      "path": "ml/external_server/run_gpu.sh",
+      "size_bytes": 652,
+      "sha256": "6ddc34fb5eb91568fe1cf3e978f5b3ddb3c1cf94c7d7258c5ad23146885192d0"
+    },
+    {
+      "path": "ml/external_server/README.md",
+      "size_bytes": 2079,
+      "sha256": "87d5efa3a2177350da78c866646c5d08d258cf8be280ab34c4f7518ef4b86dc8"
+    }
+  ]
+}

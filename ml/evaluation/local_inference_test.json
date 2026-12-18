@@ -1,0 +1,104 @@
+{
+  "ml_imu_v1": {
+    "model_path": "ml/models/imu_walking_standing_v1.json",
+    "loader_status": "connected",
+    "contract_version": "imu-v1",
+    "tested_windows": 4725,
+    "raw_label_match_count": 4725,
+    "raw_label_match_all": true,
+    "default_threshold_hold_count": 6,
+    "default_threshold_hold_rate": 0.0012698412698412698,
+    "two_predictions_ms_per_window_total": 0.014016525499601529,
+    "gating_checks": [
+      {
+        "case": "wear_not_worn",
+        "used": false,
+        "label": null,
+        "prediction_status": "hold",
+        "hold_reason": "wear_not_confirmed"
+      },
+      {
+        "case": "wear_unconfirmed",
+        "used": false,
+        "label": null,
+        "prediction_status": "hold",
+        "hold_reason": "wear_not_confirmed"
+      },
+      {
+        "case": "measurement_stopped",
+        "used": false,
+        "label": null,
+        "prediction_status": "hold",
+        "hold_reason": "measurement_stopped"
+      },
+      {
+        "case": "connection_offline",
+        "used": false,
+        "label": null,
+        "prediction_status": "hold",
+        "hold_reason": "connection_not_connected"
+      },
+      {
+        "case": "both_feet_missing",
+        "used": false,
+        "label": null,
+        "prediction_status": "hold",
+        "hold_reason": "sensor_missing"
+      },
+      {
+        "case": "model_version_mismatch",
+        "used": false,
+        "label": null,
+        "prediction_status": "hold",
+        "hold_reason": "model_version_mismatch"
+      },
+      {
+        "case": "unit_mismatch",
+        "used": false,
+        "label": null,
+        "prediction_status": "hold",
+        "hold_reason": "unit_mismatch"
+      },
+      {
+        "case": "invalid_feature_window",
+        "used": false,
+        "label": null,
+        "prediction_status": "hold",
+        "hold_reason": "feature_contract_mismatch"
+      },
+      {
+        "case": "low_confidence_default_threshold",
+        "used": false,
+        "label": null,
+        "prediction_status": "hold",
+        "hold_reason": "low_confidence",
+        "probabilities": {
+          "standing": 0.5906,
+          "walking": 0.4094
+        }
+      }
+    ]
+  },
+  "dl_models": {
+    "cnn1d": {
+      "state_dict_path": "ml/models/dl/cnn1d_state_dict.pt",
+      "onnx_path": "ml/models/dl/cnn1d.onnx",
+      "tested_windows": 100,
+      "label_match_all": true,
+      "max_abs_logit_diff": 1.9073486328125e-06,
+      "torch_cpu_single_window_ms_mean": 0.22764590103179216,
+      "onnx_cpu_single_window_ms_mean": 0.10770657943794504,
+      "accuracy_vs_labels": 1.0
+    },
+    "cnn_lstm": {
+      "state_dict_path": "ml/models/dl/cnn_lstm_state_dict.pt",
+      "onnx_path": "ml/models/dl/cnn_lstm.onnx",
+      "tested_windows": 100,
+      "label_match_all": true,
+      "max_abs_logit_diff": 1.9073486328125e-06,
+      "torch_cpu_single_window_ms_mean": 0.4157345709973015,
+      "onnx_cpu_single_window_ms_mean": 0.08046948059927672,
+      "accuracy_vs_labels": 1.0
+    }
+  }
+}

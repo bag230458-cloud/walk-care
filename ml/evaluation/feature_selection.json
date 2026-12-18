@@ -1,0 +1,610 @@
+{
+  "method": "rank features by absolute standardized coefficient of train-fit logistic regression; evaluate top-k on validation only; choose highest validation macro F1 then balanced accuracy then smaller k",
+  "ranking": [
+    {
+      "feature": "gyro_mag_mean_left",
+      "abs_standardized_coef": 2.161450884502404,
+      "standardized_coef": 2.161450884502404
+    },
+    {
+      "feature": "acc_mag_variance_right",
+      "abs_standardized_coef": 2.0064564689172153,
+      "standardized_coef": -2.0064564689172153
+    },
+    {
+      "feature": "gyro_mag_mean_right",
+      "abs_standardized_coef": 1.6379689155418506,
+      "standardized_coef": 1.6379689155418506
+    },
+    {
+      "feature": "acc_mag_mean_left",
+      "abs_standardized_coef": 1.5486404739606163,
+      "standardized_coef": 1.5486404739606163
+    },
+    {
+      "feature": "acc_mag_variance_left",
+      "abs_standardized_coef": 1.3557717684578867,
+      "standardized_coef": -1.3557717684578867
+    },
+    {
+      "feature": "gyro_mag_rms_right",
+      "abs_standardized_coef": 1.195079468611584,
+      "standardized_coef": 1.195079468611584
+    },
+    {
+      "feature": "gyro_mag_rms_left",
+      "abs_standardized_coef": 1.1141367145414167,
+      "standardized_coef": 1.1141367145414167
+    },
+    {
+      "feature": "acc_mag_energy_right",
+      "abs_standardized_coef": 0.9596634546387302,
+      "standardized_coef": -0.9596634546387302
+    },
+    {
+      "feature": "lr_accel_mean_abs_diff",
+      "abs_standardized_coef": 0.9587342565794033,
+      "standardized_coef": 0.9587342565794033
+    },
+    {
+      "feature": "acc_mag_std_left",
+      "abs_standardized_coef": 0.9188045525256456,
+      "standardized_coef": 0.9188045525256456
+    },
+    {
+      "feature": "lr_gyro_mean_abs_diff",
+      "abs_standardized_coef": 0.9171461791248481,
+      "standardized_coef": 0.9171461791248481
+    },
+    {
+      "feature": "acc_mag_rms_left",
+      "abs_standardized_coef": 0.899373893122922,
+      "standardized_coef": 0.899373893122922
+    },
+    {
+      "feature": "acc_mag_min_right",
+      "abs_standardized_coef": 0.8935080875889883,
+      "standardized_coef": -0.8935080875889883
+    },
+    {
+      "feature": "lr_gyro_corr",
+      "abs_standardized_coef": 0.8825588247796514,
+      "standardized_coef": -0.8825588247796514
+    },
+    {
+      "feature": "gyro_mag_max_left",
+      "abs_standardized_coef": 0.8660044757446913,
+      "standardized_coef": -0.8660044757446913
+    },
+    {
+      "feature": "gyro_mag_std_right",
+      "abs_standardized_coef": 0.8189056241123788,
+      "standardized_coef": 0.8189056241123788
+    },
+    {
+      "feature": "gyro_mag_variance_left",
+      "abs_standardized_coef": 0.7716765049552597,
+      "standardized_coef": -0.7716765049552597
+    },
+    {
+      "feature": "acc_mag_std_right",
+      "abs_standardized_coef": 0.7470035832763999,
+      "standardized_coef": 0.7470035832763999
+    },
+    {
+      "feature": "gyro_mag_min_right",
+      "abs_standardized_coef": 0.7154797618886825,
+      "standardized_coef": 0.7154797618886825
+    },
+    {
+      "feature": "dominant_freq_left_hz",
+      "abs_standardized_coef": 0.6879570715846846,
+      "standardized_coef": -0.6879570715846846
+    },
+    {
+      "feature": "acc_mag_mean_right",
+      "abs_standardized_coef": 0.6641661479900646,
+      "standardized_coef": 0.6641661479900646
+    },
+    {
+      "feature": "jerk_mag_std_right",
+      "abs_standardized_coef": 0.6436659468261295,
+      "standardized_coef": -0.6436659468261295
+    },
+    {
+      "feature": "gyro_mag_energy_left",
+      "abs_standardized_coef": 0.5959901985772575,
+      "standardized_coef": 0.5959901985772575
+    },
+    {
+      "feature": "jerk_mag_mean_right",
+      "abs_standardized_coef": 0.552716363379082,
+      "standardized_coef": -0.552716363379082
+    },
+    {
+      "feature": "dominant_freq_right_hz",
+      "abs_standardized_coef": 0.5511763461149632,
+      "standardized_coef": -0.5511763461149632
+    },
+    {
+      "feature": "lr_accel_corr",
+      "abs_standardized_coef": 0.5145625145022157,
+      "standardized_coef": 0.5145625145022157
+    },
+    {
+      "feature": "rotation_change_std_right",
+      "abs_standardized_coef": 0.3513171943722888,
+      "standardized_coef": -0.3513171943722888
+    },
+    {
+      "feature": "rotation_change_std_left",
+      "abs_standardized_coef": 0.2992941497675663,
+      "standardized_coef": -0.2992941497675663
+    },
+    {
+      "feature": "acc_mag_max_right",
+      "abs_standardized_coef": 0.2991671838573064,
+      "standardized_coef": -0.2991671838573064
+    },
+    {
+      "feature": "acc_mag_rms_right",
+      "abs_standardized_coef": 0.2845008763768653,
+      "standardized_coef": 0.2845008763768653
+    },
+    {
+      "feature": "jerk_mag_std_left",
+      "abs_standardized_coef": 0.27573991583403884,
+      "standardized_coef": -0.27573991583403884
+    },
+    {
+      "feature": "peak_count_right",
+      "abs_standardized_coef": 0.26317287181570476,
+      "standardized_coef": 0.26317287181570476
+    },
+    {
+      "feature": "acc_mag_min_left",
+      "abs_standardized_coef": 0.25540686308863736,
+      "standardized_coef": -0.25540686308863736
+    },
+    {
+      "feature": "jerk_mag_mean_left",
+      "abs_standardized_coef": 0.2182389056600168,
+      "standardized_coef": -0.2182389056600168
+    },
+    {
+      "feature": "gyro_mag_variance_right",
+      "abs_standardized_coef": 0.19055243487667092,
+      "standardized_coef": -0.19055243487667092
+    },
+    {
+      "feature": "autocorr_max_left_gyro",
+      "abs_standardized_coef": 0.18896844394277465,
+      "standardized_coef": 0.18896844394277465
+    },
+    {
+      "feature": "autocorr_lag_right_sec",
+      "abs_standardized_coef": 0.18553311628210212,
+      "standardized_coef": 0.18553311628210212
+    },
+    {
+      "feature": "peak_rate_total_hz",
+      "abs_standardized_coef": 0.14441754651647803,
+      "standardized_coef": 0.14441754651647803
+    },
+    {
+      "feature": "gyro_mag_max_right",
+      "abs_standardized_coef": 0.13784608841487134,
+      "standardized_coef": -0.13784608841487134
+    },
+    {
+      "feature": "gyro_mag_energy_right",
+      "abs_standardized_coef": 0.11679421490340963,
+      "standardized_coef": -0.11679421490340963
+    },
+    {
+      "feature": "acc_mag_max_left",
+      "abs_standardized_coef": 0.092280781946035,
+      "standardized_coef": 0.092280781946035
+    },
+    {
+      "feature": "acc_mag_energy_left",
+      "abs_standardized_coef": 0.08578319924891063,
+      "standardized_coef": 0.08578319924891063
+    },
+    {
+      "feature": "gyro_mag_min_left",
+      "abs_standardized_coef": 0.08566361244600909,
+      "standardized_coef": -0.08566361244600909
+    },
+    {
+      "feature": "autocorr_max_right_gyro",
+      "abs_standardized_coef": 0.08520317825557519,
+      "standardized_coef": -0.08520317825557519
+    },
+    {
+      "feature": "autocorr_lag_left_sec",
+      "abs_standardized_coef": 0.08509295832633104,
+      "standardized_coef": 0.08509295832633104
+    },
+    {
+      "feature": "rotation_change_mean_left",
+      "abs_standardized_coef": 0.07549733122626535,
+      "standardized_coef": -0.07549733122626535
+    },
+    {
+      "feature": "rotation_change_mean_right",
+      "abs_standardized_coef": 0.0572259128935908,
+      "standardized_coef": 0.0572259128935908
+    },
+    {
+      "feature": "gyro_mag_std_left",
+      "abs_standardized_coef": 0.03268062843068118,
+      "standardized_coef": -0.03268062843068118
+    },
+    {
+      "feature": "peak_count_left",
+      "abs_standardized_coef": 0.006044725488437039,
+      "standardized_coef": 0.006044725488437039
+    }
+  ],
+  "k_scores": [
+    {
+      "k": 8,
+      "features": [
+        "gyro_mag_mean_left",
+        "acc_mag_variance_right",
+        "gyro_mag_mean_right",
+        "acc_mag_mean_left",
+        "acc_mag_variance_left",
+        "gyro_mag_rms_right",
+        "gyro_mag_rms_left",
+        "acc_mag_energy_right"
+      ],
+      "validation_macro_f1": 0.9979717689104707,
+      "validation_balanced_accuracy": 0.9986733384316517,
+      "validation_accuracy": 0.9986475520692454,
+      "fit_time_sec": 0.006
+    },
+    {
+      "k": 12,
+      "features": [
+        "gyro_mag_mean_left",
+        "acc_mag_variance_right",
+        "gyro_mag_mean_right",
+        "acc_mag_mean_left",
+        "acc_mag_variance_left",
+        "gyro_mag_rms_right",
+        "gyro_mag_rms_left",
+        "acc_mag_energy_right",
+        "lr_accel_mean_abs_diff",
+        "acc_mag_std_left",
+        "lr_gyro_mean_abs_diff",
+        "acc_mag_rms_left"
+      ],
+      "validation_macro_f1": 0.9979717689104707,
+      "validation_balanced_accuracy": 0.9986733384316517,
+      "validation_accuracy": 0.9986475520692454,
+      "fit_time_sec": 0.0072
+    },
+    {
+      "k": 16,
+      "features": [
+        "gyro_mag_mean_left",
+        "acc_mag_variance_right",
+        "gyro_mag_mean_right",
+        "acc_mag_mean_left",
+        "acc_mag_variance_left",
+        "gyro_mag_rms_right",
+        "gyro_mag_rms_left",
+        "acc_mag_energy_right",
+        "lr_accel_mean_abs_diff",
+        "acc_mag_std_left",
+        "lr_gyro_mean_abs_diff",
+        "acc_mag_rms_left",
+        "acc_mag_min_right",
+        "lr_gyro_corr",
+        "gyro_mag_max_left",
+        "gyro_mag_std_right"
+      ],
+      "validation_macro_f1": 0.9987830613462824,
+      "validation_balanced_accuracy": 0.999485773054508,
+      "validation_accuracy": 0.9991885312415472,
+      "fit_time_sec": 0.0062
+    },
+    {
+      "k": 20,
+      "features": [
+        "gyro_mag_mean_left",
+        "acc_mag_variance_right",
+        "gyro_mag_mean_right",
+        "acc_mag_mean_left",
+        "acc_mag_variance_left",
+        "gyro_mag_rms_right",
+        "gyro_mag_rms_left",
+        "acc_mag_energy_right",
+        "lr_accel_mean_abs_diff",
+        "acc_mag_std_left",
+        "lr_gyro_mean_abs_diff",
+        "acc_mag_rms_left",
+        "acc_mag_min_right",
+        "lr_gyro_corr",
+        "gyro_mag_max_left",
+        "gyro_mag_std_right",
+        "gyro_mag_variance_left",
+        "acc_mag_std_right",
+        "gyro_mag_min_right",
+        "dominant_freq_left_hz"
+      ],
+      "validation_macro_f1": 0.9983781744482415,
+      "validation_balanced_accuracy": 0.9993143640726774,
+      "validation_accuracy": 0.9989180416553962,
+      "fit_time_sec": 0.0067
+    },
+    {
+      "k": 24,
+      "features": [
+        "gyro_mag_mean_left",
+        "acc_mag_variance_right",
+        "gyro_mag_mean_right",
+        "acc_mag_mean_left",
+        "acc_mag_variance_left",
+        "gyro_mag_rms_right",
+        "gyro_mag_rms_left",
+        "acc_mag_energy_right",
+        "lr_accel_mean_abs_diff",
+        "acc_mag_std_left",
+        "lr_gyro_mean_abs_diff",
+        "acc_mag_rms_left",
+        "acc_mag_min_right",
+        "lr_gyro_corr",
+        "gyro_mag_max_left",
+        "gyro_mag_std_right",
+        "gyro_mag_variance_left",
+        "acc_mag_std_right",
+        "gyro_mag_min_right",
+        "dominant_freq_left_hz",
+        "acc_mag_mean_right",
+        "jerk_mag_std_right",
+        "gyro_mag_energy_left",
+        "jerk_mag_mean_right"
+      ],
+      "validation_macro_f1": 0.9983766547407653,
+      "validation_balanced_accuracy": 0.9988447474134824,
+      "validation_accuracy": 0.9989180416553962,
+      "fit_time_sec": 0.0069
+    },
+    {
+      "k": 30,
+      "features": [
+        "gyro_mag_mean_left",
+        "acc_mag_variance_right",
+        "gyro_mag_mean_right",
+        "acc_mag_mean_left",
+        "acc_mag_variance_left",
+        "gyro_mag_rms_right",
+        "gyro_mag_rms_left",
+        "acc_mag_energy_right",
+        "lr_accel_mean_abs_diff",
+        "acc_mag_std_left",
+        "lr_gyro_mean_abs_diff",
+        "acc_mag_rms_left",
+        "acc_mag_min_right",
+        "lr_gyro_corr",
+        "gyro_mag_max_left",
+        "gyro_mag_std_right",
+        "gyro_mag_variance_left",
+        "acc_mag_std_right",
+        "gyro_mag_min_right",
+        "dominant_freq_left_hz",
+        "acc_mag_mean_right",
+        "jerk_mag_std_right",
+        "gyro_mag_energy_left",
+        "jerk_mag_mean_right",
+        "dominant_freq_right_hz",
+        "lr_accel_corr",
+        "rotation_change_std_right",
+        "rotation_change_std_left",
+        "acc_mag_max_right",
+        "acc_mag_rms_right"
+      ],
+      "validation_macro_f1": 0.9983766547407653,
+      "validation_balanced_accuracy": 0.9988447474134824,
+      "validation_accuracy": 0.9989180416553962,
+      "fit_time_sec": 0.008
+    },
+    {
+      "k": 36,
+      "features": [
+        "gyro_mag_mean_left",
+        "acc_mag_variance_right",
+        "gyro_mag_mean_right",
+        "acc_mag_mean_left",
+        "acc_mag_variance_left",
+        "gyro_mag_rms_right",
+        "gyro_mag_rms_left",
+        "acc_mag_energy_right",
+        "lr_accel_mean_abs_diff",
+        "acc_mag_std_left",
+        "lr_gyro_mean_abs_diff",
+        "acc_mag_rms_left",
+        "acc_mag_min_right",
+        "lr_gyro_corr",
+        "gyro_mag_max_left",
+        "gyro_mag_std_right",
+        "gyro_mag_variance_left",
+        "acc_mag_std_right",
+        "gyro_mag_min_right",
+        "dominant_freq_left_hz",
+        "acc_mag_mean_right",
+        "jerk_mag_std_right",
+        "gyro_mag_energy_left",
+        "jerk_mag_mean_right",
+        "dominant_freq_right_hz",
+        "lr_accel_corr",
+        "rotation_change_std_right",
+        "rotation_change_std_left",
+        "acc_mag_max_right",
+        "acc_mag_rms_right",
+        "jerk_mag_std_left",
+        "peak_count_right",
+        "acc_mag_min_left",
+        "jerk_mag_mean_left",
+        "gyro_mag_variance_right",
+        "autocorr_max_left_gyro"
+      ],
+      "validation_macro_f1": 0.9995939733208512,
+      "validation_balanced_accuracy": 0.9998285910181693,
+      "validation_accuracy": 0.999729510413849,
+      "fit_time_sec": 0.011
+    },
+    {
+      "k": 42,
+      "features": [
+        "gyro_mag_mean_left",
+        "acc_mag_variance_right",
+        "gyro_mag_mean_right",
+        "acc_mag_mean_left",
+        "acc_mag_variance_left",
+        "gyro_mag_rms_right",
+        "gyro_mag_rms_left",
+        "acc_mag_energy_right",
+        "lr_accel_mean_abs_diff",
+        "acc_mag_std_left",
+        "lr_gyro_mean_abs_diff",
+        "acc_mag_rms_left",
+        "acc_mag_min_right",
+        "lr_gyro_corr",
+        "gyro_mag_max_left",
+        "gyro_mag_std_right",
+        "gyro_mag_variance_left",
+        "acc_mag_std_right",
+        "gyro_mag_min_right",
+        "dominant_freq_left_hz",
+        "acc_mag_mean_right",
+        "jerk_mag_std_right",
+        "gyro_mag_energy_left",
+        "jerk_mag_mean_right",
+        "dominant_freq_right_hz",
+        "lr_accel_corr",
+        "rotation_change_std_right",
+        "rotation_change_std_left",
+        "acc_mag_max_right",
+        "acc_mag_rms_right",
+        "jerk_mag_std_left",
+        "peak_count_right",
+        "acc_mag_min_left",
+        "jerk_mag_mean_left",
+        "gyro_mag_variance_right",
+        "autocorr_max_left_gyro",
+        "autocorr_lag_right_sec",
+        "peak_rate_total_hz",
+        "gyro_mag_max_right",
+        "gyro_mag_energy_right",
+        "acc_mag_max_left",
+        "acc_mag_energy_left"
+      ],
+      "validation_macro_f1": 0.9995939733208512,
+      "validation_balanced_accuracy": 0.9998285910181693,
+      "validation_accuracy": 0.999729510413849,
+      "fit_time_sec": 0.0096
+    },
+    {
+      "k": 49,
+      "features": [
+        "gyro_mag_mean_left",
+        "acc_mag_variance_right",
+        "gyro_mag_mean_right",
+        "acc_mag_mean_left",
+        "acc_mag_variance_left",
+        "gyro_mag_rms_right",
+        "gyro_mag_rms_left",
+        "acc_mag_energy_right",
+        "lr_accel_mean_abs_diff",
+        "acc_mag_std_left",
+        "lr_gyro_mean_abs_diff",
+        "acc_mag_rms_left",
+        "acc_mag_min_right",
+        "lr_gyro_corr",
+        "gyro_mag_max_left",
+        "gyro_mag_std_right",
+        "gyro_mag_variance_left",
+        "acc_mag_std_right",
+        "gyro_mag_min_right",
+        "dominant_freq_left_hz",
+        "acc_mag_mean_right",
+        "jerk_mag_std_right",
+        "gyro_mag_energy_left",
+        "jerk_mag_mean_right",
+        "dominant_freq_right_hz",
+        "lr_accel_corr",
+        "rotation_change_std_right",
+        "rotation_change_std_left",
+        "acc_mag_max_right",
+        "acc_mag_rms_right",
+        "jerk_mag_std_left",
+        "peak_count_right",
+        "acc_mag_min_left",
+        "jerk_mag_mean_left",
+        "gyro_mag_variance_right",
+        "autocorr_max_left_gyro",
+        "autocorr_lag_right_sec",
+        "peak_rate_total_hz",
+        "gyro_mag_max_right",
+        "gyro_mag_energy_right",
+        "acc_mag_max_left",
+        "acc_mag_energy_left",
+        "gyro_mag_min_left",
+        "autocorr_max_right_gyro",
+        "autocorr_lag_left_sec",
+        "rotation_change_mean_left",
+        "rotation_change_mean_right",
+        "gyro_mag_std_left",
+        "peak_count_left"
+      ],
+      "validation_macro_f1": 0.9995939733208512,
+      "validation_balanced_accuracy": 0.9998285910181693,
+      "validation_accuracy": 0.999729510413849,
+      "fit_time_sec": 0.0116
+    }
+  ],
+  "selected_k": 36,
+  "selected_features": [
+    "gyro_mag_mean_left",
+    "acc_mag_variance_right",
+    "gyro_mag_mean_right",
+    "acc_mag_mean_left",
+    "acc_mag_variance_left",
+    "gyro_mag_rms_right",
+    "gyro_mag_rms_left",
+    "acc_mag_energy_right",
+    "lr_accel_mean_abs_diff",
+    "acc_mag_std_left",
+    "lr_gyro_mean_abs_diff",
+    "acc_mag_rms_left",
+    "acc_mag_min_right",
+    "lr_gyro_corr",
+    "gyro_mag_max_left",
+    "gyro_mag_std_right",
+    "gyro_mag_variance_left",
+    "acc_mag_std_right",
+    "gyro_mag_min_right",
+    "dominant_freq_left_hz",
+    "acc_mag_mean_right",
+    "jerk_mag_std_right",
+    "gyro_mag_energy_left",
+    "jerk_mag_mean_right",
+    "dominant_freq_right_hz",
+    "lr_accel_corr",
+    "rotation_change_std_right",
+    "rotation_change_std_left",
+    "acc_mag_max_right",
+    "acc_mag_rms_right",
+    "jerk_mag_std_left",
+    "peak_count_right",
+    "acc_mag_min_left",
+    "jerk_mag_mean_left",
+    "gyro_mag_variance_right",
+    "autocorr_max_left_gyro"
+  ],
+  "selected_feature_count": 36
+}

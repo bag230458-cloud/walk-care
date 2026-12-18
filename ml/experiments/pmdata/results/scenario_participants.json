@@ -1,0 +1,130 @@
+[
+  {
+    "participant_id": "p01",
+    "eligible": true,
+    "start_date": "2019-11-29",
+    "end_date": "2019-12-06",
+    "prior_valid_days": 28,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p02",
+    "eligible": true,
+    "start_date": "2019-12-05",
+    "end_date": "2019-12-12",
+    "prior_valid_days": 28,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p03",
+    "eligible": true,
+    "start_date": "2020-02-15",
+    "end_date": "2020-02-22",
+    "prior_valid_days": 54,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p04",
+    "eligible": true,
+    "start_date": "2019-12-04",
+    "end_date": "2019-12-11",
+    "prior_valid_days": 28,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p05",
+    "eligible": true,
+    "start_date": "2019-12-02",
+    "end_date": "2019-12-09",
+    "prior_valid_days": 28,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p06",
+    "eligible": true,
+    "start_date": "2019-11-30",
+    "end_date": "2019-12-07",
+    "prior_valid_days": 28,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p07",
+    "eligible": true,
+    "start_date": "2019-12-05",
+    "end_date": "2019-12-12",
+    "prior_valid_days": 28,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p08",
+    "eligible": true,
+    "start_date": "2019-12-17",
+    "end_date": "2019-12-24",
+    "prior_valid_days": 32,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p09",
+    "eligible": true,
+    "start_date": "2019-12-05",
+    "end_date": "2019-12-12",
+    "prior_valid_days": 28,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p10",
+    "eligible": true,
+    "start_date": "2019-12-07",
+    "end_date": "2019-12-14",
+    "prior_valid_days": 28,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p11",
+    "eligible": true,
+    "start_date": "2019-12-13",
+    "end_date": "2019-12-20",
+    "prior_valid_days": 28,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p12",
+    "eligible": true,
+    "start_date": "2019-12-01",
+    "end_date": "2019-12-08",
+    "prior_valid_days": 28,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p13",
+    "eligible": true,
+    "start_date": "2020-01-02",
+    "end_date": "2020-01-09",
+    "prior_valid_days": 36,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p14",
+    "eligible": true,
+    "start_date": "2019-12-20",
+    "end_date": "2019-12-27",
+    "prior_valid_days": 28,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p15",
+    "eligible": true,
+    "start_date": "2019-12-07",
+    "end_date": "2019-12-14",
+    "prior_valid_days": 28,
+    "baseline_days_config": 28
+  },
+  {
+    "participant_id": "p16",
+    "eligible": true,
+    "start_date": "2019-12-08",
+    "end_date": "2019-12-15",
+    "prior_valid_days": 31,
+    "baseline_days_config": 28
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "version": "demo-1",
+  "thresholds": { "recent_days": 7, "mad_z": 3.5, "min_change_pct": 20, "unstable_metrics": 2, "still_min": 180, "still_change_pct": 50 },
+  "facts": [
+    { "key": "ltc_grade", "question": "장기요양등급이 있나요?", "why": "있으면 재가급여, 없으면 노인맞춤돌봄서비스로 갈립니다" },
+    { "key": "lives_alone", "question": "혼자 사시나요?", "why": "응급안전안심서비스를 먼저 볼지 정합니다" },
+    { "key": "low_income", "question": "기초연금이나 기초생활수급을 받으시나요?", "why": "노인맞춤돌봄서비스의 소득 기준입니다" }
+  ],
+  "types": {
+    "mobility": {
+      "activity_down": true, "unstable": true,
+      "label": "걸음이 줄고 걸음새도 평소와 달라졌습니다", "direction": "집으로 찾아가는 지원",
+      "services": ["WLF00001093", "WLF00003191", "WLF00003248", "WLF00000103", "WLF00002518"],
+      "facilities": ["재가노인복지시설", "사회복지관"],
+      "questions": ["걷다가 넘어지거나 어디 아프신 적이 있나요?", "요즘 식사와 장보기는 어떻게 하고 계세요?"]
+    },
+    "outing": {
+      "activity_down": true, "unstable": false,
+      "label": "걸음새는 그대로인데 걸음이 줄었습니다", "direction": "밖에서 사람을 만나는 지원",
+      "services": ["WLF00003191", "WLF00001155", "WLF00006237", "WLF00005567"],
+      "facilities": ["노인복지관", "사회복지관", "노인일자리지원기관", "노인교실"],
+      "questions": ["자주 가시던 곳에 안 나가게 된 까닭이 있나요?", "요즘 누구와 자주 이야기하세요?"]
+    },
+    "unstable": {
+      "activity_down": false, "unstable": true,
+      "label": "걸음 수는 그대로인데 걸음새가 평소와 달라졌습니다", "direction": "건강 확인과 넘어짐 예방",
+      "services": ["WLF00003191", "WLF00000103"],
+      "facilities": ["노인복지관", "사회복지관"],
+      "questions": ["신발이나 슬리퍼가 바뀌었나요?", "걸을 때 불편한 곳이 있나요?"]
+    },
+    "steady": {
+      "activity_down": false, "unstable": false,
+      "label": "평소와 큰 차이가 없습니다", "direction": "새 제안 없이 지켜보기",
+      "services": [], "facilities": [],
+      "questions": ["점수가 오른 다른 까닭이 있는지 여쭤보세요"]
+    }
+  },
+  "safety_services": ["WLF00001093"],
+  "services": {
+    "WLF00003191": { "why": "안부 확인, 가사, 외출 동행을 함께 지원", "requires": { "ltc_grade": "no", "low_income": "yes" }, "basis": "장기요양등급이 있으면 함께 이용할 수 없음" },
+    "WLF00001093": { "why": "움직임이 없거나 응급할 때 알려 주는 장비를 집에 설치", "requires": { "lives_alone": "yes" }, "basis": "혼자 사는 어르신이 기본 대상. 노인 2인 가구는 별도 기준" },
+    "WLF00003248": { "why": "방문요양과 주야간보호로 일상생활을 도움", "requires": { "ltc_grade": "yes" }, "basis": "장기요양등급이 있어야 이용" },
+    "WLF00000103": { "why": "보행보조차, 안전손잡이 같은 용구를 지원", "requires": { "ltc_grade": "yes" }, "basis": "장기요양등급이 있어야 이용" },
+    "WLF00002518": { "why": "낮 동안 머물며 돌봄과 재활을 받는 중구 시설", "requires": { "ltc_grade": "yes" }, "basis": "장기요양 1~5등급 또는 인지지원등급" },
+    "WLF00001155": { "why": "다시 밖으로 나갈 일과 만남을 만듦", "requires": { "low_income": "yes" }, "basis": "사업 유형마다 조건이 다름" },
+    "WLF00006237": { "why": "집배원이 정기적으로 찾아가 안부를 확인", "requires": { "lives_alone": "yes" }, "basis": "사회적 고립가구 대상. 중구 시행 여부 확인 필요" },
+    "WLF00005567": { "why": "기분이 가라앉아 외출이 준 경우의 상담", "requires": { "worker_judgement": "yes" }, "basis": "보행만으로는 알 수 없어 상담 뒤에 판단" }
+  },
+  "facility_requires": { "재가노인복지시설": { "ltc_grade": "yes" } },
+  "facility_groups": {
+    "010301": "노인복지관", "010303": "노인교실", "060101": "사회복지관", "010401": "재가노인복지시설", "010701": "노인일자리지원기관"
+  }
+}

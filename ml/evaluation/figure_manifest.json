@@ -1,0 +1,10 @@
+{
+  "06_model_comparison.png": "ML+DL 모델별 테스트 성능 비교",
+  "06b_final_confusion_matrix.png": "최종 선택 모델 혼동행렬",
+  "07_feature_importance.png": "최종 모델 permutation importance 상위 20개",
+  "08_time_series_true_vs_pred.png": "테스트 참여자 31 파일의 실제/예측 라벨 및 걷기 확률",
+  "09_participant_performance.png": "테스트 참여자별 Macro F1 (최종 ML vs CNN-LSTM)",
+  "10_feature_correlation_heatmap.png": "학습 데이터 주요 특징 상관관계 히트맵",
+  "11_dl_training_curves.png": "1D-CNN·CNN-LSTM epoch별 loss/accuracy/Macro F1",
+  "12_misclassified_signals.png": "최종 ML 모델 오분류 윈도우 원본 가속도·각속도 신호"
+}

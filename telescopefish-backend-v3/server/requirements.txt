@@ -1,0 +1,7 @@
+fastapi==0.168.3
+uvicorn==0.35.0
+psycopg[binary]==3.2.12
+numpy==2.5.5
+httpx==0.29.0
+pywebpush==2.5.0
+pytest==8.4.2

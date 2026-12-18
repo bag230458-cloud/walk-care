@@ -1,0 +1,100 @@
+{
+  "model_file": "ml/models/xgb_imu_v1.json",
+  "model_version": "simul-imu-xgb-v1.0.0",
+  "model_type": "xgboost",
+  "contract_version": "imu-features-v1",
+  "feature_names": [
+    "acc_mag_mean_left",
+    "acc_mag_std_left",
+    "acc_mag_min_left",
+    "acc_mag_max_left",
+    "acc_mag_rms_left",
+    "acc_mag_variance_left",
+    "acc_mag_energy_left",
+    "jerk_mag_mean_left",
+    "jerk_mag_std_left",
+    "acc_mag_mean_right",
+    "acc_mag_std_right",
+    "acc_mag_min_right",
+    "acc_mag_max_right",
+    "acc_mag_rms_right",
+    "acc_mag_variance_right",
+    "acc_mag_energy_right",
+    "jerk_mag_mean_right",
+    "jerk_mag_std_right",
+    "gyro_mag_mean_left",
+    "gyro_mag_std_left",
+    "gyro_mag_min_left",
+    "gyro_mag_max_left",
+    "gyro_mag_rms_left",
+    "gyro_mag_variance_left",
+    "gyro_mag_energy_left",
+    "rotation_change_mean_left",
+    "rotation_change_std_left",
+    "gyro_mag_mean_right",
+    "gyro_mag_std_right",
+    "gyro_mag_min_right",
+    "gyro_mag_max_right",
+    "gyro_mag_rms_right",
+    "gyro_mag_variance_right",
+    "gyro_mag_energy_right",
+    "rotation_change_mean_right",
+    "rotation_change_std_right",
+    "lr_accel_mean_abs_diff",
+    "lr_gyro_mean_abs_diff",
+    "lr_accel_corr",
+    "lr_gyro_corr",
+    "peak_count_left",
+    "peak_count_right",
+    "peak_rate_total_hz",
+    "autocorr_max_left_gyro",
+    "autocorr_max_right_gyro",
+    "autocorr_lag_left_sec",
+    "autocorr_lag_right_sec",
+    "dominant_freq_left_hz",
+    "dominant_freq_right_hz"
+  ],
+  "feature_count": 49,
+  "classes": [
+    "standing",
+    "walking"
+  ],
+  "classes_ko": {
+    "standing": "서 있기",
+    "walking": "걷기"
+  },
+  "input": {
+    "sample_rate_hz": 50,
+    "window_samples": 100,
+    "window_seconds": 2.0,
+    "accel_unit": "m/s^2",
+    "gyro_unit": "rad/s",
+    "accel_includes_gravity": true
+  },
+  "confidence_threshold": 0.7,
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "scale_pos_weight": 0.253001445722547
+  },
+  "training": {
+    "split": "2D train participants only (22명, seed 42)",
+    "source": "SIMUL CC-BY-SA-4.0 commit ee7eb4e89bf33a17cafb4268207b802773427493",
+    "reproduction": ".venv/bin/python ml/training/export_xgb_imu_v1.py"
+  },
+  "validation_reference": {
+    "macro_f1": 0.9979717689104707,
+    "accuracy": 0.9986475520692454,
+    "balanced_accuracy": 0.9986733384316517
+  },
+  "test_reference_2d": {
+    "macro_f1": 0.9993873381665113,
+    "accuracy": 0.9995767195767196,
+    "balanced_accuracy": 0.9990476190476191
+  },
+  "reload_verification": {
+    "max_abs_probability_diff": 0.0,
+    "label_match_all": true
+  }
+}

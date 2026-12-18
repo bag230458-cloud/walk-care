@@ -1,0 +1,299 @@
+{
+  "lr": {
+    "overall": {
+      "windows": 4859,
+      "classified": 4817,
+      "hold_count": 42,
+      "hold_rate": 0.008643753858818687,
+      "accuracy": 0.9779946024496574,
+      "balanced_accuracy": 0.9679265765678735,
+      "macro_f1": 0.9690942533210534,
+      "errors": 106,
+      "false_positives": 57,
+      "false_negatives": 49
+    },
+    "stable": {
+      "windows": 4600,
+      "classified": 4595,
+      "hold_count": 5,
+      "hold_rate": 0.0010869565217391304,
+      "accuracy": 0.9995647442872688,
+      "balanced_accuracy": 0.9990128331688055,
+      "macro_f1": 0.9993663809888373,
+      "errors": 2,
+      "false_positives": 2,
+      "false_negatives": 0
+    },
+    "transition": {
+      "windows": 259,
+      "classified": 222,
+      "hold_count": 37,
+      "hold_rate": 0.14285714285714285,
+      "accuracy": 0.5315315315315315,
+      "balanced_accuracy": 0.529947175944738,
+      "macro_f1": 0.5296610169491525,
+      "errors": 104,
+      "false_positives": 55,
+      "false_negatives": 49
+    },
+    "short_walk_stop": {
+      "runs": 21,
+      "windows": 77,
+      "classified": 70,
+      "hold_count": 7,
+      "hold_rate": 0.09090909090909091,
+      "accuracy": 0.6714285714285714,
+      "balanced_accuracy": 0.6520979020979021,
+      "macro_f1": 0.6508349598785512,
+      "errors": 23,
+      "false_positives": 11,
+      "false_negatives": 12
+    },
+    "transitions": {
+      "walk_start_transitions": {
+        "count": 67,
+        "detected": 65,
+        "missed": 2,
+        "delay_mean_sec": 1.4846153846153847,
+        "delay_median_sec": 1.480000000000004,
+        "delay_max_sec": 2.719999999999999,
+        "delay_min_sec": 0.4600000000000364
+      },
+      "walk_stop_transitions": {
+        "count": 67,
+        "detected": 65,
+        "missed": 2,
+        "delay_mean_sec": 1.6566153846153904,
+        "delay_median_sec": 1.6000000000000085,
+        "delay_max_sec": 2.9599999999999795,
+        "delay_min_sec": 0.7800000000000011
+      }
+    },
+    "cpu_inference_ms_per_window_mean": 0.026226924782353226,
+    "cpu_inference_ms_per_window_p95": 0.03070800448767841
+  },
+  "xgb": {
+    "overall": {
+      "windows": 4859,
+      "classified": 4839,
+      "hold_count": 20,
+      "hold_rate": 0.004116073266104137,
+      "accuracy": 0.9756147964455466,
+      "balanced_accuracy": 0.9662478496458029,
+      "macro_f1": 0.9659611164047053,
+      "errors": 118,
+      "false_positives": 58,
+      "false_negatives": 60
+    },
+    "stable": {
+      "windows": 4600,
+      "classified": 4597,
+      "hold_count": 3,
+      "hold_rate": 0.0006521739130434783,
+      "accuracy": 0.9991298673047639,
+      "balanced_accuracy": 0.9980295566502463,
+      "macro_f1": 0.9987338153116627,
+      "errors": 4,
+      "false_positives": 4,
+      "false_negatives": 0
+    },
+    "transition": {
+      "windows": 259,
+      "classified": 242,
+      "hold_count": 17,
+      "hold_rate": 0.06563706563706563,
+      "accuracy": 0.5289256198347108,
+      "balanced_accuracy": 0.5289969188634029,
+      "macro_f1": 0.528635866593767,
+      "errors": 114,
+      "false_positives": 54,
+      "false_negatives": 60
+    },
+    "short_walk_stop": {
+      "runs": 21,
+      "windows": 77,
+      "classified": 72,
+      "hold_count": 5,
+      "hold_rate": 0.06493506493506493,
+      "accuracy": 0.6388888888888888,
+      "balanced_accuracy": 0.6337792642140468,
+      "macro_f1": 0.6246992782678429,
+      "errors": 26,
+      "false_positives": 10,
+      "false_negatives": 16
+    },
+    "transitions": {
+      "walk_start_transitions": {
+        "count": 67,
+        "detected": 64,
+        "missed": 3,
+        "delay_mean_sec": 1.455625,
+        "delay_median_sec": 1.4599999999999795,
+        "delay_max_sec": 2.719999999999999,
+        "delay_min_sec": 0.4600000000000364
+      },
+      "walk_stop_transitions": {
+        "count": 67,
+        "detected": 65,
+        "missed": 2,
+        "delay_mean_sec": 1.6104615384615442,
+        "delay_median_sec": 1.5799999999999983,
+        "delay_max_sec": 7.359999999999985,
+        "delay_min_sec": 0.29999999999998295
+      }
+    },
+    "cpu_inference_ms_per_window_mean": 0.7940001518819305,
+    "cpu_inference_ms_per_window_p95": 3.2426042016595527
+  },
+  "cnn1d": {
+    "overall": {
+      "windows": 4859,
+      "classified": 4832,
+      "hold_count": 27,
+      "hold_rate": 0.005556698909240584,
+      "accuracy": 0.9762003311258278,
+      "balanced_accuracy": 0.9669451576043564,
+      "macro_f1": 0.9668016534411172,
+      "errors": 115,
+      "false_positives": 57,
+      "false_negatives": 58
+    },
+    "stable": {
+      "windows": 4600,
+      "classified": 4599,
+      "hold_count": 1,
+      "hold_rate": 0.0002173913043478261,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "errors": 0,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "transition": {
+      "windows": 259,
+      "classified": 233,
+      "hold_count": 26,
+      "hold_rate": 0.10038610038610038,
+      "accuracy": 0.5064377682403434,
+      "balanced_accuracy": 0.5063025210084033,
+      "macro_f1": 0.5062922631879572,
+      "errors": 115,
+      "false_positives": 57,
+      "false_negatives": 58
+    },
+    "short_walk_stop": {
+      "runs": 21,
+      "windows": 77,
+      "classified": 72,
+      "hold_count": 5,
+      "hold_rate": 0.06493506493506493,
+      "accuracy": 0.6388888888888888,
+      "balanced_accuracy": 0.6266233766233766,
+      "macro_f1": 0.6246992782678429,
+      "errors": 26,
+      "false_positives": 12,
+      "false_negatives": 14
+    },
+    "transitions": {
+      "walk_start_transitions": {
+        "count": 67,
+        "detected": 64,
+        "missed": 3,
+        "delay_mean_sec": 1.549375,
+        "delay_median_sec": 1.6000000000000156,
+        "delay_max_sec": 2.719999999999999,
+        "delay_min_sec": 0.4600000000000364
+      },
+      "walk_stop_transitions": {
+        "count": 67,
+        "detected": 65,
+        "missed": 2,
+        "delay_mean_sec": 1.5796923076923135,
+        "delay_median_sec": 1.5799999999999983,
+        "delay_max_sec": 2.7000000000000455,
+        "delay_min_sec": 0.47999999999998977
+      }
+    },
+    "cpu_inference_ms_per_window_mean": 0.1532224452319124,
+    "cpu_inference_ms_per_window_p95": 0.2724335790844633
+  },
+  "cnn_lstm": {
+    "overall": {
+      "windows": 4859,
+      "classified": 4841,
+      "hold_count": 18,
+      "hold_rate": 0.003704465939493723,
+      "accuracy": 0.9801693864903945,
+      "balanced_accuracy": 0.9712117710097783,
+      "macro_f1": 0.972361740907735,
+      "errors": 96,
+      "false_positives": 52,
+      "false_negatives": 44
+    },
+    "stable": {
+      "windows": 4600,
+      "classified": 4598,
+      "hold_count": 2,
+      "hold_rate": 0.0004347826086956522,
+      "accuracy": 0.9997825141365811,
+      "balanced_accuracy": 0.9995073891625617,
+      "macro_f1": 0.9996838089917488,
+      "errors": 1,
+      "false_positives": 1,
+      "false_negatives": 0
+    },
+    "transition": {
+      "windows": 259,
+      "classified": 243,
+      "hold_count": 16,
+      "hold_rate": 0.06177606177606178,
+      "accuracy": 0.6090534979423868,
+      "balanced_accuracy": 0.609349593495935,
+      "macro_f1": 0.6089475378178307,
+      "errors": 95,
+      "false_positives": 51,
+      "false_negatives": 44
+    },
+    "short_walk_stop": {
+      "runs": 21,
+      "windows": 77,
+      "classified": 72,
+      "hold_count": 5,
+      "hold_rate": 0.06493506493506493,
+      "accuracy": 0.7222222222222222,
+      "balanced_accuracy": 0.7077922077922079,
+      "macro_f1": 0.7077922077922079,
+      "errors": 20,
+      "false_positives": 10,
+      "false_negatives": 10
+    },
+    "transitions": {
+      "walk_start_transitions": {
+        "count": 67,
+        "detected": 66,
+        "missed": 1,
+        "delay_mean_sec": 1.336969696969697,
+        "delay_median_sec": 1.3500000000000019,
+        "delay_max_sec": 2.719999999999999,
+        "delay_min_sec": 0.4600000000000364
+      },
+      "walk_stop_transitions": {
+        "count": 67,
+        "detected": 64,
+        "missed": 3,
+        "delay_mean_sec": 1.3325000000000058,
+        "delay_median_sec": 1.3100000000000307,
+        "delay_max_sec": 2.5400000000000063,
+        "delay_min_sec": 0.47999999999998977
+      }
+    },
+    "cpu_inference_ms_per_window_mean": 0.13949787200116698,
+    "cpu_inference_ms_per_window_p95": 0.20044138655066432
+  },
+  "feature_extraction_ms_per_window_mean": 0.5810482317962621,
+  "feature_extraction_ms_per_window_p95": 1.0447122098412351,
+  "method": "동일 테스트 참여자 14개 원본 파일을 causal 50Hz 스트림으로 재생하고 같은 2초 윈도우에서 LR·XGBoost·1D-CNN ONNX·CNN-LSTM ONNX를 추론. 임계값 0.70은 검증/계약 기준 고정, 테스트로 튜닝하지 않음.",
+  "threshold": 0.7,
+  "windows": 4859
+}

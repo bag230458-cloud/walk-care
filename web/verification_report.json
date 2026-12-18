@@ -1,0 +1,470 @@
+{
+  "generated_at": "2026-12-18T18:20:41+00:00",
+  "web_dir": "web/",
+  "server": "web/serve.py (app.server STATIC_DIR=web + API 직렬화 래퍼)",
+  "database": "임시 SQLite DB (발표 DB 아님)",
+  "base_url": "http://127.0.0.1:52652",
+  "browser": "Playwright Chromium (로컬 설치 실행 파일)",
+  "viewports": {
+    "social_worker": "1360x950",
+    "elder_guardian": "390x844"
+  },
+  "fall_timer_env": {
+    "elder_timeout_sec": 8,
+    "guardian_timeout_sec": 8,
+    "basis": "검증용 임시 단축, 실제 운영 기준 아님"
+  },
+  "total": 79,
+  "passed": 79,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "01 랜딩 타이틀",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 랜딩 시연 계정 8개",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 랜딩 가상·비진단 고지",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 복지사 대시보드 참여자 3명",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 초기 통계(총3·안부1·보호자대기2·기기1·긴급0)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 A/B 동일 걸음·다른 기준선 설명",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 점수 대신 근거 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 대시보드 검색 B → 1명",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 긴급 필터 결과 없음",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 감소 큰 순 정렬 → B 먼저",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 실시간 빈 상태 구분",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 실시간 빈 상태에서 모델·압력 미표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 재생 상태 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 재생 출처·공개 재생 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 CNN-LSTM 활성 및 4모델 비교",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 모델 합의·규칙 비교",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 IMU 가속도·각속도 실제 그래프",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 공개 재생 압력·걸음 미측정 구분",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 발바닥 전체 분포 미생성 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 어르신 B 실시간 상태 라벨 반영",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 어르신 B 오늘 걸음·기준선·비교",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 어르신 B 큰 글씨",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 어르신 초안이 1초 polling 중 보존",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 보호자 B 실시간 상태 동기화",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 보호자 B 요약·확인 요청·응답 버튼",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 보호자 상담 원문 비노출",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "01 재생 일시정지·재개·종료 제어",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 A 초기 일별 상태 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 SW 낙상 시연 트리거·본인 확인 대기",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 SW 긴급 도움 통계 증가",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 SW 남은 응답 시간 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 어르신 A 낙상 시연 큰 버튼",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 어르신 A 도움 요청 → 복지사 인계",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 SW 인계 상태·사유 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 SW 접수 후 완료 버튼",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 SW 완료 후 긴급 배너 제거·통계 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 낙상 시연은 활동 상담 건과 분리",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 B/C 상담 건 유지",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 본인 미응답 → 보호자 확인 대기 타이머",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 보호자 낙상 메시지 초안 보존",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 보호자 A 낙상 확인 버튼 3개",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 보호자 확인 요청 → 복지사 인계",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "02 보호자 경로 완료·다음 시연 준비",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 보호자 B 초기 응답 대기",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 상담 건은 응답 마감 시간 없음(가짜 카운트다운 없음)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 보호자 B 입력 초안 polling 중 보존",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 보호자 응답 저장·재전송 방지",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 SW 대시보드 보호자 응답 도착 반영",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 상세 요약·판정·그래프",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 개인 상세 기준선 그래프·서술",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 활동·보행 분석(Z·CUSUM·시간대·보행·관측품질)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 보호자 응답 확인 전 상담 저장 잠금",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 복지사 확인 후 상담 저장 가능",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 복지 조회 실패 인라인 안내",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 상담 초안이 polling 중 보존",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 복지 조회 실패에도 상담 저장 성공",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 상담 저장 후 재연락 등록 가능",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 복지 가상 자료 고지·3단계 조회",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 복지 카드 자격·신청·문의·기관 확인 항목",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 복지 조회와 상담 저장 독립",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 복지 근거 선택 전 연결 잠금",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 복지 카드 선택 시 연결 활성",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 복지 근거 2건 연결·가상 근거 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 복지 근거 가상 고지",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 재연락 예정 등록 가능",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 재연락 예정일(2026.12.22) 저장·표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 상담 이력·진행 이력 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 재로그인 후 상담 내용 복원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 재로그인 후 근거·재연락 복원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "03 보호자 화면에 상담 원문·내부 근거 비노출",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "04 보호자 계정 복지사 대시보드 접근 차단",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "04 미배정 복지사 대시보드 빈 목록",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "04 미배정 참여자 상세 403 차단",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "04 서버 중단 시 연결 끊김 안내·기존 기록 유지",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "04 서버 재시작 후 polling 자동 복구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "04 복구 후 데이터 유지",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "04 세션 만료 감지·로그인 화면 전환",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "05 브라우저 페이지 예외 없음",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "05 예상 밖 콘솔 오류 없음",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "screenshots": [
+    "web/screenshots/01_landing.png",
+    "web/screenshots/02_sw_dashboard.png",
+    "web/screenshots/03_live_empty.png",
+    "web/screenshots/04_live_replay.png",
+    "web/screenshots/05_elder_realtime_mobile.png",
+    "web/screenshots/06_guardian_realtime_mobile.png",
+    "web/screenshots/07_sw_fall_triggered.png",
+    "web/screenshots/08_elder_fall_prompt_mobile.png",
+    "web/screenshots/09_elder_fall_helped_mobile.png",
+    "web/screenshots/10_sw_fall_handoff.png",
+    "web/screenshots/11_guardian_fall_prompt_mobile.png",
+    "web/screenshots/12_guardian_case_request_mobile.png",
+    "web/screenshots/13_guardian_responded_mobile.png",
+    "web/screenshots/14_sw_dashboard_after_guardian.png",
+    "web/screenshots/15_sw_participant_overview.png",
+    "web/screenshots/16_sw_analysis.png",
+    "web/screenshots/17_sw_consult_before_confirm.png",
+    "web/screenshots/18_sw_welfare_attached.png",
+    "web/screenshots/19_sw_consult_recontact.png",
+    "web/screenshots/20_sw_relogin_restore.png",
+    "web/screenshots/21_sw_other_forbidden.png",
+    "web/screenshots/22_sw_disconnected.png",
+    "web/screenshots/23_session_expired.png"
+  ],
+  "console_errors_observed": [
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+  ],
+  "page_errors_observed": [],
+  "server_log": "/var/folders/cs/dn11w6ys0gd5r6vnbrj666d80000gn/T/walkcare_web_verify_af728yo3/server.log",
+  "temp_db": "/var/folders/cs/dn11w6ys0gd5r6vnbrj666d80000gn/T/walkcare_web_verify_af728yo3/verify.db",
+  "note": "검증용 임시 DB/서버에서만 실행했으며 발표 DB와 기존 static/ 프론트는 사용·수정하지 않았다."
+}

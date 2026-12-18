@@ -1,0 +1,645 @@
+{
+  "model": "ml/models/imu_walking_standing_v1.json",
+  "note": "확률은 JSON 로더의 4자리 반올림 확률 기준. 임계값 비교는 검증 데이터에서만 수행하고 테스트는 보고용. 기존 2D 모델/임계값은 수정하지 않음.",
+  "validation_calibration": {
+    "n": 3697,
+    "brier_score": 0.0004507340357046254,
+    "log_loss": 0.001619655952319759,
+    "ece_positive_prob_10bin": 0.0008574790370569565,
+    "mce_positive_prob_10bin": 0.4777499999999999,
+    "ece_confidence_10bin": 0.0009818501487692166,
+    "reliability_positive_bins": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "count": 780,
+        "mean_pred_prob": 0.0006141025641025641,
+        "fraction_positive": 0.001282051282051282,
+        "gap": 0.000667948717948718,
+        "mean_confidence": 0.9993858974358976,
+        "empirical_accuracy": 0.9987179487179487,
+        "confidence_gap": 0.0006679487179488408
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "count": 0,
+        "mean_pred_prob": null,
+        "fraction_positive": null,
+        "gap": null,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "confidence_gap": null
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.30000000000000004,
+        "count": 0,
+        "mean_pred_prob": null,
+        "fraction_positive": null,
+        "gap": null,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "confidence_gap": null
+      },
+      {
+        "bin_low": 0.30000000000000004,
+        "bin_high": 0.4,
+        "count": 0,
+        "mean_pred_prob": null,
+        "fraction_positive": null,
+        "gap": null,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "confidence_gap": null
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "count": 1,
+        "mean_pred_prob": 0.4744,
+        "fraction_positive": 0.0,
+        "gap": 0.4744,
+        "mean_confidence": 0.5256000000000001,
+        "empirical_accuracy": 1.0,
+        "confidence_gap": 0.47439999999999993
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6000000000000001,
+        "count": 2,
+        "mean_pred_prob": 0.5222500000000001,
+        "fraction_positive": 1.0,
+        "gap": 0.4777499999999999,
+        "mean_confidence": 0.5222500000000001,
+        "empirical_accuracy": 1.0,
+        "confidence_gap": 0.4777499999999999
+      },
+      {
+        "bin_low": 0.6000000000000001,
+        "bin_high": 0.7000000000000001,
+        "count": 1,
+        "mean_pred_prob": 0.633,
+        "fraction_positive": 1.0,
+        "gap": 0.367,
+        "mean_confidence": 0.633,
+        "empirical_accuracy": 1.0,
+        "confidence_gap": 0.367
+      },
+      {
+        "bin_low": 0.7000000000000001,
+        "bin_high": 0.8,
+        "count": 0,
+        "mean_pred_prob": null,
+        "fraction_positive": null,
+        "gap": null,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "confidence_gap": null
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "count": 1,
+        "mean_pred_prob": 0.8967,
+        "fraction_positive": 1.0,
+        "gap": 0.10329999999999995,
+        "mean_confidence": 0.8967,
+        "empirical_accuracy": 1.0,
+        "confidence_gap": 0.10329999999999995
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "count": 2912,
+        "mean_pred_prob": 0.999742822802198,
+        "fraction_positive": 1.0,
+        "gap": 0.00025717719780204984,
+        "mean_confidence": 0.999742822802198,
+        "empirical_accuracy": 1.0,
+        "confidence_gap": 0.00025717719780204984
+      }
+    ],
+    "confidence_bins": [
+      {
+        "conf_low": 0.5,
+        "conf_high": 0.55,
+        "count": 3,
+        "mean_confidence": 0.5233666666666666,
+        "empirical_accuracy": 1.0,
+        "gap": 0.47663333333333335
+      },
+      {
+        "conf_low": 0.55,
+        "conf_high": 0.6,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "gap": null
+      },
+      {
+        "conf_low": 0.6,
+        "conf_high": 0.65,
+        "count": 1,
+        "mean_confidence": 0.633,
+        "empirical_accuracy": 1.0,
+        "gap": 0.367
+      },
+      {
+        "conf_low": 0.65,
+        "conf_high": 0.7,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "gap": null
+      },
+      {
+        "conf_low": 0.7,
+        "conf_high": 0.75,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "gap": null
+      },
+      {
+        "conf_low": 0.75,
+        "conf_high": 0.8,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "gap": null
+      },
+      {
+        "conf_low": 0.8,
+        "conf_high": 0.8500000000000001,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "gap": null
+      },
+      {
+        "conf_low": 0.8500000000000001,
+        "conf_high": 0.9,
+        "count": 1,
+        "mean_confidence": 0.8967,
+        "empirical_accuracy": 1.0,
+        "gap": 0.10329999999999995
+      },
+      {
+        "conf_low": 0.9,
+        "conf_high": 0.95,
+        "count": 3,
+        "mean_confidence": 0.9169666666666667,
+        "empirical_accuracy": 0.6666666666666666,
+        "gap": 0.2503000000000001
+      },
+      {
+        "conf_low": 0.95,
+        "conf_high": 1.0,
+        "count": 3689,
+        "mean_confidence": 0.9997346706424506,
+        "empirical_accuracy": 1.0,
+        "gap": 0.00026532935754941533
+      }
+    ]
+  },
+  "test_calibration": {
+    "n": 4725,
+    "brier_score": 0.000984142524867725,
+    "log_loss": 0.004049277979751525,
+    "ece_positive_prob_10bin": 0.0015235343915344106,
+    "mce_positive_prob_10bin": 0.5485,
+    "ece_confidence_10bin": 0.0014704550264549685,
+    "reliability_positive_bins": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.1,
+        "count": 1033,
+        "mean_pred_prob": 0.0016732817037754116,
+        "fraction_positive": 0.0,
+        "gap": 0.0016732817037754116,
+        "mean_confidence": 0.9983267182962247,
+        "empirical_accuracy": 1.0,
+        "confidence_gap": 0.0016732817037753422
+      },
+      {
+        "bin_low": 0.1,
+        "bin_high": 0.2,
+        "count": 6,
+        "mean_pred_prob": 0.13643333333333332,
+        "fraction_positive": 0.0,
+        "gap": 0.13643333333333332,
+        "mean_confidence": 0.8635666666666665,
+        "empirical_accuracy": 1.0,
+        "confidence_gap": 0.13643333333333352
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.30000000000000004,
+        "count": 1,
+        "mean_pred_prob": 0.2415,
+        "fraction_positive": 0.0,
+        "gap": 0.2415,
+        "mean_confidence": 0.7585,
+        "empirical_accuracy": 1.0,
+        "confidence_gap": 0.24150000000000005
+      },
+      {
+        "bin_low": 0.30000000000000004,
+        "bin_high": 0.4,
+        "count": 1,
+        "mean_pred_prob": 0.3123,
+        "fraction_positive": 0.0,
+        "gap": 0.3123,
+        "mean_confidence": 0.6877,
+        "empirical_accuracy": 1.0,
+        "confidence_gap": 0.3123
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.5,
+        "count": 4,
+        "mean_pred_prob": 0.42057500000000003,
+        "fraction_positive": 0.0,
+        "gap": 0.42057500000000003,
+        "mean_confidence": 0.579425,
+        "empirical_accuracy": 1.0,
+        "confidence_gap": 0.42057500000000003
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.6000000000000001,
+        "count": 1,
+        "mean_pred_prob": 0.5485,
+        "fraction_positive": 0.0,
+        "gap": 0.5485,
+        "mean_confidence": 0.5485,
+        "empirical_accuracy": 0.0,
+        "confidence_gap": 0.5485
+      },
+      {
+        "bin_low": 0.6000000000000001,
+        "bin_high": 0.7000000000000001,
+        "count": 0,
+        "mean_pred_prob": null,
+        "fraction_positive": null,
+        "gap": null,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "confidence_gap": null
+      },
+      {
+        "bin_low": 0.7000000000000001,
+        "bin_high": 0.8,
+        "count": 1,
+        "mean_pred_prob": 0.7751,
+        "fraction_positive": 1.0,
+        "gap": 0.2249,
+        "mean_confidence": 0.7751,
+        "empirical_accuracy": 1.0,
+        "confidence_gap": 0.2249
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.9,
+        "count": 3,
+        "mean_pred_prob": 0.8440666666666666,
+        "fraction_positive": 0.3333333333333333,
+        "gap": 0.5107333333333333,
+        "mean_confidence": 0.8440666666666666,
+        "empirical_accuracy": 0.3333333333333333,
+        "confidence_gap": 0.5107333333333333
+      },
+      {
+        "bin_low": 0.9,
+        "bin_high": 1.0,
+        "count": 3675,
+        "mean_pred_prob": 0.99948568707483,
+        "fraction_positive": 0.9994557823129252,
+        "gap": 2.9904761904786525e-05,
+        "mean_confidence": 0.99948568707483,
+        "empirical_accuracy": 0.9994557823129252,
+        "confidence_gap": 2.9904761904786525e-05
+      }
+    ],
+    "confidence_bins": [
+      {
+        "conf_low": 0.5,
+        "conf_high": 0.55,
+        "count": 1,
+        "mean_confidence": 0.5485,
+        "empirical_accuracy": 0.0,
+        "gap": 0.5485
+      },
+      {
+        "conf_low": 0.55,
+        "conf_high": 0.6,
+        "count": 4,
+        "mean_confidence": 0.579425,
+        "empirical_accuracy": 1.0,
+        "gap": 0.42057500000000003
+      },
+      {
+        "conf_low": 0.6,
+        "conf_high": 0.65,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "gap": null
+      },
+      {
+        "conf_low": 0.65,
+        "conf_high": 0.7,
+        "count": 1,
+        "mean_confidence": 0.6877,
+        "empirical_accuracy": 1.0,
+        "gap": 0.3123
+      },
+      {
+        "conf_low": 0.7,
+        "conf_high": 0.75,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "gap": null
+      },
+      {
+        "conf_low": 0.75,
+        "conf_high": 0.8,
+        "count": 2,
+        "mean_confidence": 0.7667999999999999,
+        "empirical_accuracy": 1.0,
+        "gap": 0.23320000000000007
+      },
+      {
+        "conf_low": 0.8,
+        "conf_high": 0.8500000000000001,
+        "count": 3,
+        "mean_confidence": 0.8192333333333334,
+        "empirical_accuracy": 0.3333333333333333,
+        "gap": 0.48590000000000005
+      },
+      {
+        "conf_low": 0.8500000000000001,
+        "conf_high": 0.9,
+        "count": 6,
+        "mean_confidence": 0.8759833333333332,
+        "empirical_accuracy": 1.0,
+        "gap": 0.12401666666666677
+      },
+      {
+        "conf_low": 0.9,
+        "conf_high": 0.95,
+        "count": 13,
+        "mean_confidence": 0.9276153846153844,
+        "empirical_accuracy": 0.9230769230769231,
+        "gap": 0.004538461538461269
+      },
+      {
+        "conf_low": 0.95,
+        "conf_high": 1.0,
+        "count": 4695,
+        "mean_confidence": 0.9994296911608094,
+        "empirical_accuracy": 0.999787007454739,
+        "gap": 0.0003573162939296548
+      }
+    ]
+  },
+  "validation_threshold_sweep": [
+    {
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "classified": 3697,
+      "hold_rate": 0.0,
+      "accuracy_covered": 0.999729510413849,
+      "macro_f1_covered": 0.9995939733208512,
+      "balanced_accuracy_covered": 0.9998285910181693,
+      "error_rate_covered": 0.000270489586150946
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9991885312415472,
+      "classified": 3694,
+      "hold_rate": 0.000811468758452838,
+      "accuracy_covered": 0.9997292907417433,
+      "macro_f1_covered": 0.9995935035842441,
+      "balanced_accuracy_covered": 0.9998284734133791,
+      "error_rate_covered": 0.0002707092582566739
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9991885312415472,
+      "classified": 3694,
+      "hold_rate": 0.000811468758452838,
+      "accuracy_covered": 0.9997292907417433,
+      "macro_f1_covered": 0.9995935035842441,
+      "balanced_accuracy_covered": 0.9998284734133791,
+      "error_rate_covered": 0.0002707092582566739
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.9989180416553962,
+      "classified": 3693,
+      "hold_rate": 0.001081958344603784,
+      "accuracy_covered": 0.9997292174383969,
+      "macro_f1_covered": 0.9995934741426769,
+      "balanced_accuracy_covered": 0.9998284145504461,
+      "error_rate_covered": 0.0002707825616030668
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.9989180416553962,
+      "classified": 3693,
+      "hold_rate": 0.001081958344603784,
+      "accuracy_covered": 0.9997292174383969,
+      "macro_f1_covered": 0.9995934741426769,
+      "balanced_accuracy_covered": 0.9998284145504461,
+      "error_rate_covered": 0.0002707825616030668
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.9989180416553962,
+      "classified": 3693,
+      "hold_rate": 0.001081958344603784,
+      "accuracy_covered": 0.9997292174383969,
+      "macro_f1_covered": 0.9995934741426769,
+      "balanced_accuracy_covered": 0.9998284145504461,
+      "error_rate_covered": 0.0002707825616030668
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.9989180416553962,
+      "classified": 3693,
+      "hold_rate": 0.001081958344603784,
+      "accuracy_covered": 0.9997292174383969,
+      "macro_f1_covered": 0.9995934741426769,
+      "balanced_accuracy_covered": 0.9998284145504461,
+      "error_rate_covered": 0.0002707825616030668
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.9989180416553962,
+      "classified": 3693,
+      "hold_rate": 0.001081958344603784,
+      "accuracy_covered": 0.9997292174383969,
+      "macro_f1_covered": 0.9995934741426769,
+      "balanced_accuracy_covered": 0.9998284145504461,
+      "error_rate_covered": 0.0002707825616030668
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.9986475520692454,
+      "classified": 3692,
+      "hold_rate": 0.0013524479307546189,
+      "accuracy_covered": 0.9997291440953413,
+      "macro_f1_covered": 0.9995934446808921,
+      "balanced_accuracy_covered": 0.9998283556470993,
+      "error_rate_covered": 0.0002708559046586956
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.9978360833107925,
+      "classified": 3689,
+      "hold_rate": 0.002163916689207457,
+      "accuracy_covered": 1.0,
+      "macro_f1_covered": 1.0,
+      "balanced_accuracy_covered": 1.0,
+      "error_rate_covered": 0.0
+    }
+  ],
+  "test_threshold_sweep": [
+    {
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "classified": 4725,
+      "hold_rate": 0.0,
+      "accuracy_covered": 0.9989417989417989,
+      "macro_f1_covered": 0.9984667777509171,
+      "balanced_accuracy_covered": 0.9976190476190476,
+      "error_rate_covered": 0.0010582010582010914
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9997883597883598,
+      "classified": 4724,
+      "hold_rate": 0.0002116402116402183,
+      "accuracy_covered": 0.9991532599491956,
+      "macro_f1_covered": 0.9987729293247294,
+      "balanced_accuracy_covered": 0.9980934223069591,
+      "error_rate_covered": 0.0008467400508044287
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9989417989417989,
+      "classified": 4720,
+      "hold_rate": 0.0010582010582010914,
+      "accuracy_covered": 0.9991525423728813,
+      "macro_f1_covered": 0.9987692663915073,
+      "balanced_accuracy_covered": 0.9980861244019139,
+      "error_rate_covered": 0.0008474576271186862
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.9989417989417989,
+      "classified": 4720,
+      "hold_rate": 0.0010582010582010914,
+      "accuracy_covered": 0.9991525423728813,
+      "macro_f1_covered": 0.9987692663915073,
+      "balanced_accuracy_covered": 0.9980861244019139,
+      "error_rate_covered": 0.0008474576271186862
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.9987301587301587,
+      "classified": 4719,
+      "hold_rate": 0.0012698412698413097,
+      "accuracy_covered": 0.9991523627887264,
+      "macro_f1_covered": 0.9987683462640881,
+      "balanced_accuracy_covered": 0.9980842911877394,
+      "error_rate_covered": 0.0008476372112735664
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.9987301587301587,
+      "classified": 4719,
+      "hold_rate": 0.0012698412698413097,
+      "accuracy_covered": 0.9991523627887264,
+      "macro_f1_covered": 0.9987683462640881,
+      "balanced_accuracy_covered": 0.9980842911877394,
+      "error_rate_covered": 0.0008476372112735664
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.9983068783068783,
+      "classified": 4717,
+      "hold_rate": 0.0016931216931217463,
+      "accuracy_covered": 0.9991520033919864,
+      "macro_f1_covered": 0.9987673503860752,
+      "balanced_accuracy_covered": 0.9980824544582934,
+      "error_rate_covered": 0.0008479966080136014
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.9976719576719577,
+      "classified": 4714,
+      "hold_rate": 0.00232804232804229,
+      "accuracy_covered": 0.9995757318625371,
+      "macro_f1_covered": 0.9993827136244295,
+      "balanced_accuracy_covered": 0.9990384615384615,
+      "error_rate_covered": 0.00042426813746287984
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.9964021164021164,
+      "classified": 4708,
+      "hold_rate": 0.0035978835978836,
+      "accuracy_covered": 0.9995751911639762,
+      "macro_f1_covered": 0.999380349552346,
+      "balanced_accuracy_covered": 0.9990338164251208,
+      "error_rate_covered": 0.0004248088360238045
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.9936507936507937,
+      "classified": 4695,
+      "hold_rate": 0.006349206349206327,
+      "accuracy_covered": 0.999787007454739,
+      "macro_f1_covered": 0.9996885246717319,
+      "balanced_accuracy_covered": 0.9995136186770428,
+      "error_rate_covered": 0.00021299254526097045
+    }
+  ],
+  "current_threshold_0_70": {
+    "validation": {
+      "threshold": 0.7,
+      "coverage": 0.9989180416553962,
+      "classified": 3693,
+      "hold_rate": 0.001081958344603784,
+      "accuracy_covered": 0.9997292174383969,
+      "macro_f1_covered": 0.9995934741426769,
+      "balanced_accuracy_covered": 0.9998284145504461,
+      "error_rate_covered": 0.0002707825616030668
+    },
+    "test": {
+      "threshold": 0.7,
+      "coverage": 0.9987301587301587,
+      "classified": 4719,
+      "hold_rate": 0.0012698412698413097,
+      "accuracy_covered": 0.9991523627887264,
+      "macro_f1_covered": 0.9987683462640881,
+      "balanced_accuracy_covered": 0.9980842911877394,
+      "error_rate_covered": 0.0008476372112735664
+    }
+  },
+  "best_validation_threshold": {
+    "threshold": 0.95,
+    "coverage": 0.9978360833107925,
+    "classified": 3689,
+    "hold_rate": 0.002163916689207457,
+    "accuracy_covered": 1.0,
+    "macro_f1_covered": 1.0,
+    "balanced_accuracy_covered": 1.0,
+    "error_rate_covered": 0.0
+  },
+  "recommendation": "현재 0.70은 검증/테스트 모두 보류율이 낮고 정확도가 유지되는지 확인 후 유지 또는 조정 권고"
+}

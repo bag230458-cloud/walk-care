@@ -1,0 +1,139 @@
+{
+  "config_version": "field-eval-freeze-v1",
+  "created_on": "2026-12-19",
+  "freeze_note": "최종 평가 전에 고정한 모델·정규화·전처리·임계값. 이 파일과 artifacts 해시가 바뀌면 CLI가 평가를 거절한다.",
+  "frozen_before_final_evaluation": true,
+  "threshold": 0.7,
+  "confidence_rule": "hold if max(prob_standing, prob_walking) < 0.70; otherwise argmax (walking if prob_walking >= prob_standing). A probability equal to 0.70 is classified, not held.",
+  "classes": [
+    "standing",
+    "walking"
+  ],
+  "models": {
+    "right_6ch_cnn_lstm": {
+      "role": "primary",
+      "checkpoint": "models/right_cnn_lstm_best.pt",
+      "input_shape": [
+        "N",
+        6,
+        100
+      ],
+      "input_channels": [
+        "ax",
+        "ay",
+        "az",
+        "gx",
+        "gy",
+        "gz"
+      ],
+      "normalization": "stored in checkpoint (train_right_windows_only)"
+    },
+    "right_2ch_mag_cnn_lstm": {
+      "role": "primary",
+      "checkpoint": "analysis/models/right_mag_cnn_lstm_best.pt",
+      "input_shape": [
+        "N",
+        2,
+        100
+      ],
+      "input_channels": [
+        "accel_magnitude_m_s2",
+        "gyro_magnitude_rad_s"
+      ],
+      "magnitude_definition": "per time/sample: sqrt(ax^2+ay^2+az^2), sqrt(gx^2+gy^2+gz^2); normalized inside model with stored train statistics"
+    },
+    "right_1d_cnn": {
+      "role": "comparison_only_reversal_check",
+      "checkpoint": "models/right_cnn1d_best.pt",
+      "input_shape": [
+        "N",
+        6,
+        100
+      ],
+      "note": "역전 확인용 비교 모델. 모델 선택·임계값·지표의 주 결론에 사용하지 않음."
+    }
+  },
+  "window": {
+    "target_fs_hz": 50.0,
+    "sample_interval_ms": 20.0,
+    "samples": 100,
+    "window_span_ms": 1980.0,
+    "window_coverage_ms": 2000.0,
+    "step_ms": 1000.0,
+    "jitter_tolerance_ms": 8.0,
+    "anchor": "각 연속 epoch의 첫 유효 t_ms. window k의 grid_start = anchor + k*1000ms (원시 CSV 첫 t_ms가 0이 아니어도 그 값을 기준으로 함)",
+    "coverage_convention": "window coverage = [grid_start_ms, grid_start_ms+2000ms). slot times = grid_start_ms + j*20ms for j=0..99 (last sample at +1980ms).",
+    "slot_rule": "각 슬롯의 ±8.0ms 안에 유효 타임스탬프 행이 정확히 하나이고 그 행의 IMU 6값이 모두 유효해야 한다. 0개=missing_sample_slot, 2개 이상=duplicate_or_ambiguous_slot, IMU 결측 행=imu_missing_slot. 이전 샘플 복제·0 채움·보간·리샘플 없음.",
+    "anchor_note": "원시 t_ms가 감소하면(재부팅 의심 또는 역순) 새 epoch로 분리하며 정렬하지 않는다."
+  },
+  "preprocessing": {
+    "channel_order": [
+      "ax",
+      "ay",
+      "az",
+      "gx",
+      "gy",
+      "gz"
+    ],
+    "accel_includes_gravity": true,
+    "physical_units": "accel m/s^2, gyro rad/s",
+    "unit_conversion": {
+      "register_lsb": {
+        "requires_confirmed_output_format": "register_lsb",
+        "requires_confirmed_accel_range_g": 8.0,
+        "requires_confirmed_gyro_range_dps": 500.0,
+        "accel_formula": "raw / 4096.0 * 9.80665 (once)",
+        "gyro_formula": "raw / 65.5 * pi / 180.0 (once)",
+        "note": "파일명으로 설정을 추정하지 않으며, 기록표에 확인된 경우에만 적용"
+      },
+      "physical_si": {
+        "requires_confirmed_output_format": "physical_si",
+        "conversion": "none (input already m/s^2 with gravity and rad/s)"
+      }
+    },
+    "bias_correction": "none",
+    "filter": "none",
+    "resampling": "none",
+    "axis_rotation": "none",
+    "calibration_data_used_for_final_model_input": false,
+    "preprocessing_note": "보정용 calibration 기록은 최종 평가 모델 입력·스케일·임계값 조정에 사용하지 않는다. 새 측정에는 확인된 단위 변환만 1회 적용한다."
+  },
+  "label_evaluation_rules": {
+    "ground_truth_source": "별도 관찰 라벨 파일에서 observer_confirmed=yes, observed_action in {standing,walking}, [segment_start_ms,segment_end_ms) (start inclusive, end exclusive) on board_t_ms or synced_to_board_t_ms(+동기화 근거), gait_type_observed in {normal_walk,slow_walk,not_applicable,unknown}인 행만 확정 정답으로 사용",
+    "action_expected_never_truth": true,
+    "stable_window": "window coverage [grid_start_ms, grid_start+2000ms) entirely inside exactly one confirmed observation segment",
+    "transition_boundary_window": "window overlaps confirmed segment(s) but is not entirely inside one confirmed segment; excluded from stable confusion/F1, used only for separate transition/quality summaries",
+    "metric_denominator": "stable_labeled model-input-valid windows; confusion matrix/accuracy/macro F1 use classified (non-hold) windows; hold rate denominator = stable_labeled model-input-valid windows. If labels missing/insufficient, metrics are null with reason.",
+    "macro_f1_null_rule": "null if no classified windows or either true class absent among classified windows",
+    "walking_gait_detection": "per confirmed walking segment gait_type_observed (normal_walk/slow_walk): detected if any stable labeled input-valid window inside segment is classified walking; held windows do not count; no segments or no valid stable windows -> null with reason",
+    "transition_event": "adjacent confirmed segments with opposite observed_action and exactly contiguous boundary (prev.end==next.start). boundary=b. Search valid model-input windows with b < window_end_ms <= destination segment end; first classified label == destination action gives delay=(window_end_ms-b)/1000 sec. window_end_ms=grid_start+2000ms. Holds skipped. No valid candidate window => not_assessable, not missed.",
+    "f12_note": "이 규칙은 사람이 직접 관찰한 독립 정답이 있을 때만 적용된다. 관찰 정답이 없으면 정확도·F1·검출률·지연은 null이다."
+  },
+  "artifacts": [
+    {
+      "key": "right_6ch_cnn_lstm_checkpoint",
+      "path": "models/right_cnn_lstm_best.pt",
+      "sha256": "321d1c15d1bd17fb080c686f687e647a2957e235e37e46f09facef278c0650cb"
+    },
+    {
+      "key": "right_2ch_mag_cnn_lstm_checkpoint",
+      "path": "analysis/models/right_mag_cnn_lstm_best.pt",
+      "sha256": "e4f0bc6ad612ae5d6489f5d230b92a2415c04e94527c0057455aab0ee45c01c7"
+    },
+    {
+      "key": "right_1d_cnn_checkpoint",
+      "path": "models/right_cnn1d_best.pt",
+      "sha256": "d75f2edf75e816a5bc780befafef63db3a634fc3eee8d91249f7030241d60567"
+    },
+    {
+      "key": "right_dataset_metadata_normalization",
+      "path": "data/right_dataset_metadata.json",
+      "sha256": "03323b0c025dd7afa533463f91e013c1f79bd08480753f557efa81be95cbb733"
+    },
+    {
+      "key": "mag_dataset_metadata_normalization",
+      "path": "analysis/data/mag_dataset_metadata.json",
+      "sha256": "77d21d9dd1e6b248024e48f8e5c10a5641e0506bcef91be3cff92299fe1e3a4a"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "model_file": "ml/models/imu_walking_standing_v1.json",
+  "preprocessor_file": "ml/models/preprocessor.json",
+  "feature_names_file": "ml/models/feature_names.json",
+  "contract_version": "imu-v1",
+  "model_version": "simul-imu-lr-v1.0.0",
+  "model_type": "logistic_regression",
+  "classes": [
+    "standing",
+    "walking"
+  ],
+  "classes_ko": {
+    "standing": "서 있기",
+    "walking": "걷기"
+  },
+  "feature_names": [
+    "gyro_mag_mean_left",
+    "acc_mag_variance_right",
+    "gyro_mag_mean_right",
+    "acc_mag_mean_left",
+    "acc_mag_variance_left",
+    "gyro_mag_rms_right",
+    "gyro_mag_rms_left",
+    "acc_mag_energy_right",
+    "lr_accel_mean_abs_diff",
+    "acc_mag_std_left",
+    "lr_gyro_mean_abs_diff",
+    "acc_mag_rms_left",
+    "acc_mag_min_right",
+    "lr_gyro_corr",
+    "gyro_mag_max_left",
+    "gyro_mag_std_right",
+    "gyro_mag_variance_left",
+    "acc_mag_std_right",
+    "gyro_mag_min_right",
+    "dominant_freq_left_hz",
+    "acc_mag_mean_right",
+    "jerk_mag_std_right",
+    "gyro_mag_energy_left",
+    "jerk_mag_mean_right",
+    "dominant_freq_right_hz",
+    "lr_accel_corr",
+    "rotation_change_std_right",
+    "rotation_change_std_left",
+    "acc_mag_max_right",
+    "acc_mag_rms_right",
+    "jerk_mag_std_left",
+    "peak_count_right",
+    "acc_mag_min_left",
+    "jerk_mag_mean_left",
+    "gyro_mag_variance_right",
+    "autocorr_max_left_gyro"
+  ],
+  "feature_count": 36,
+  "sensor_units": {
+    "accel": "m/s^2",
+    "gyro": "rad/s",
+    "accel_includes_gravity": true
+  },
+  "sampling": {
+    "source_hz": 80,
+    "model_hz": 50,
+    "window_samples": 100,
+    "window_seconds": 2.0,
+    "step_samples": 50,
+    "step_seconds": 1.0
+  },
+  "training_data": {
+    "source": "SIMUL: Synchronized IMU Dataset of Walking People at Six Body Locations",
+    "repository": "https://github.com/simpleLoc/SIMUL-dataset",
+    "commit": "ee7eb4e89bf33a17cafb4268207b802773427493",
+    "license": "CC-BY-SA-4.0",
+    "paper_doi": "10.1109/IPIN57070.2023.10332491",
+    "classes_used": [
+      "standing",
+      "walking"
+    ],
+    "excluded_activities": [
+      "stairs_up",
+      "stairs_down",
+      "elevator_up",
+      "elevator_down"
+    ],
+    "preprocessing": {
+      "source_fs_hz": 80,
+      "target_fs_hz": 50,
+      "lowpass": "Butterworth order 4, cutoff 20Hz, zero-phase sosfiltfilt at 80Hz before resampling",
+      "resampling": "scipy.signal.resample_poly 80Hz -> 50Hz (up=5, down=8)",
+      "window_samples_50hz": 100,
+      "window_seconds": 2.0,
+      "step_samples_50hz": 50,
+      "step_seconds": 1.0,
+      "window_segmentation": "contiguous same-participant/same-file/same-activity segments only; windows never cross labels/files/participants",
+      "label_map": {
+        "0": "standing",
+        "1": "walking"
+      },
+      "excluded_activities": {
+        "2": "stairs_up",
+        "3": "stairs_down",
+        "4": "elevator_up",
+        "5": "elevator_down"
+      },
+      "accel_unit": "m/s^2 (gravity included, SIMUL Accel columns)",
+      "gyro_unit": "rad/s",
+      "lowpass_reason": "80Hz raw signal low-pass at 20Hz to suppress impact noise and stay well below 25Hz Nyquist after 50Hz resampling; preserves walking 0.5-5Hz dynamics",
+      "orientation_handling": "orientation-invariant vector magnitudes, magnitude differences/correlations and spectral/autocorrelation features; raw axes not used"
+    },
+    "split": {
+      "seed": 42,
+      "method": "participant-level random split before window generation; 22/5/5 of 32 participants",
+      "train_participants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        23,
+        24,
+        25,
+        29,
+        30
+      ],
+      "validation_participants": [
+        5,
+        10,
+        18,
+        22,
+        28
+      ],
+      "test_participants": [
+        7,
+        19,
+        26,
+        27,
+        31
+      ],
+      "source": "SIMUL CC-BY-SA-4.0 commit ee7eb4e89bf33a17cafb4268207b802773427493"
+    },
+    "window_counts": {
+      "train": {
+        "total": 19934,
+        "standing": 4025,
+        "walking": 15909
+      },
+      "validation": {
+        "total": 3697,
+        "standing": 780,
+        "walking": 2917
+      },
+      "test": {
+        "total": 4725,
+        "standing": 1050,
+        "walking": 3675
+      }
+    }
+  },
+  "final_evaluation": {
+    "validation": {
+      "accuracy": 0.999729510413849,
+      "balanced_accuracy": 0.9998285910181693,
+      "macro_f1": 0.9995939733208512,
+      "walking_precision": 1.0,
+      "walking_recall": 0.9996571820363387,
+      "walking_f1": 0.9998285616320932,
+      "standing_precision": 0.998719590268886,
+      "standing_recall": 1.0,
+      "standing_f1": 0.9993593850096092,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            780,
+            0
+          ],
+          [
+            1,
+            2916
+          ]
+        ],
+        "tn": 780,
+        "fp": 0,
+        "fn": 1,
+        "tp": 2916
+      },
+      "per_class": {
+        "standing": {
+          "precision": 0.998719590268886,
+          "recall": 1.0,
+          "f1": 0.9993593850096092,
+          "support": 780
+        },
+        "walking": {
+          "precision": 1.0,
+          "recall": 0.9996571820363387,
+          "f1": 0.9998285616320932,
+          "support": 2917
+        }
+      }
+    },
+    "test": {
+      "accuracy": 0.9989417989417989,
+      "balanced_accuracy": 0.9976190476190476,
+      "macro_f1": 0.9984667777509171,
+      "walking_precision": 0.998641304347826,
+      "walking_recall": 1.0,
+      "walking_f1": 0.9993201903467029,
+      "standing_precision": 1.0,
+      "standing_recall": 0.9952380952380953,
+      "standing_f1": 0.9976133651551312,
+      "confusion_matrix": {
+        "labels": [
+          "standing",
+          "walking"
+        ],
+        "matrix": [
+          [
+            1045,
+            5
+          ],
+          [
+            0,
+            3675
+          ]
+        ],
+        "tn": 1045,
+        "fp": 5,
+        "fn": 0,
+        "tp": 3675
+      },
+      "per_class": {
+        "standing": {
+          "precision": 1.0,
+          "recall": 0.9952380952380953,
+          "f1": 0.9976133651551312,
+          "support": 1050
+        },
+        "walking": {
+          "precision": 0.998641304347826,
+          "recall": 1.0,
+          "f1": 0.9993201903467029,
+          "support": 3675
+        }
+      }
+    }
+  },
+  "confidence_threshold": 0.7,
+  "reproduction_commands": [
+    ".venv/bin/python ml/training/eda_simul.py",
+    ".venv/bin/python ml/preprocessing/prepare_dataset.py",
+    ".venv/bin/python ml/training/train_models.py",
+    ".venv/bin/python ml/training/make_figures.py"
+  ],
+  "limitations": [
+    "SIMUL 공개 데이터 성능이며 실제 스마트 슬리퍼·어르신 현장 성능이 아님",
+    "걷기와 서 있기만 학습했으며 계단·엘리베이터·기타 행동은 미학습",
+    "SIMUL은 압력센서가 없어 IMU 특징만 사용하며 FSR 압력은 규칙 기반 걸음 검출·향후 안정성 분석에서 별도 사용",
+    "MPU-6050 축 방향·영점·측정 범위 보정과 실제 50Hz 샘플링 검증이 추가로 필요"
+  ]
+}
