@@ -60,6 +60,8 @@
 ## 5. 스마트폰 GPS·아두이노 센서 수신
 
 - **아두이노 센서 수신 주소**: `https://<service-name>.onrender.com/api/v1/ingest/batch` (POST, `X-Device-Key: <기기 키>`, `Content-Type: application/json`). 펌웨어 `secrets.h`의 `SERVER_URL`에 이 주소를 넣습니다. `DEVICE_KEYS`에 등록한 `SL01-L`/`SL01-R` 키와 펌웨어 `DEVICE_KEY`가 같아야 합니다.
+- **프록시 인증 헤더 전달 범위**: `v3_web_server.py`는 `X-Device-Key`를 `POST /api/v1/ingest/batch` 경로에만 전달합니다. `/api/v1/health`, `/api/v1/auth/login`, `/api/v1/ingest/batch/extra` 등 다른 경로에는 전달하지 않으며, 프록시·백엔드 로그에도 헤더 값을 남기지 않습니다.
+- **임시 환경 검증 결과**: 별도 임시 DB·포트에서 합성 배치로 확인했습니다. 올바른 키 → `200 {"stored": true, "seq": 1, "duplicate": false}`, 잘못된 키 → 401, 키 누락 → 401. 목(mock) 업스트림으로 `X-Device-Key`가 `/api/v1/ingest/batch`에만 도달하고 다른 경로에는 도달하지 않음을 확인했습니다. 검증 후 임시 DB·서버는 삭제·종료했고 발표용 DB와 원본 서버는 유지했습니다.
 - **스마트폰 GPS**: v3 위치 API(`PUT /elders/{id}/location-consent`, `POST /elders/{id}/location`)는 어르신 본인·관리자만 사용합니다. 배포 환경에서는 `elder1`(시연자 9) 또는 `elder2`(어르신 B 2)로 로그인해 어르신 화면의 위치 정보 공유 동의 후 현재 위치를 전송합니다. 정확한 좌표는 화면·로그·LLM에 노출하지 않습니다.
 - **인증 없는 GPS 시험 서버(`telescopefish-backend-v3/gps/server.py`, 8014)와 기존 개발용 서버(8000/8020/8014/8100/8101)는 Render에 배포하지 않습니다.** 로컬 발표용으로만 유지합니다.
 

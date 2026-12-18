@@ -115,6 +115,12 @@ class V3WebHandler(BaseHTTPRequestHandler):
             value = self.headers.get(header)
             if value:
                 request.add_header(header, value)
+        # 센서 기기 인증 헤더는 정해진 수신 경로(POST /api/v1/ingest/batch)에만 전달한다.
+        # 다른 API 경로로는 절대 전달하지 않으며, 값은 로그에 남기지 않는다.
+        if method == "POST" and urlparse(self.path).path == "/api/v1/ingest/batch":
+            device_key = self.headers.get("X-Device-Key")
+            if device_key:
+                request.add_header("X-Device-Key", device_key)
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
                 data = response.read()

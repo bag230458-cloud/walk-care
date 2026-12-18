@@ -127,7 +127,7 @@ flowchart LR
 ## 8. 센서 데이터 수집 및 통신 과정
 
 1. 펌웨어가 Wi-Fi(2.4GHz 핫스팟)에 연결하고 `SERVER_URL`의 `/api/v1/ingest/batch`로 전송합니다.
-2. 헤더 `X-Device-Key`의 키 해시가 `devices` 테이블의 `SL01-L`/`SL01-R` 해시와 일치해야 저장됩니다(불일치 401, 발 불일치 400).
+2. 헤더 `X-Device-Key`의 키 해시가 `devices` 테이블의 `SL01-L`/`SL01-R` 해시와 일치해야 저장됩니다(불일치 401, 발 불일치 400). 웹 프록시(`v3_web_server.py`)는 `POST /api/v1/ingest/batch` 경로에만 `X-Device-Key`를 전달하며 다른 API 경로에는 전달하지 않고 로그에도 남기지 않습니다.
 3. 서버는 `(device_id, boot, seq)` 중복을 `duplicate:true`로 응답하고 통계를 늘리지 않습니다. 재부팅(`boot` 변경) 시 stride를 초기화하고, 10초 초과 지연·미래 시각은 저장하되 동작 신호를 만들지 않습니다.
 4. `GET /api/v1/elders/{id}/live`는 최근 10초를 25Hz(최대 250점)로 보여줍니다. 250점은 정상 표시이며 수신 누락이 아닙니다. 한쪽만 수신하면 반대쪽은 `null`, 3초 이상 수신이 없으면 양쪽 `null`, `received_at`은 마지막 수신 시각을 유지합니다.
 5. **수신이 없으면 0걸음·활동 감소로 해석하지 않습니다.** `received_at === null`이면 화면은 “미수신”으로 표시하고 압력 값을 만들지 않습니다.

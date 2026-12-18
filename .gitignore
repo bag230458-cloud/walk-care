@@ -255,3 +255,7 @@ telescopefish-backend-v3/server/.venv/
 
 # Local wearable measurements (derived arrays include the entire raw session)
 /ml/experiments/right_foot/outputs/actual_processed.npz
+
+# 오른발 원시값 포함 파일 (로컬 보존, Git 제외)
+actual_processed.npz
+*.npz
