@@ -426,7 +426,7 @@ data/
     local_welfare_junggu.json  # 지자체 중구·서울 목록 + 상세
     providers_junggu.json      # 제공기관 중구 (providerId로 묶음)
     facilities_junggu.json     # 사회복지시설 중구 (주소·전화)
-    free_meal_junggu.json      # 무료급식소 중구 (위경도 포함)
+    free_meal_seoul.json       # 무료급식소 서울 전체 (중구는 운영 중인 곳 없음, 위경도 포함)
     common_codes.json          # 시도·시군구·사업구분 코드
     resources_junggu.json      # 민간 자원 (8번, 신청·확인되면)
   samples/                     # 사전 저장한 원본 응답 xml (장애 대비)

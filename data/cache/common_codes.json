@@ -1,0 +1,315 @@
+{
+ "source": "사회서비스 공통코드 조회_GW",
+ "collected_at": "2026-12-18",
+ "count": 44,
+ "items": [
+  {
+   "signguCode": "3220000",
+   "signguName": "서울특별시 강남구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3240000",
+   "signguName": "서울특별시 강동구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3080000",
+   "signguName": "서울특별시 강북구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3150000",
+   "signguName": "서울특별시 강서구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3200000",
+   "signguName": "서울특별시 관악구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3040000",
+   "signguName": "서울특별시 광진구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3160000",
+   "signguName": "서울특별시 구로구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3170000",
+   "signguName": "서울특별시 금천구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3100000",
+   "signguName": "서울특별시 노원구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3090000",
+   "signguName": "서울특별시 도봉구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3050000",
+   "signguName": "서울특별시 동대문구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3190000",
+   "signguName": "서울특별시 동작구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3130000",
+   "signguName": "서울특별시 마포구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3120000",
+   "signguName": "서울특별시 서대문구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3210000",
+   "signguName": "서울특별시 서초구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3030000",
+   "signguName": "서울특별시 성동구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3070000",
+   "signguName": "서울특별시 성북구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3230000",
+   "signguName": "서울특별시 송파구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3140000",
+   "signguName": "서울특별시 양천구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3180000",
+   "signguName": "서울특별시 영등포구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3020000",
+   "signguName": "서울특별시 용산구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3110000",
+   "signguName": "서울특별시 은평구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3000000",
+   "signguName": "서울특별시 종로구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3010000",
+   "signguName": "서울특별시 중구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "signguCode": "3060000",
+   "signguName": "서울특별시 중랑구",
+   "kind": "signgu_seoul",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "1000",
+   "serviceTypeName": "노인돌봄종합서비스",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "3000",
+   "serviceTypeName": "산모신생아건강관리지원",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "4000",
+   "serviceTypeName": "지역사회서비스투자",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "6000",
+   "serviceTypeName": "가사간병방문지원",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "8000",
+   "serviceTypeName": "장애아동가족지원",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "HW01",
+   "serviceTypeName": "장애인활동지원",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "2000",
+   "serviceTypeName": "장애인활동보조",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "GH01",
+   "serviceTypeName": "물품지원",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "7000",
+   "serviceTypeName": "임신지원",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "HW02",
+   "serviceTypeName": "시범 통합바우처지원조정사업",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "GE01",
+   "serviceTypeName": "여성청소년 생리용품지원",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "CM01",
+   "serviceTypeName": "지역이음바우처",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "EC01",
+   "serviceTypeName": "긴급돌봄지원",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "HW03",
+   "serviceTypeName": "장애인개인예산제",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "FE01",
+   "serviceTypeName": "첫만남이용권",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "TI01",
+   "serviceTypeName": "에너지바우처",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "MT01",
+   "serviceTypeName": "정신건강 심리상담 바우처",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "5000",
+   "serviceTypeName": "일상돌봄서비스",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "serviceTypeCode": "BD01",
+   "serviceTypeName": "발달장애인지원",
+   "kind": "service_type",
+   "source": "사회서비스 공통코드 조회_GW",
+   "collected_at": "2026-12-18"
+  }
+ ]
+}

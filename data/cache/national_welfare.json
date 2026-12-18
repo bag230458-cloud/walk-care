@@ -1,0 +1,3127 @@
+{
+ "source": "중앙부처복지서비스(15090532)",
+ "collected_at": "2026-12-18",
+ "count": 130,
+ "items": [
+  {
+   "id": "WLF00003249",
+   "name": "장애인연금",
+   "summary": "장애로 인하여 생활이 어려운 중증장애인에게 매월 일정금액의 연금을 지급하여 생활안정 지원과 복지 증진 및 사회통합을 도모합니다.",
+   "level": "중앙",
+   "org": "보건복지부 장애인자립기반과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003249&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000072",
+   "name": "에너지바우처",
+   "summary": "에너지취약계층에게 에너지바우처를 지급하여 전기·가스·지역난방·등유·LPG 등 필요 에너지의 이용 비용을 지원합니다.",
+   "level": "중앙",
+   "org": "기후에너지환경부 기후적응과",
+   "region": "전국",
+   "life": "영유아,노년",
+   "themes": "생활지원,주거,에너지",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1600-3190"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000072&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001164",
+   "name": "기초연금",
+   "summary": "노인에게 기초연금을 지급하여 안정적인 소득기반을 제공함으로써 노인의 생활안정을 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 기초연금과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1355"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001164&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00005567",
+   "name": "정신건강 심리상담 바우처사업",
+   "summary": "우울·불안 등 정서적 어려움으로 인해 심리상담이 필요한 국민에게 전문적인 심리상담 서비스를 제공합니다.",
+   "level": "중앙",
+   "org": "보건복지부 자살예방정책과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "정신건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005567&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006196",
+   "name": "자활성공지원금 지급·관리",
+   "summary": "근로능력 있는 수급자가 자활 참여 후 취·창업 등 장기적 자립까지 연결되도록 취·창업 의지를 고취하고, 일정기간 이상 근속을 유도합니다.",
+   "level": "중앙",
+   "org": "보건복지부 자활정책과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "일자리,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006196&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001155",
+   "name": "노인일자리 및 사회활동 지원사업",
+   "summary": "활기차고 건강한 노후생활을 영위할 수 있도록 다양한 일자리를 제공하고 사회활동을 지원하여 노인 복지 향상에 기여합니다.",
+   "level": "중앙",
+   "org": "보건복지부 노인지원과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1544-3388"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001155&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000055",
+   "name": "통합문화이용권",
+   "summary": "기초생활수급자 및 차상위계층 대상 문화예술·국내 여행·체육 활동 지원을 통해 문화 향유 기회 확대로 문화격차 완화 및 소외계층의 삶의 질 향상을 도모합니다.",
+   "level": "중앙",
+   "org": "문화체육관광부 문화정책과",
+   "region": "전국",
+   "life": "아동,청소년,청년,중장년,노년",
+   "themes": "문화·여가",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1544-3412"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000055&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001138",
+   "name": "자활근로(기초, 차상위)",
+   "summary": "국민기초생활보장법에 따른 수급자 및 차상위 계층이 스스로 자립할 수 있도록 자활능력 배양, 기술습득 지원 및 근로기회를 제공합니다.",
+   "level": "중앙",
+   "org": "보건복지부 자활정책과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "생활지원,일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001138&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003245",
+   "name": "국민취업지원제도",
+   "summary": "저소득 구직자, 청년, 경력단절여성 등 취업 취약계층을 대상으로 취업지원서비스와 생계지원을 함께 제공합니다.",
+   "level": "중앙",
+   "org": "고용노동부 국민취업지원기획팀",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "생활지원,일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1350"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003245&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003191",
+   "name": "노인맞춤돌봄서비스",
+   "summary": "일상생활 영위가 어려운 취약노인에게 적절한 돌봄서비스를 제공하여 안정적인 노후생활 보장, 노인의 기능·건강 유지 및 악화 예방을 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 노인정책과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원,안전·위기,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003191&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003265",
+   "name": "장애수당",
+   "summary": "장애인연금 비수급 경증장애인을 대상으로 장애로 인한 추가적 비용을 보전하여 저소득 장애인 가구의 생활 안정을 도모합니다.",
+   "level": "중앙",
+   "org": "보건복지부 장애인자립기반과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003265&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00005442",
+   "name": "긴급돌봄 지원사업",
+   "summary": "질병, 부상, 주 돌봄자의 갑작스러운 부재(사망, 입원 등), 재난피해 등 돌봄 공백을 신속히 보완해 국민의 돌봄불안을 해소합니다.",
+   "level": "중앙",
+   "org": "보건복지부 사회서비스사업과",
+   "region": "전국",
+   "life": "영유아,아동,청소년,청년,중장년,노년",
+   "themes": "안전·위기,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1522-0365"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005442&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001176",
+   "name": "암검진사업",
+   "summary": "국가 암검진 사업을 통해 암을 조기 발견, 치료를 유도함으로써 암의 치료율을 높이고 암으로 인한 사망을 줄입니다.",
+   "level": "중앙",
+   "org": "보건복지부 질병정책과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "신체건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-1000"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001176&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001063",
+   "name": "주거안정 월세대출",
+   "summary": "월세부담이 큰 사회초년생 등의 주택월세자금 융자를 통해 주거안정을 지원합니다.",
+   "level": "중앙",
+   "org": "국토교통부 주택기금과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "주거,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1566-9009"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001063&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00005440",
+   "name": "대중교통비 환급 지원(모두의카드)",
+   "summary": "정기적 대중교통 이용을 지원하여 대중교통을 자주 이용하는 서민·청년층 등의 교통비 부담을 완화하고 대중교통 이용을 촉진합니다.",
+   "level": "중앙",
+   "org": "국토교통부 광역교통경제과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "031-427-4415"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005440&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00004649",
+   "name": "행복주택 공급",
+   "summary": "청년, (예비)신혼부부, 한부모가족, 대학생 등 젊은층의 주거 안정을 위해  대중교통이 편리하거나 직주근접이 가능한 부지에 주변 시세보다 저렴하게 공공임대주택을 공급합니다.",
+   "level": "중앙",
+   "org": "국토교통부 주거복지지원과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "주거",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1600-1004"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004649&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003222",
+   "name": "버팀목전세자금대출",
+   "summary": "무주택세대주의 주택전세자금 융자를 통해 주거안정을 지원합니다.",
+   "level": "중앙",
+   "org": "국토교통부 주택기금과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "주거,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1566-9009"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003222&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003247",
+   "name": "재난적의료비 지원 사업",
+   "summary": "질병‧부상 등으로 가구의 부담능력을 넘어서는 과도한 의료비로 인한 경제적 부담을 겪는 가구에 의료비를 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 필수의료총괄과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "신체건강,생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-1000"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003247&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003240",
+   "name": "평생교육이용권 지원",
+   "summary": "사회적 취약계층(저소득층, 장애인)을 대상으로 바우처를 제공하여 실질적인 평생교육 기회를 제공합니다.",
+   "level": "중앙",
+   "org": "교육부 평생학습정책과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "교육",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1600-3005"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003240&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001093",
+   "name": "독거노인·장애인 응급안전안심서비스",
+   "summary": "안전의 사각지대에 있는 노인과 장애인이 응급상황을 인지하고 응급상황에 대처할 수 있도록 안전대책을 마련하여 지역사회 예방적 돌봄을 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 노인정책과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원,안전·위기",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001093&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00004639",
+   "name": "전기요금 복지할인",
+   "summary": "기초생활수급자, 차상위계층, 기초연금수급자, 장애인, 국가유공자의 전기요금 부담을 경감하고자 요금감면을 지원합니다.",
+   "level": "중앙",
+   "org": "기후에너지환경부 전력시장과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "123"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004639&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001169",
+   "name": "의료급여 틀니·치과임플란트",
+   "summary": "틀니 및 치과임플란트에 대하여 의료급여를 실시하여 65세 이상 노인 수급권자의 경제적 부담을 완화하고 구강건강 향상을 도모합니다.",
+   "level": "중앙",
+   "org": "보건복지부 기초의료보장과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "신체건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001169&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000026",
+   "name": "장애인자립자금대여",
+   "summary": "저소득 장애인의 소규모 창업 및 출퇴근용 자동차 구입 비용을 장기 저리로 대여하여 생업의 기반을 다지고 편리하게 이동할 수 있도록 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 장애인자립기반과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "생활지원,일자리,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000026&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003213",
+   "name": "인플루엔자 국가예방접종 지원사업",
+   "summary": "어르신, 임신부 및 어린이의 인플루엔자 접종률 향상과 질병부담 감소를 위해 인플루엔자 예방접종을 국가에서 지원합니다.",
+   "level": "중앙",
+   "org": "질병관리청 예방접종관리과",
+   "region": "전국",
+   "life": "영유아,아동,청소년,노년,임신 · 출산",
+   "themes": "신체건강,임신·출산",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1339"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003213&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000025",
+   "name": "장애인일자리지원",
+   "summary": "18세 이상 미취업 장애인에게 공공형 일자리를 제공하여 사회참여 확대와 소득보장을 도모합니다.",
+   "level": "중앙",
+   "org": "보건복지부 장애인자립기반과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000025&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001184",
+   "name": "암환자의료비지원",
+   "summary": "저소득층 암환자에게 의료비를 지원하여 경제적 부담을 완화하고, 의료이용 장벽을 낮춰 암 환자의 치료 접근성을 향상시키기 위해서 지원하고 있습니다.",
+   "level": "중앙",
+   "org": "보건복지부 질병정책과",
+   "region": "전국",
+   "life": "영유아,아동,청소년,청년,중장년,노년",
+   "themes": "신체건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "031-920-2029"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001184&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00004637",
+   "name": "TV수신료 면제",
+   "summary": "기초생활수급자, 차상위계층, 장애인, 국가유공자 등의 TV수신료 요금을 감면 지원합니다.",
+   "level": "중앙",
+   "org": "방송통신위원회 방송정책기획과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1588"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004637&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00004663",
+   "name": "통합공공임대",
+   "summary": "최저소득 계층, 저소득 서민, 젊은 층 및 장애인·국가유공자 등 사회 취약계층 등의 주거안정을 위해 공공임대주택을 공급합니다.",
+   "level": "중앙",
+   "org": "국토교통부 주거복지지원과",
+   "region": "전국",
+   "life": "청년,노년",
+   "themes": "주거",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1600-1004"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004663&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001179",
+   "name": "노인 무릎인공관절 수술 지원 사업",
+   "summary": "무릎관절수술 지원을 통해 노인 건강을 보장하고 의료비 부담을 경감합니다.",
+   "level": "중앙",
+   "org": "보건복지부 노인건강과",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "신체건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "02-711-6599"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001179&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001079",
+   "name": "주거안정 월세대출 보증",
+   "summary": "자력은 부족하지만 장래 소득발생이 예상되고 자활의지가 있는 저소득 계층의 주거안정을 위해 월세대출을 보증합니다.",
+   "level": "중앙",
+   "org": "금융위원회 금융정책과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "주거,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1688-8114"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001079&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00004638",
+   "name": "가스요금할인",
+   "summary": "기초생활수급자, 차상위계층, 장애인, 국가유공자 등 사회적배려대상자가 사용하는 도시가스요금을 감액하여 요금 감면을 지원합니다.",
+   "level": "중앙",
+   "org": "산업통상부 가스산업과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "053-670-0114"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004638&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001115",
+   "name": "노인 개안수술비 지원",
+   "summary": "노인 개안수술비 지원을 통해 노인 및 가족의 의료비 부담을 경감합니다.",
+   "level": "중앙",
+   "org": "보건복지부 노인건강과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "신체건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "02- 718-1102"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001115&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000047",
+   "name": "고혈압·당뇨병 등록관리사업",
+   "summary": "심뇌혈관질환 선행질환인 고혈압, 당뇨병 환자의 지속치료율 향상 및 자가관리 역량 지원을 통한 합병증 발생 또는 사망 발생 감소를 도모합니다.",
+   "level": "중앙",
+   "org": "질병관리청 만성질환예방과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "신체건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1339"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000047&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001177",
+   "name": "장기요양 본인부담금 감경",
+   "summary": "노인장기요양보험 장기요양급여 이용자 중 건강보험료순위 50%이하자 및 기타의료급여 수급권자 등에게 본인부담금을 감경하여 서비스 이용부담을 완화합니다.",
+   "level": "중앙",
+   "org": "보건복지부 요양보험제도과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "신체건강,생활지원,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-1000"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001177&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000062",
+   "name": "기존주택등 매입임대주택 지원사업",
+   "summary": "도심 내 기초생활수급자 등 저소득층이 현 생활권에서 거주할 수 있도록 공공주택사업자가 다가구 등 기존주택 등을 매입하여 개·보수 또는 리모델링하여 저렴하게 공급하여 주거안정 을 도모합니다.",
+   "level": "중앙",
+   "org": "국토교통부 주거복지지원과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "주거",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1600-1004"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000062&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003173",
+   "name": "장애인스포츠강좌이용권 지원",
+   "summary": "장애인 대상 스포츠 참여 기회를 제공하여 삶의 질 향상, 사회적 소외감을 해소하여 사회통합에 기여합니다.",
+   "level": "중앙",
+   "org": "문화체육관광부 장애인체육과",
+   "region": "전국",
+   "life": "아동,청소년,청년,중장년,노년",
+   "themes": "문화·여가",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1551-0078"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003173&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001086",
+   "name": "특별현금급여(가족요양비)",
+   "summary": "가족등으로부터 방문요양에 상당한 장기요양급여를 받은 때 수급자에게 특별현금급여를 지급합니다.",
+   "level": "중앙",
+   "org": "보건복지부 요양보험제도과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-1000"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001086&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00005004",
+   "name": "치매검사비 지원",
+   "summary": "치매조기검진을 통해 치매를 예방하고 진행을 완화하며, 이에 대한 검사비 부담을 경감합니다.",
+   "level": "중앙",
+   "org": "보건복지부 노인건강과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "정신건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1899-9988"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005004&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003271",
+   "name": "내집마련 디딤돌 대출",
+   "summary": "무주택 세대주가 주택구입 자금을 빌릴 수 있도록 지원하여 주거 안정을 돕습니다.",
+   "level": "중앙",
+   "org": "국토교통부 주택기금과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "주거,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1566-9009"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003271&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003248",
+   "name": "재가급여",
+   "summary": "독립적인 일상 생활이 어려운 노인과, 노인부양가정에 필요한 각종 서비스를 제공하여 건강하고 안정된 생활을 돕고 부양에 대한 부담을 줄여줍니다.",
+   "level": "중앙",
+   "org": "보건복지부 요양보험제도과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-1000"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003248&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000099",
+   "name": "저소득장애인 진단서 발급비 및 검사비 지원사업",
+   "summary": "저소득장애인 등에게 장애정도 심사용 진단서 발급비 및 검사비 일부를 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 장애인정책과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "신체건강,정신건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000099&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00004660",
+   "name": "고령자 고용지원금",
+   "summary": "60세 이상인 근로자수가 증가하는 사업주를 지원하여 고령자의 고용 안정을 도모합니다.",
+   "level": "중앙",
+   "org": "고용노동부 고령사회인력정책과",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1350"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004660&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00004647",
+   "name": "국민연금 출산크레딧",
+   "summary": "출산에 대해 연금 가입기간을 추가로 인정하여 출산 친화 환경을 조성하고 여성의 연금 수급 기회를 확대합니다.",
+   "level": "중앙",
+   "org": "보건복지부 연금급여팀",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1355"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004647&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003238",
+   "name": "의료급여수급권자 일반건강검진비 지원",
+   "summary": "의료급여수급권자를 대상으로 일반건강검진, 의료급여생애전환기검진을 제공하여 건강증진을 도모합니다.",
+   "level": "중앙",
+   "org": "보건복지부 건강증진과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "신체건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-1000"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003238&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00004651",
+   "name": "직업능력개발운영(훈련수당)",
+   "summary": "장애인이 그 희망·적성·능력 등에 맞는 직업생활을 할 수 있도록 하기 위하여 장애인에게 직업능력개발훈련을 실시합니다.",
+   "level": "중앙",
+   "org": "고용노동부 장애인고용과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "일자리,교육",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1588-1519"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004651&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003281",
+   "name": "국가보훈대상자 취업능력개발지원",
+   "summary": "취업지원대상자의 취업경쟁력 향상을 통한 취업촉진을 위하여 취업능력개발비용을 지원합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 생활안정과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "일자리,교육",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003281&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00004655",
+   "name": "장애인취업성공패키지",
+   "summary": "장애인의 취업역량을 강화하고 성공적인 취업을 지원하기 위해 '상담·취업계획수립→직업능력향상→집중 취업알선'에 이르는 통합적인 취업지원 프로그램을 집중 제공합니다.",
+   "level": "중앙",
+   "org": "고용노동부 장애인고용과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1588-1519"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004655&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003194",
+   "name": "시설급여",
+   "summary": "독립적인 일상 생활이 어려운 노인이나 노인질병이 있는 중등 수급자에게 장기요양기관 등 시설 입소를 통해 신체 활동 및 교육 훈련을 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 요양보험제도과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-1000"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003194&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001149",
+   "name": "공공산림가꾸기",
+   "summary": "청년 실업자나 장년층 퇴직자 등을 산림사업에 투입하여 일자리 창출에 기여합니다.",
+   "level": "중앙",
+   "org": "산림청 산림자원과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "일자리,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1588-3249"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001149&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003199",
+   "name": "예술활동준비금 지원",
+   "summary": "예술인들이 예술 외적인 요인으로 인해 예술활동을 중단하는 상황에 이르지 않도록 '예술활동 준비 단계'를 지원합니다.",
+   "level": "중앙",
+   "org": "문화체육관광부 예술인권리보호과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "02-3668-0200"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003199&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000103",
+   "name": "노인장기요양보험 복지용구 급여",
+   "summary": "장기요양 수급자에게 일상생활 또는 신체활동 지원 및 인지 기능의 유지 향상에 필요한 용구를 제공합니다.",
+   "level": "중앙",
+   "org": "보건복지부 요양보험제도과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "신체건강,생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-1000"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000103&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003241",
+   "name": "노후긴급자금 대부사업",
+   "summary": "만 60세 이상의 국민연금 연금수급자에게 전월세보증금, 의료비(배우자 포함),배우자 장제비 및 재해복구비 용도의 긴급한 생활안정자금을 저리로 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 연금급여팀",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "생활지원,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1355"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003241&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000057",
+   "name": "공공분양",
+   "summary": "저소득층의 주거안정 및 무주택자의 내 집 마련 기회를 제공합니다.",
+   "level": "중앙",
+   "org": "국토교통부 주택공급정책과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "주거",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1600-1004"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000057&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000048",
+   "name": "국가유공자등대부지원",
+   "summary": "국가유공자 등의 주거안정과 자립기반 조성을 위하여 장기로 저금리 대출을 실시합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 생활안정과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "생활지원,주거,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000048&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00004662",
+   "name": "보훈대상자 생계지원금 지급",
+   "summary": "저소득 고령 보훈대상자에게 생계지원금을 지급하여 안정된 생활을 돕습니다.",
+   "level": "중앙",
+   "org": "국가보훈부 보상정책과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004662&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000098",
+   "name": "국가유공자재가복지지원",
+   "summary": "국가유공자 등 보훈대상자의 안락하고 영예로운 노후 생활을 보장하기 위해 재가복지 서비스를 지원합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 복지서비스과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000098&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001108",
+   "name": "주택담보노후연금보증",
+   "summary": "노후생활에 어려움을 겪는 노인에 대해 보유하고 있는 주택을 담보로 매월 일정금액의 대출금을 연금형식으로 지급하여 안정적인 노후 생활을 지원합니다.",
+   "level": "중앙",
+   "org": "금융위원회 금융정책과",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "생활지원,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1688-8114"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001108&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001170",
+   "name": "장기요양급여 이용지원",
+   "summary": "요양등급 판정을 받은 저소득 고령 국가유공자 등에 대하여 재가요양기관이나 장기요양기관 등의 서비스 이용에 따른 본인부담금의 일부를 지원합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 복지서비스과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "신체건강,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001170&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000031",
+   "name": "노후준비서비스",
+   "summary": "국민의 체계적 노후준비와 건강한 노후생활을 위해 재무·건강·여가·대인관계 등 분야별 종합적인 정보와 서비스를 제공합니다.",
+   "level": "중앙",
+   "org": "보건복지부 인구정책총괄과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1355"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000031&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006226",
+   "name": "저소득층, 사회적 배려대상 및 다자녀가구 지역난방 열요금 지원",
+   "summary": "사회적으로 배려가 필요한 계층(저소득층, 장애인, 유공자, 다자녀 가구 등)의 난방비 부담을 경감하고자 난방비 요금을 지원합니다.",
+   "level": "중앙",
+   "org": "기후에너지환경부 열산업혁신과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1688-2488"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006226&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003251",
+   "name": "산림보호지원단",
+   "summary": "산림보호 분야의 안정적인 일자리 창출로 취업 취약계층을 지원하고, 불법산림훼손 계도, 감시 및 산림정화활동을 통해 건전한 산림생태계를 유지합니다.",
+   "level": "중앙",
+   "org": "산림청 산림환경보호과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "042-481-4067"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003251&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001101",
+   "name": "폭력피해자 주거지원 사업",
+   "summary": "가정폭력, 성폭력 등 폭력피해자들의 자립을 지원하고 사회 적응 여건을 조성하고자, 폭력 피해여성과 그 가족들이 공동으로 생활할 수 있는 주거 공간을 제공합니다.",
+   "level": "중앙",
+   "org": "성평등가족부 친밀관계폭력방지과",
+   "region": "전국",
+   "life": "영유아,아동,청소년,청년,중장년,노년",
+   "themes": "주거,안전·위기",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1366"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001101&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003280",
+   "name": "전립선등 노인성질환 예방관리",
+   "summary": "고령화와 함께 급증하고 있는 전립선 질환 등을 조기에 진단하고, 예방과 관리를 위한 교육 및 홍보를 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 건강정책과",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "신체건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "02-534-2214"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003280&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003243",
+   "name": "보훈요양원 이용지원",
+   "summary": "장기요양이 필요한 국가유공자 등이 보훈요양원을 이용할 시, 본인부담금의 일부를 지원함으로써 경제적인 부담을 덜고 안락한 노후생활을 할 수 있도록 보장합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 복지서비스과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003243&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000033",
+   "name": "노인복지민간단체지원",
+   "summary": "노인단체 활동을 육성, 지원하여 노인들의 사회참여 및 권익향상을 도모합니다.",
+   "level": "중앙",
+   "org": "보건복지부 노인지원과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "신체건강,정신건강,생활지원,일자리,문화·여가,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000033&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001111",
+   "name": "취약지역 어르신 문화누림",
+   "summary": "취약지역 노인의 문화예술 접근성 및 향유기회 확대를 위한 맞춤형 문화활동 지원을 통해 연령, 지역간 문화격차를 해소합니다.",
+   "level": "중앙",
+   "org": "문화체육관광부 지역문화정책과",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "문화·여가",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "02-704-4332"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001111&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001122",
+   "name": "국가유공자 등 LPG차량 세금인상분 지원",
+   "summary": "국가유공상이자 등이 보철용으로 사용하는 LPG차량에 대해, 차량 유류비의 세금인상분을 지원합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 복지정책과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001122&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000058",
+   "name": "소상공인지원(융자)",
+   "summary": "국가경제의 균형발전을 도모하기 위하여 소상공인의 창업 및 경영 개선 활동을 지원합니다.",
+   "level": "중앙",
+   "org": "중소벤처기업부 소상공인경영안정정책과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "은행별 고객센터"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000058&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003205",
+   "name": "중장년 기술창업센터 지원사업",
+   "summary": "경력, 네트워크, 전문성을 보유한 중장년 (예비)창업자의 기술창업 활성화를 위해 창업교육과 창업거점 등을 지원합니다.",
+   "level": "중앙",
+   "org": "중소벤처기업부 창업생태계과",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "일자리,교육",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1357(내선번호 3번)"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003205&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003189",
+   "name": "중증장애인직업재활지원",
+   "summary": "사각지대 없는 촘촘한 직업재활서비스 제공을 통해 중증장애인의 자립기반을 마련하고 사회참여 증진을 도모합니다.",
+   "level": "중앙",
+   "org": "보건복지부 장애인자립기반과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "일자리,교육",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003189&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000065",
+   "name": "발달장애인 공공후견지원 사업",
+   "summary": "의사결정능력 부족으로 어려움을 겪고 있는 성인 발달장애인에게 공공후견서비스를 제공하여 자립생활을 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 장애인서비스과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "생활지원,법률",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000065&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006224",
+   "name": "저소득층 수도요금감면",
+   "summary": "기초생활수급권자 및 차상위계층 등의 수도요금 부담 완화를 위해 수도요금을 감면 지원합니다.",
+   "level": "중앙",
+   "org": "기후에너지환경부 수도기획과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "121"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006224&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003272",
+   "name": "의사상자지원",
+   "summary": "본인의 직무와는 상관없이 타인의 생명이나 신체 또는 재산을 구하다가 사망하거나 부상을 입은 사람, 그 유족 또는 가족을 예우하고 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 사회서비스자원과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "신체건강,정신건강,생활지원,일자리,교육",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003272&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001066",
+   "name": "참전명예수당",
+   "summary": "참전유공자에게 수당을 지급하여 생활안정과 복지향상을 도모합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 보상정책과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001066&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001181",
+   "name": "중앙노인돌봄지원기관 운영지원",
+   "summary": "중앙노인돌봄지원기관 수탁운영 법인을 지원하여 노인맞춤돌봄서비스 등의 원활한 추진을 도모합니다.",
+   "level": "중앙",
+   "org": "보건복지부 노인정책과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1661-2129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001181&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000050",
+   "name": "무공영예수당",
+   "summary": "무공수훈자에게 수당을 지급하여 생활안정과 복지향상을 도모합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 보상정책과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000050&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001156",
+   "name": "재취업지원서비스 시행지원",
+   "summary": "재취업지원서비스 제도가 현장에 안착할 수 있도록 사업주에게 제도설계 컨설팅, 인사 담당자 교육 등의 서비스를 제공합니다.",
+   "level": "중앙",
+   "org": "고용노동부 고령사회인력정책과",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "044-202-7461"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001156&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001152",
+   "name": "노숙인등 복지지원",
+   "summary": "노숙인 등의 권익을 보호하고, 사회복귀 및 자립을 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 자활정책과",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "생활지원,안전·위기",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001152&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003252",
+   "name": "노인보호전문기관",
+   "summary": "학대피해 노인에게 일시보호, 법률지원, 전문 상담 등의 서비스를 제공합니다.",
+   "level": "중앙",
+   "org": "보건복지부 노인정책과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "안전·위기,보호·돌봄,법률",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-1389"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003252&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000812",
+   "name": "청년창업농장학금 지원",
+   "summary": "농업 후계인력과 농업인 자녀 등에게 장학금을 지원하여 우수 농업 후계인력을 양성하고, 농업인의 교육비 부담을 경감합니다.",
+   "level": "중앙",
+   "org": "농림축산식품부 농촌사회서비스과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "생활지원,교육",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "02-509-2114"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000812&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000038",
+   "name": "독립유공자 제수비 지급",
+   "summary": "사망한 독립유공자 기일에 독립유공자의 수권유족에게 제수비를 지원합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 보훈문화정책과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000038&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001096",
+   "name": "농촌출신대학생학자금융자",
+   "summary": "농어촌출신 대학생에게 등록금 전액을 무이자로 대출해줌으로써 농어업인 자녀에게 균등한 교육기회를 제공합니다.",
+   "level": "중앙",
+   "org": "농림축산식품부 농촌사회서비스과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "교육,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1599-2000"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001096&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00005026",
+   "name": "여성어업인 특화건강검진사업",
+   "summary": "여성어업인에게 주로 발생하는 직업질환 유발요인에 대한 특수건강검진을 지원합니다.",
+   "level": "중앙",
+   "org": "해양수산부 소득복지과",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "신체건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "110"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005026&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001073",
+   "name": "장기복무제대군인수업료지원",
+   "summary": "장기복무 제대군인에 대한 교육비 지원으로 생활안정을 도모합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 제대군인일자리과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "교육",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001073&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000027",
+   "name": "장애인 운전교육 사업",
+   "summary": "중증장애인의 운전면허 취득에 필요한 실기(기능 및 도로주행) 교육과  면허증을 소지한 중도장애인의 운전 적응을 위한 순회교육을 실시하여 장애인의 이동권을 증진하고 사회참여를 확대합니다.",
+   "level": "중앙",
+   "org": "보건복지부 장애예방운전지원과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": null,
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "02-901-1553"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000027&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00005446",
+   "name": "어업인 안전보험",
+   "summary": "어업작업 중 발생하는 부상·질병·장해 또는 사망 등 어업작업안전재해를 보상하여 산재보험 또는 어선원재해보상보험 가입대상에서 제외된 어업인과 어업근로자(양식산업발전법에 따른 양식업(종사)자 포함)의 생활안정을 도모하고, 사회복귀 촉진을 지원합니다.",
+   "level": "중앙",
+   "org": "해양수산부 소득복지과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "생활지원,안전·위기",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1588-4119"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005446&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000069",
+   "name": "보훈원 양로지원",
+   "summary": "부양의무자가 없는 국가유공자 등에게 보훈원(양로시설) 입소 후 의식주 등 생활보장과 의료지원 및 사후 묘지 안장 등을 지원합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 복지서비스과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "신체건강,생활지원,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "031-250-1521"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000069&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000975",
+   "name": "여성창업액셀러레이팅",
+   "summary": "여성창업경진대회 운영을 통해 여성창업을 활성화하고 여성기업의 경쟁력 강화 및 사업화를 지원합니다.",
+   "level": "중앙",
+   "org": "중소벤처기업부 중소기업제도과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "02-369-0943"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000975&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00001100",
+   "name": "큰글자책 보급 지원",
+   "summary": "공공도서관에 큰글자책을 보급하여 노년층, 저시력자 등 독서 취약계층의 도서 접근성을 강화하고 장서개발을 확대합니다.",
+   "level": "중앙",
+   "org": "문화체육관광부 도서관정책기획단",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "문화·여가",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "044-203-2628"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001100&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000075",
+   "name": "여성기업종합지원센터운영",
+   "summary": "여성기업 지원을 통해 여성의 창업을 활성화하고 여성기업의 경쟁력을 강화합니다.",
+   "level": "중앙",
+   "org": "중소벤처기업부 중소기업제도과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "02-369-0900"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000075&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000815",
+   "name": "(북한이탈주민)주택알선 지원",
+   "summary": "탈북민의 안정적 정착과 자립능력 제고를 위하여 하나원 교육기간 중 주택알선을 통해 주택을 배정합니다.",
+   "level": "중앙",
+   "org": "통일부 교육기획과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "주거",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "031-670-9327"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000815&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003234",
+   "name": "일자리창출사업",
+   "summary": "사회적 기업에 인건비 등 재정지원을 하여 기업을 육성하여 보다 많은 일자리를 창출하고 대국민 사회서비스를 확대합니다.",
+   "level": "중앙",
+   "org": "고용노동부 사회적기업과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1350"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003234&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00004648",
+   "name": "(산재근로자)케어센터지원",
+   "summary": "고령·중증의 산재장해인 대상 전문적 간병서비스 제공으로 안정된 생활 유지와 가족 간병부담 완화를 지원합니다.",
+   "level": "중앙",
+   "org": "고용노동부 산재보상정책과",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "신체건강,안전·위기,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "031-359-0515"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004648&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003196",
+   "name": "도서민 여객선 운임지원",
+   "summary": "교통 여건이 열악한 도서 지역 주민의 교통비 부담을 덜어 주고자 내항 여객선 운임을 지원하여 정주여건 개선을 도모합니다.",
+   "level": "중앙",
+   "org": "해양수산부 연안해운과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "생활지원,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "110"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003196&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00000922",
+   "name": "여성기업 판로지원",
+   "summary": "여성기업의 판로 및 수출 지원을 통해 여성기업의 경쟁력 강화를 도모합니다.",
+   "level": "중앙",
+   "org": "중소벤처기업부 중소기업제도과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "02-369-0900"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000922&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003230",
+   "name": "영주귀국 사할린한인 정착비 및 시설운영 지원",
+   "summary": "일제강점기 강제징용당한 사할린한인을 대상으로 영주귀국 대상자를 선정하여 귀국 및 정착생활에 필요한 비용을 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 노인정책과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "생활지원,주거",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003230&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006225",
+   "name": "지역난방기본요금감면",
+   "summary": "소형임대주택 및 사회복지시설의 지역난방 요금을 감면하여 소외계층에 대한 에너지 복지를 실현하고자 합니다.",
+   "level": "중앙",
+   "org": "기후에너지환경부 열산업혁신과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1688-2488"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006225&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00003215",
+   "name": "한센인 피해자지원",
+   "summary": "한센인 피해사건에 대한 진상을 파악하고, 피해자에게 의료지원과 위로지원금을 지원하여 생활 안정을 도모합니다.",
+   "level": "중앙",
+   "org": "보건복지부 질병정책과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "신체건강,생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003215&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006217",
+   "name": "출소(예정)자 취업지원사업(허그일자리지원)",
+   "summary": "취업에 어려움을 겪는 출소자, 출소예정자, 보호관찰대상자 등에게 개인별 적절한 취업지원 서비스를 제공하여, 취업을 통해 개인과 가정의 행복을 추구합니다.",
+   "level": "중앙",
+   "org": "법무부 보호정책과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": null,
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1670-7004"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006217&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006207",
+   "name": "웹정보접근성제고",
+   "summary": "장애인을 포함한 국민 모두가 공평하게 정보화의 혜택을 영위할 수 있도록 정보접근 환경을 조성하여 사회통합 유도하여여 웹 접근성 제고 및 차별 없는 인터넷 이용환경을 조성합니다.",
+   "level": "중앙",
+   "org": "과학기술정보통신부 디지털포용정책팀",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": null,
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "053-230-1114"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006207&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006248",
+   "name": "직장인 든든한 점심밥",
+   "summary": "직장인 점심값 부담 완화 및 지역 외식 경제 활성화를 위해 중소기업 재직 근로자 대상 점심 외식비용의 일부를 지원합니다.",
+   "level": "중앙",
+   "org": "농림축산식품부 식품외식산업과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "신체건강",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "해당 시군구 전화문의"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006248&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006264",
+   "name": "생활안정자금(융자)(이차보전)",
+   "summary": "근로자, 특수형태근로종사자, 1인 자영업자가 혼례·자녀 양육 등을 대출할 대, 대출 이자의 일부를 근로복지공단이 지원해 금융부담을 완화합니다.",
+   "level": "중앙",
+   "org": "고용노동부 퇴직연금복지과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1588-0075"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006264&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006227",
+   "name": "유선전화(인터넷요금전화포함), 초고속(인터넷통신)요금감면",
+   "summary": "사회적 취약계층을 대상으로 가계통신비 부담완화를 위해 통신요금을 감면합니다.",
+   "level": "중앙",
+   "org": "과학기술정보통신부 통신경쟁정책과",
+   "region": "전국",
+   "life": "아동,청소년,청년,중장년,노년",
+   "themes": "생활지원",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "국번없이 1523"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006227&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006258",
+   "name": "건강보험 임의계속가입제도",
+   "summary": "실업자에 대한 경제적 부담을 완화하고자 임의계속보험료가 지역보험료보다 적은 경우 임의계속보험료를 납부할 수 있도록 하는 특례 제도입니다.",
+   "level": "중앙",
+   "org": "보건복지부 보험정책과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "신체건강,생활지원,보호·돌봄",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-1000"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006258&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006268",
+   "name": "불법사금융예방대출",
+   "summary": "불법사금융에 노출되기 쉬운 저신용·저소득 금융취약계층의 대출수요를 정책서민금융으로 흡수하기 위해 소액의 생계비를 긴급하게 지원합니다.",
+   "level": "중앙",
+   "org": "금융위원회 서민금융과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1397"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006268&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006241",
+   "name": "정신질환자 치료비 지원 사업",
+   "summary": "조현병 등 정신질환 발병 초기에 집중적인 치료를 유도하고 응급상황 입원 및 퇴원 후에도 꾸준한 치료를 받을 수 있도록 치료비를 지원합니다.",
+   "level": "중앙",
+   "org": "보건복지부 정신건강정책과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "정신건강,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006241&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006273",
+   "name": "햇살론특례",
+   "summary": "소득 증빙이 어렵거나 신용등급이 상대적으로 낮아 햇살론 일반보증을 이용하기 어려운 최저신용자를 제도권 금융으로 지원합니다.",
+   "level": "중앙",
+   "org": "금융위원회 서민금융과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1397"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006273&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006278",
+   "name": "서민금융진흥원 소액보험(한부모가정의료보험)",
+   "summary": "경제적 기반이 취약하고, 불의의 사고로 마주할 수 있는 경제적 위기에 대응 할 수 있도록 보험계약의 체결·유지를 지원합니다.",
+   "level": "중앙",
+   "org": "금융위원회 서민금융과",
+   "region": "전국",
+   "life": "아동,청소년,청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1397"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006278&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006269",
+   "name": "미소금융",
+   "summary": "저신용·저소득 영세자영업자 및 청년·금융취약계층의 금융애로를 해소하여 향후 제도권 금융으로 안착할 수 있도록 지원합니다.",
+   "level": "중앙",
+   "org": "금융위원회 서민금융과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "일자리",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1397"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006269&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006263",
+   "name": "저소득 지역가입자 보험료 지원",
+   "summary": "경제적으로 취약한 저소득 지역가입자에 대해 국민연금 보험료의 일부를 지원하여, 국민연금 가입 기간 확보 및 지속 납입 독려를 통한 노후 소득의 보장을 강화합니다.",
+   "level": "중앙",
+   "org": "보건복지부 국민연금정책과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1355"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006263&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006274",
+   "name": "햇살론일반",
+   "summary": "제도권 금융기관 이용이 러여누 저신용·저소득자의 생계지를 지원하여 서민증의 경제적 자립·자활을 도모합니다.",
+   "level": "중앙",
+   "org": "금융위원회 서민금융과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1397"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006274&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006275",
+   "name": "햇살론카드",
+   "summary": "신용카드 발급이 어려워 할부·포인트 등 이용혜택에서 소외된 저신용자 분들의 금융상품 선택권을 확대하고 건전한 소비로 이어질 수 있도록 지원합니다.",
+   "level": "중앙",
+   "org": "금융위원회 서민금융과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1397"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006275&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006319",
+   "name": "대지급금",
+   "summary": "근로자가 기업의 도산 등으로 인하여 임금(또는 휴업수당, 출산전후휴가기간 중 급여) 등을 지급받지 못한 경우 국가가 사업주를 대신하여 일정 범위의 체불임금 등을 지급함으로써 체불 근로자의 생활안정을 도모합니다.",
+   "level": "중앙",
+   "org": "고용노동부 퇴직연금복지과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": "안전·위기,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1350"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006319&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006237",
+   "name": "안부살핌 우편서비스 사업",
+   "summary": "1인 가구 증가, 사회적 관계망 약화 등 사회적 고립가구에 대한 선제적 발굴을 통한 신속한 대응과 지원으로 촘촘한 복지안전망을 구축하고자 합니다.",
+   "level": "중앙",
+   "org": "행정안전부 복지자원연계팀",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "안전·위기",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "주소지 관할 지자체"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006237&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006238",
+   "name": "고령자 계속고용장려금",
+   "summary": "정년에 도달한 근로자를 정년 이후에도 계속 고용하는 제도를 운영하는 사업주에게 비용의 일부를 지원하여 고령자가 주된 일자리에서 계속 근로할 수 있도록 하는 사업입니다.",
+   "level": "중앙",
+   "org": "고용노동부 고령사회인력정책과",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1350"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006238&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006296",
+   "name": "국가보훈대상자 친환경차량(전기･수소차) 지원",
+   "summary": "상이 국가유공자등이 보철용으로 사용하는 친환경 차량(전기 또는 수소차) 구매보조금 및 충전비 지원을 통해 국가유공자 등의 이동권 보장 및 경제적 부담 경감에 기여합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 복지정책과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006296&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006303",
+   "name": "치매안심재산관리서비스 시범사업",
+   "summary": "치매환자를 사기, 갈취 등 경제적 피해로부터 예방하고, 욕구필요에 맞는 재정배분을 통해 안전한 노후를 보장합니다.",
+   "level": "중앙",
+   "org": "보건복지부 노인건강과",
+   "region": "전국",
+   "life": "중장년,노년",
+   "themes": "신체건강,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1355"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006303&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006272",
+   "name": "소상공인 특례 햇살론카드",
+   "summary": "개인사업자가 최소한의 상환 능력을 충족하면 사업 경비 등 지출에 부담 없이 영업을 지속할 수 있도록 도움을 주고 경제적 재기를 지원합니다.",
+   "level": "중앙",
+   "org": "금융위원회 서민금융과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1397"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006272&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006277",
+   "name": "서민금융진흥원 신용･부채관리 컨설팅",
+   "summary": "정책서민금융상품 이용자 등을 대상으로 금융전문가가 고객님의 1:1 금융 주치의가 되어 신용·부채 상태를 진단하고 상담(모든 상담은 전화통화로 진행)까지 진행하는 맞춤형 무료 컨설팅을 지원합니다.",
+   "level": "중앙",
+   "org": "금융위원회 서민금융과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "교육,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1397"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006277&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006271",
+   "name": "햇살론119",
+   "summary": "은행 채무조정 프로그램을 이용중인 취약 개인 사업자에게 금융부담 경감과 함께 사업 운영에 필요한 신규 운전자금 보증부대출입니다.(햇살론119는 은행권 특별출연금을 재원으로 운영되는 민간위탁보증상품입니다.)",
+   "level": "중앙",
+   "org": "금융위원회 서민금융과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1397"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006271&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006265",
+   "name": "연탄쿠폰",
+   "summary": "저소득층의 난방비 부담경감을 위해 인상에 대한 차액분을 쿠폰으로 지원합니다.",
+   "level": "중앙",
+   "org": "산업통상부 석탄산업과",
+   "region": "전국",
+   "life": "아동,청소년,청년,중장년,노년",
+   "themes": null,
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "033-736-5000"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006265&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006290",
+   "name": "경남동행론(직접대출)",
+   "summary": "제도권 금융 이용이 어려운 취약 경남도민 대상으로 소액자금을 지원합니다.",
+   "level": "중앙",
+   "org": "금융위원회 서민금융과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": null,
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1397"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006290&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006291",
+   "name": "요실금 치료지원 사업",
+   "summary": "요실금 진단을 받은 저소득 노인 등을 대상으로 요실금 치료에 필요한 비용 지원을 통해 노인의 삶의 질을 개선하고자 합니다.",
+   "level": "중앙",
+   "org": "보건복지부 노인건강과",
+   "region": "전국",
+   "life": "노년",
+   "themes": "신체건강,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "129"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006291&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006315",
+   "name": "가족전용상담전화",
+   "summary": "가족유형별, 특성별 생애주기 맞춤형 상담, 정보제공 등 수행, 종합적·전문적 가족정책 및 정보제공 상담으로 다양한 가족을 지원합니다.",
+   "level": "중앙",
+   "org": "성평등가족부 가족정책과",
+   "region": "전국",
+   "life": "영유아,아동,청소년,청년,중장년,노년,임신 · 출산",
+   "themes": "정신건강,생활지원,안전·위기,임신·출산,보육",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-9337"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006315&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006295",
+   "name": "마을변호사",
+   "summary": "변호사를 접하기 어려운 지역에 거주하는 주민들이 각 마을에 배정도니 마을 변호사와 손쉽게 법률 상담을 진행할 수 있는 제도입니다.",
+   "level": "중앙",
+   "org": "법무부 법무과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융,법률",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "읍·면·동 행정복지센터 개별 문의"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006295&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006312",
+   "name": "성매매 방지 및 피해자 지원",
+   "summary": "성매매피해자 지원기관(90개소)을 통해 상담, 의료, 법률, 직업훈련 등을 피해회복 및 자립·자활 등 통합적 지원을 통하여 성매매로의 재유입 방지 및 사회복귀를 지원합니다.",
+   "level": "중앙",
+   "org": "성평등가족부 폭력예방교육과",
+   "region": "전국",
+   "life": "아동,청소년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1366"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006312&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006276",
+   "name": "서민금융진흥원 자영업 컨설팅",
+   "summary": "미소금융 등 서민금융 이용자 또는 이용 요건을 갖춘 저신용 영세 자영업자를 대상으로 경영진단과 사업 솔루션 제공을 통해 사업 환경 개선을 도모합니다.",
+   "level": "중앙",
+   "org": "금융위원회 서민금융과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "교육,서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1397"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006276&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006267",
+   "name": "서민금융진흥원 금융교육",
+   "summary": "서민·취약계층을 포함한 금융소비자가 금융역량을 강화하여 합리적인 금융의사결정을 하도록 지원합니다.",
+   "level": "중앙",
+   "org": "금융위원회 서민금융과",
+   "region": "전국",
+   "life": "청소년,청년,중장년,노년",
+   "themes": null,
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1397"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006267&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006282",
+   "name": "보훈가족 심리재활서비스 지원",
+   "summary": "국가유공자 및 유가족 대상 상담, 심리검사, 프로그램 지원 등을 통해 심리적 안정 및 사회 적응을 지원합니다.",
+   "level": "중앙",
+   "org": "국가보훈부 보훈의료재활과",
+   "region": "전국",
+   "life": "청년,중장년,노년",
+   "themes": "서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "1577-0606"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006282&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00006245",
+   "name": "어업활동지원",
+   "summary": "사고·질병, 교육, 임신 등으로 어업활동이 곤란한 어업인에게 영어활동을 유지할 수 있도록 어업을 대신할 인력 채용에 필요한 비용을 지원합니다.",
+   "level": "중앙",
+   "org": "해양수산부 소득복지과",
+   "region": "전국",
+   "life": "청년,중장년,노년,임신 · 출산",
+   "themes": "생활지원,안전·위기",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [
+    {
+     "name": "대표 문의처",
+     "value": "110"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006245&wlfareInfoReldBztpCd=01",
+   "has_detail": false,
+   "source": "중앙부처복지서비스(15090532)",
+   "collected_at": "2026-12-18"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "source": "지자체복지서비스(15108347)",
+ "collected_at": "2026-12-18",
+ "count": 4,
+ "items": [
+  {
+   "id": "WLF00000977",
+   "name": "장애인 휠체어 수리 지원",
+   "summary": "장애인 이동권 보장",
+   "level": "지자체",
+   "org": "서울특별시 중구 복지환경국 어르신장애인복지과",
+   "region": "서울특별시 중구",
+   "life": "영유아, 아동, 청소년, 청년, 중장년, 노년",
+   "themes": null,
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": "방문",
+   "contacts": [],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000977&wlfareInfoReldBztpCd=02",
+   "has_detail": false,
+   "source": "지자체복지서비스(15108347)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00002518",
+   "name": "구립중림어르신데이케어센터 운영",
+   "summary": "고령화 사회를 맞이하여 날로 증가되고 있는 노인성 질환 어르신의 주야간 보호를 통한 복지행정 구현",
+   "level": "지자체",
+   "org": "서울특별시 중구 복지환경국 어르신장애인복지과",
+   "region": "서울특별시 중구",
+   "life": "노년",
+   "themes": "신체건강",
+   "target": "장기요양등급1~5등급, 인지지원등급 보유 어르신",
+   "criteria": "장기요양등급1~5등급, 인지지원등급 보유자",
+   "benefit": "위치: 중구 서소문로6길 16운영시간: 09:00~18:00제공서비스: 상담사업, 의료서비스제공사업, 신체 사회 재활사업, 위생서비스제공사업, 교육사업",
+   "apply": "장기요양보험신청(국민건강보험공단) → 등급판정 → 시설에 이용문의재가급여 장기요양 등급별 이용한도액(2026년도 기준)-1등급 2,512,900원, 2등급 2,331,200원, 3등급 1,528,200원, 4등급 1,409,700원, 5등급 1,208,900원  인지지원등급 676,320원",
+   "contacts": [
+    {
+     "name": "중구 어르신장애인복지과",
+     "value": "02-3396-5373"
+    }
+   ],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002518&wlfareInfoReldBztpCd=02",
+   "has_detail": true,
+   "source": "지자체복지서비스(15108347)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00002249",
+   "name": "장애인가정 출산지원금 지급",
+   "summary": "장애인가구에 출산비용을 지원함으로써 경제적 부담을 경감하고 출산 친화적 문화조성을 통한 삶의 질 개선에 기여하는 것을 목적으로 함.",
+   "level": "지자체",
+   "org": "서울특별시 중구 복지환경국 어르신장애인복지과",
+   "region": "서울특별시 중구",
+   "life": "영유아, 아동, 청소년, 청년, 중장년, 노년, 임신 · 출산",
+   "themes": "임신·출산, 서민금융",
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": "방문, 인터넷",
+   "contacts": [],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002249&wlfareInfoReldBztpCd=02",
+   "has_detail": false,
+   "source": "지자체복지서비스(15108347)",
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "WLF00002252",
+   "name": "저소득 주민 국민건강보험료 지원",
+   "summary": "국민기초생활보장법에 의한 수급권자에 해당하지 아니한 만65세 노인세대,  등록 장애인 세대,· 한 부모 세대 등 저소득 주민들에게 국민건강보험료를 지원함으로써 구민 의료복지증진과 구민을 위한 사회보장 향상을 도모하고자 함",
+   "level": "지자체",
+   "org": "서울특별시 중구 복지환경국 생활보장과",
+   "region": "서울특별시 중구",
+   "life": "영유아, 아동, 청소년, 청년, 중장년, 노년",
+   "themes": null,
+   "target": null,
+   "criteria": null,
+   "benefit": null,
+   "apply": null,
+   "contacts": [],
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002252&wlfareInfoReldBztpCd=02",
+   "has_detail": false,
+   "source": "지자체복지서비스(15108347)",
+   "collected_at": "2026-12-18"
+  }
+ ]
+}
