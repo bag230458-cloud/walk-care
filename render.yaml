@@ -21,6 +21,12 @@ services:
         sync: false
       - key: DEMO_PASSWORD
         sync: false
+      # 시연 통합 로그인(아이디 admin + 역할 선택). 0으로 바꾸면 공개 배포에서 비활성화된다.
+      - key: UNIFIED_DEMO_LOGIN
+        value: "1"
+      # 공개 배포용 강한 시연 공통 비밀번호(12자 이상). 미설정 시 DEMO_PASSWORD를 사용한다.
+      - key: UNIFIED_DEMO_PASSWORD
+        sync: false
       - key: DEVICE_KEYS
         sync: false
       - key: DATA_GO_KR_KEY

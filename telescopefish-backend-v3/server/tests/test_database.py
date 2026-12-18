@@ -27,6 +27,7 @@ BUSINESS_TABLES = {
     "notification_outbox", "rag_documents", "rag_chunks", "rag_retrievals",
     "recommendation_items", "recommendation_review_events",
     "guardian_service_requests", "guardian_service_request_events", "elder_locations",
+    "fall_events",
 }
 
 UPDATED_AT_TABLES = {
@@ -34,7 +35,7 @@ UPDATED_AT_TABLES = {
     "baselines", "cases", "checkins", "service_links", "notifications",
     "push_subscriptions", "demo_runs", "notification_outbox",
     "welfare_services", "places", "weather_alerts", "cache_status",
-    "agent_runs", "rag_documents",
+    "agent_runs", "rag_documents", "fall_events",
 }
 
 EXPECTED_INDEXES = {
@@ -278,14 +279,14 @@ def test_migration_progress_and_reapply(test_schema, migrate_db, connect, tmp_pa
     assert migrate_db(step4) == ["004_recommendation_workflow.sql"]
     assert _business_table_count(conn, test_schema) == 37
 
-    assert migrate_db(MIGRATIONS_DIR) == ["005_recommendation_guards.sql"]
-    assert _business_table_count(conn, test_schema) == 37
+    assert migrate_db(MIGRATIONS_DIR) == ["005_recommendation_guards.sql", "006_fall_events.sql"]
+    assert _business_table_count(conn, test_schema) == 38
     applied_before = dict(conn.execute("SELECT version, applied_at FROM schema_migrations").fetchall())
     conn.commit()
-    assert len(applied_before) == 5
+    assert len(applied_before) == 6
 
     assert migrate_db(MIGRATIONS_DIR) == []
-    assert _business_table_count(conn, test_schema) == 37
+    assert _business_table_count(conn, test_schema) == 38
     applied_after = dict(conn.execute("SELECT version, applied_at FROM schema_migrations").fetchall())
     conn.commit()
     assert applied_after == applied_before
@@ -328,8 +329,8 @@ def test_migration_rejects_changed_checksum_and_does_not_apply_pending(test_sche
     assert conn.execute("SELECT version FROM schema_migrations").fetchall() == [("001_init.sql",)]
     conn.commit()
 
-    assert migrate_db(MIGRATIONS_DIR) == ["002_workflow.sql", "003_rag.sql", "004_recommendation_workflow.sql", "005_recommendation_guards.sql"]
-    assert _business_table_count(conn, test_schema) == 37
+    assert migrate_db(MIGRATIONS_DIR) == ["002_workflow.sql", "003_rag.sql", "004_recommendation_workflow.sql", "005_recommendation_guards.sql", "006_fall_events.sql"]
+    assert _business_table_count(conn, test_schema) == 38
 
 
 def test_migration_mid_failure_rolls_back_whole_version_and_retries(test_schema, migrate_db, connect, tmp_path):
@@ -351,8 +352,8 @@ def test_migration_mid_failure_rolls_back_whole_version_and_retries(test_schema,
     fixed = _copy_migrations(tmp_path / "fixed", ["001_init.sql", "002_workflow.sql"])
     assert migrate_db(fixed) == ["002_workflow.sql"]
     assert _business_table_count(conn, test_schema) == 29
-    assert migrate_db(MIGRATIONS_DIR) == ["003_rag.sql", "004_recommendation_workflow.sql", "005_recommendation_guards.sql"]
-    assert _business_table_count(conn, test_schema) == 37
+    assert migrate_db(MIGRATIONS_DIR) == ["003_rag.sql", "004_recommendation_workflow.sql", "005_recommendation_guards.sql", "006_fall_events.sql"]
+    assert _business_table_count(conn, test_schema) == 38
 
 
 def test_concurrent_migrations_are_serialized(test_schema, pg_url, connect):
@@ -365,10 +366,10 @@ def test_concurrent_migrations_are_serialized(test_schema, pg_url, connect):
     with ThreadPoolExecutor(max_workers=2) as pool:
         results = [f.result(timeout=30) for f in [pool.submit(run), pool.submit(run)]]
 
-    assert sorted(len(r) for r in results) == [0, 5]
+    assert sorted(len(r) for r in results) == [0, 6]
     conn = connect()
-    assert conn.execute("SELECT count(*) FROM schema_migrations").fetchone()[0] == 5
-    assert _business_table_count(conn, test_schema) == 37
+    assert conn.execute("SELECT count(*) FROM schema_migrations").fetchone()[0] == 6
+    assert _business_table_count(conn, test_schema) == 38
     conn.commit()
 
 

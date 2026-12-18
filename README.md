@@ -99,6 +99,7 @@ flowchart LR
 - **분석**: 일별 지표 → 개인별 기준선(중앙값/MAD) → MAD 급락·CUSUM 점진 하락 → 돌봄 필요도(활동 40 + 안정성 20 + 복지 공백 30 + 환경 10) → 케이스 생성.
 - **추천**: 공공데이터 원문을 BM25로 검색해 후보·근거를 만들고, LLM 키가 있으면 설명을 보강합니다. 키가 없어도 규칙 기반 후보·인용으로 동작합니다.
 - **승인·신청**: 복지사가 서비스별로 승인/보류/반려하면 승인된 항목만 보호자 `/me/recommendations`에 노출됩니다. 보호자는 공식 신청 링크로 이동하거나 신청 도움을 요청하고, 복지사가 진행 상태를 갱신합니다.
+- **낙상 의심 감지**: 양발 최근 원시 데이터에서 급격한 자이로 변화, 양발 압력 하락, 이후 저활동 순서를 규칙으로 확인해 `fall_events`를 만들고 본인→보호자→복지사 확인 상태 전이와 인앱 알림을 기록합니다. 낙상 확정·의료 진단이 아니며 실제 슬리퍼·사람 데이터 검증 전까지 합성 신호 검증 결과만 사용합니다. GPS는 유효 동의 위치만 연결하고 RAG 후보 요청 실패는 알림·상태를 되돌리지 않습니다.
 
 ## 6. 사용 기술 스택
 
@@ -107,7 +108,7 @@ flowchart LR
 | 프론트엔드 | Vanilla HTML/CSS/JavaScript (외부 CDN·빌드 도구 없음), SVG 차트·발 압력 도식, 해시 라우팅 |
 | 신규 백엔드 | Python 3.11+ (로컬 3.14 검증), FastAPI 0.168.3, Uvicorn 0.35.0, psycopg 3.2.12, Pydantic |
 | 기존 시연 백엔드 | Python stdlib `http.server`, SQLite, NumPy/ONNX Runtime/XGBoost(선택) |
-| DB | PostgreSQL 17 (로컬), Supabase PostgreSQL(배포 설계), 스키마 `care_app`, 마이그레이션 001~005 |
+| DB | PostgreSQL 17 (로컬), Supabase PostgreSQL(배포 설계), 스키마 `care_app`, 마이그레이션 001~006 |
 | AI/ML | scikit-learn, XGBoost, LightGBM, PyTorch, ONNX, ONNX Runtime(CPU), NumPy, pandas, SciPy |
 | RAG | 공공데이터 원문 청크, BM25 검색, 규칙 기반 후보 + 선택적 LLM(OpenRouter) |
 | 하드웨어 | ESP32-C3 Super Mini, MPU-6050, FSR402 ×2, Arduino C++ |
@@ -314,7 +315,7 @@ telescopefish-backend-v3/server/.venv/bin/python deploy/seed_render.py
 # 접속: http://127.0.0.1:8100/
 ```
 
-- **로컬 시연 전용 통합 로그인**: 역할(어르신/보호자/담당 복지사/시연 관리자)을 선택하고 아이디 `admin` · 비밀번호 `admin`을 입력하면 선택한 역할의 대표 시연 계정으로 로그인됩니다(어르신→`elder2`, 보호자→`guardian1`, 담당 복지사→`worker1`, 시연 관리자→`admin1`). 기존 빠른 로그인 버튼도 로컬에서 동작합니다. 이 기능은 `LOCAL_UNIFIED_LOGIN=1` + localhost 요청에서만 동작하며 **공개 배포에서는 비활성화**됩니다.
+- **시연 통합 로그인**: 역할(어르신/보호자/담당 복지사/시연 관리자)을 선택하고 아이디 `admin` + 시연 비밀번호를 입력하면 선택한 역할의 대표 시연 계정으로 로그인됩니다(어르신→`elder2`, 보호자→`guardian1`, 담당 복지사→`worker1`, 시연 관리자→`admin1`). 로컬에서는 `LOCAL_UNIFIED_LOGIN=1` + localhost 요청일 때 비밀번호 `admin`을 사용하고, 공개 Render에서는 `UNIFIED_DEMO_LOGIN=1` + `UNIFIED_DEMO_PASSWORD`(미설정 시 `DEMO_PASSWORD`)로 동작합니다. 공개 환경에서 `admin`/`admin`은 거부됩니다. 기존 빠른 로그인 버튼은 로컬에서만 동작합니다.
 - **검증용 사본 환경**: `./v3_runtime/start_verify_env.sh` → `http://127.0.0.1:8110/` (발표용 DB는 읽기만 하고 `hyojasin_v3_verify` 사본에서 승인·신청 검증). 종료 `./v3_runtime/stop_verify_env.sh`.
 - **발표 전 초기화**: `./v3_runtime/reset_demo_state.sh` (케이스 6의 검토 이력·요청만 삭제, 추천 pending).
 
@@ -322,7 +323,7 @@ telescopefish-backend-v3/server/.venv/bin/python deploy/seed_render.py
 
 - `render.yaml` + `deploy/start_render.sh` + `deploy/seed_render.py` + `deploy/requirements-render.txt`가 준비되어 있습니다.
 - 절차·환경변수·아두이노 수신 주소·주의사항은 [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md)를 참고하세요.
-- **현재 상태**: Render API 키/CLI 로그인과 Supabase 연결 문자열이 없어 실제 Render 배포는 실행하지 못했습니다. 저장소의 배포 설정과 로컬 깨끗한 DB에서의 시작·시드·API·브라우저 검증은 완료했습니다.
+- **현재 상태**: Render 서비스 `https://hyojasin.onrender.com`이 배포되어 `/api/v1/health`가 정상 응답합니다. 시연 통합 로그인은 Render 환경변수 `UNIFIED_DEMO_LOGIN=1`과 강한 공통 비밀번호(`UNIFIED_DEMO_PASSWORD`, 미설정 시 `DEMO_PASSWORD`)로 동작하며, 공개 환경에서 `admin`/`admin`은 거부됩니다. 실제 환경변수 값은 저장소·문서에 기록하지 않습니다.
 
 ## 20. 실제 시연 시나리오
 
@@ -343,7 +344,8 @@ telescopefish-backend-v3/server/.venv/bin/python deploy/seed_render.py
 | 구분 | 결과 | 비고 |
 |---|---|---|
 | 기존 시연 백엔드 회귀 테스트 | **142 passed** | `pytest tests -q` (개발 중 검증) |
-| v3 서버 테스트 | **113 passed** | 격리 PostgreSQL, `docs/FINAL_VERIFICATION_HANDOFF.md` 기록 |
+| v3 서버 테스트 | **120 passed** | 격리 PostgreSQL, 낙상·알림 API 및 006 마이그레이션 포함(2026-12-19 재검증), `docs/FINAL_VERIFICATION_HANDOFF.md` 참고 |
+| 배포 스크립트·시연 로그인 회귀 | **31 passed** | 가짜 값·모의 업스트림, `deploy/test_unified_login.py`·`deploy/test_db_env_safety.py` |
 | v3 웹 검증(검증 사본 8110/8111) | **202/202 통과, 실패 0** | 실서버 흐름 51, 반응형 114, 추가 화면 28, 어르신 상태·SOS 9. JS 오류 0(예상 403 제외) |
 | 제출용 깨끗한 DB 검증 | 통과 | `hyojasin_render_test`에서 `migrate` → `deploy/seed_render.py` → `deploy/start_render.sh` → API·브라우저 확인 |
 | 모델 CPU 추론 | 통과 | `cnn_lstm.onnx`, `right_cnn_lstm.onnx` 합성 0 입력으로 ONNX Runtime 추론 |
@@ -355,7 +357,7 @@ telescopefish-backend-v3/server/.venv/bin/python deploy/seed_render.py
 
 ## 22. 구현 한계와 향후 개선 방향
 
-- **미제공 API**: 안부 확인 응답(`/checkins`), 상담 저장·조회, 서버 알림/읽음/푸시, 기기 관리·시연 초기화 API는 아직 없어 화면에 “준비 중”으로 표시합니다.
+- **미제공 API**: 안부 확인 응답(`/checkins`), 상담 저장·조회, 외부 Push 발송, 기기 관리·시연 초기화 API는 아직 없어 화면에 “준비 중”으로 표시합니다. 인앱 알림 조회·읽음(`/notifications`, `/notifications/read`)과 낙상 의심 API는 구현되어 있습니다.
 - **`/me/recommendations`**: 응답에 `elder_id`/`elder_alias`가 없어 다수 어르신과 연결된 보호자의 서비스 카드에서 대상자 구분 표시가 제한됩니다.
 - **`/live`**: 자이로 시계열이 포함되지 않아 자이로 변화 그래프는 “미제공”으로 표시합니다.
 - **추천 검토**: 서버 일괄 승인·낙관적 잠금(`version`/`If-Match`)·전체 검토 이력 조회 API가 없어 프론트가 서비스별 순차 호출·최신 상태 재확인으로 보완합니다.

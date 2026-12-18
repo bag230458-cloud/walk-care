@@ -447,18 +447,12 @@ def test_job_scheduler_isolates_errors_and_prevents_overlap():
     assert max_active == 1
 
 
-def test_stub_services_raise_not_implemented():
-    from app.analysis import service as analysis_service
-    from app.cases import service as cases_service
-    from app.ingest import service as ingest_service
+def test_notifications_service_is_implemented_and_validates_kind():
     from app.notifications import service as notifications_service
 
-    calls = [
-        lambda: notifications_service.notify(None, 1, "case_escalated", "t", "b"),
-    ]
-    for call in calls:
-        with pytest.raises(NotImplementedError):
-            call()
+    with pytest.raises(ApiError) as exc:
+        notifications_service.notify(None, 1, "unknown_kind", "t", "b")
+    assert exc.value.code == "VALIDATION"
 
 
 def date_min():

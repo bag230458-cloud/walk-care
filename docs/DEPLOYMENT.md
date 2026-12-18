@@ -14,7 +14,7 @@
 | 센서 수신 | `POST /api/v1/ingest/batch` | `X-Device-Key` 헤더, Render 서비스 주소의 `/api/v1/ingest/batch` |
 
 - `render.yaml`(Blueprint)과 `deploy/start_render.sh`가 배포 설정입니다.
-- `start_render.sh`는 시작 시 ① 마이그레이션 ② 멱등 초기 데이터 준비(`deploy/seed_render.py`) ③ FastAPI ④ 공개 프록시 순으로 실행합니다.
+- `start_render.sh`는 시작 시 ① 마이그레이션 ② 멱등 초기 데이터 준비(`deploy/seed_render.py`) ③ FastAPI ④ 공개 프록시 순으로 실행합니다. 마이그레이션은 `001`~`006` 순서이며 006은 `fall_events` 테이블을 추가하고 이미 적용된 버전은 건너뜁니다.
 - `deploy/seed_render.py`는 계정·대상자·보호자·동의·기기 시드, 공공데이터 샘플+RAG 로드, 어르신 B 가상 활동·케이스·추천(검토 대기)을 준비합니다. 이미 검토·신청 기록이 있으면 데모 데이터를 덮어쓰지 않습니다.
 
 ## 2. 필요한 계정·승인 (사람이 직접 해야 하는 단계)
@@ -33,6 +33,8 @@
    - `DATABASE_URL`, `MIGRATION_DATABASE_URL`: Supabase PostgreSQL 연결 문자열(예: `...pooler.supabase.com:6543/postgres?sslmode=require`). Supabase가 IPv6 전용이면 Session/Transaction pooler 주소를 사용합니다.
    - `SECRET_KEY`: 새로 만든 긴 무작위 문자열(로컬 값 재사용 금지).
    - `DEMO_PASSWORD`: 새로 만든 시연 계정 비밀번호(로컬 시연 비밀번호 재사용 금지).
+   - `UNIFIED_DEMO_LOGIN`: 시연 통합 로그인 활성화 여부. `1`이면 활성화, `0` 또는 미설정이면 비활성화. `render.yaml` 기본값은 `1`.
+   - `UNIFIED_DEMO_PASSWORD`: 공개 배포용 강한 시연 공통 비밀번호(12자 이상, `admin` 금지). 미설정 시 `DEMO_PASSWORD`를 공통 비밀번호로 사용합니다. 계정 비밀번호와 분리하려면 별도 값으로 설정합니다.
    - `DEVICE_KEYS`: 새로 만든 좌우 기기 키 `SL01-L:<new-left-key>,SL01-R:<new-right-key>`.
    - `DATA_GO_KR_KEY`(선택): 공공데이터포털 인증키. 없으면 포함된 샘플 데이터로 RAG가 동작합니다.
    - `OPENROUTER_API_KEY`, `AGENT_MODEL`(선택): 없으면 규칙 기반 추천으로 동작합니다.
@@ -56,9 +58,12 @@
 
 ## 4. 배포 환경에서의 로그인
 
-- **로컬 시연 전용 통합 로그인(`admin`/`admin` + 역할 선택)과 빠른 로그인 버튼은 공개 배포에서 비활성화됩니다.** `v3_web_server.py`는 `LOCAL_UNIFIED_LOGIN=1`이고 Host가 localhost/127.0.0.1일 때만 통합/빠른 로그인을 처리합니다. `render.yaml`/`start_render.sh`는 이 값을 설정하지 않습니다.
-- 배포 환경에서는 기존 시연 계정 아이디(`worker1`, `guardian1~3`, `elder1~2`, `admin1`)와 Render 환경변수 `DEMO_PASSWORD`로 설정한 새 비밀번호를 직접 입력합니다.
-- 로컬 시연에서 통합 로그인을 사용하려면 `v3_runtime/env.sh`를 만들고 `./v3_runtime/start_v3_env.sh`로 실행합니다. 역할별 매핑: 어르신→`elder2`, 보호자→`guardian1`, 담당 복지사→`worker1`, 시연 관리자→`admin1`.
+- **로컬 시연 통합 로그인**: `LOCAL_UNIFIED_LOGIN=1`이고 요청 Host가 localhost/127.0.0.1/::1일 때만 아이디 `admin` · 비밀번호 `admin` + 선택한 역할을 해당 대표 계정으로 매핑합니다. 로컬 빠른 로그인 버튼도 이 조건에서만 동작합니다.
+- **공개 Render 시연 통합 로그인**: `UNIFIED_DEMO_LOGIN=1`이면 요청 Host와 무관하게 아이디 `admin` + 시연용 공통 비밀번호 + 선택한 역할을 해당 대표 계정으로 매핑합니다. 공통 비밀번호는 `UNIFIED_DEMO_PASSWORD`(12자 이상, `admin` 금지)이며, 미설정 시 `DEMO_PASSWORD`를 사용합니다. `UNIFIED_DEMO_LOGIN=0` 또는 미설정이면 공개 통합 로그인은 비활성화됩니다.
+- **공개 환경에서 `admin`/`admin`은 항상 거부됩니다.** 로컬 통합 로그인은 localhost Host에서만 동작하고, 공개 통합 로그인은 `admin` 비밀번호와 약한 공통 비밀번호를 거부합니다. `v3_web_server.py`는 비밀번호를 프론트엔드에 넣지 않으며, 잘못된 비밀번호는 백엔드의 일반 401 응답으로 처리합니다.
+- 역할별 매핑: 어르신→`elder2`, 보호자→`guardian1`, 담당 복지사→`worker1`, 시연 관리자→`admin1`. 실제 계정과 역할별 API 권한은 그대로 유지됩니다.
+- 기존 시연 계정 아이디(`worker1`, `guardian1~3`, `elder1~2`, `admin1`)와 `DEMO_PASSWORD`를 이용한 직접 로그인도 계속 동작합니다.
+- 로컬 시연에서 통합 로그인을 사용하려면 `v3_runtime/env.sh`를 만들고 `./v3_runtime/start_v3_env.sh`로 실행합니다.
 
 ## 5. 스마트폰 GPS·아두이노 센서 수신
 

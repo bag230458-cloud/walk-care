@@ -431,6 +431,8 @@ def agent_ask(
     user: dict[str, Any],
     case_id: int,
     question: str | None = None,
+    *,
+    allow_llm: bool = True,
 ) -> dict[str, Any]:
     if question is not None:
         question = question.strip() or None
@@ -504,7 +506,7 @@ def agent_ask(
     candidate_ids = {item["id"] for item in candidates_for_llm}
     llm_status = "skipped"
     llm_data: dict[str, Any] | None = None
-    if hits and candidates_for_llm and not classification.get("blocked") and classification.get("type"):
+    if allow_llm and hits and candidates_for_llm and not classification.get("blocked") and classification.get("type"):
         context = {
             "alias": case.get("alias"),
             "age_band": agent_config.age_band(case.get("birth_year")),

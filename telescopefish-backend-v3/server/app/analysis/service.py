@@ -227,11 +227,15 @@ def train_profile(
 
 
 def check_posture(conn: Any, elder_id: int, source: str) -> dict[str, Any] | None:
-    """Standing-attitude profile and field-validated thresholds are not available yet.
+    """Run the unvalidated fall-suspicion sequence and record alerts/state.
 
-    Returning None avoids emitting an unverified posture alert from raw pressure/IMU data.
+    Kept under the legacy name for the ingest signal pipeline. Returns an event
+    descriptor only when a new fall-suspicion event is created; otherwise None.
+    This is a screening rule, not a fall or medical diagnosis.
     """
-    return None
+    from app.falls import service as falls_service
+
+    return falls_service.posture_signal(conn, elder_id, source)
 
 
 def main_source(conn: Any, elder_id: int) -> str | None:

@@ -41,7 +41,7 @@ DEMO_DB_NAME=hyojasin_v3_verify ./v3_runtime/reset_demo_state.sh
 
 ## 2. 계정 정보 (로컬 시연 전용)
 
-**로컬 시연 전용 통합 로그인**: 역할(어르신·보호자·담당 복지사·시연 관리자)을 먼저 선택하고 아이디 `admin` · 비밀번호 `admin`을 입력하면 선택한 역할의 대표 시연 계정으로 로그인됩니다. (어르신→`elder2`, 보호자→`guardian1`, 담당 복지사→`worker1`, 시연 관리자→`admin1`). 기존 시연 계정 빠른 로그인 버튼도 로컬에서 그대로 동작합니다. 실제 계정 비밀번호는 `v3_runtime/env.sh`의 `DEMO_PASSWORD`로만 관리하며 소스·프론트엔드에 기록하지 않습니다. **공개 배포(Render)에서는 통합 로그인과 빠른 로그인이 비활성화**되며, 운영 환경에서 설정한 계정 비밀번호를 직접 입력해야 합니다.
+**시연 통합 로그인**: 역할(어르신·보호자·담당 복지사·시연 관리자)을 먼저 선택하고 아이디 `admin` + 시연 비밀번호를 입력하면 선택한 역할의 대표 시연 계정으로 로그인됩니다. (어르신→`elder2`, 보호자→`guardian1`, 담당 복지사→`worker1`, 시연 관리자→`admin1`). 로컬에서는 `LOCAL_UNIFIED_LOGIN=1` + localhost 요청일 때 비밀번호 `admin`을 사용하며, 기존 시연 계정 빠른 로그인 버튼도 로컬에서 그대로 동작합니다. 공개 Render에서는 `UNIFIED_DEMO_LOGIN=1` + 강한 공통 비밀번호(`UNIFIED_DEMO_PASSWORD`, 미설정 시 `DEMO_PASSWORD`)로 동작하고, 공개 환경에서 `admin`/`admin`은 거부됩니다. 실제 계정 비밀번호는 `DEMO_PASSWORD` 환경변수로만 관리하며 소스·프론트엔드에 기록하지 않습니다. 기존 시연 계정 아이디로 직접 로그인하는 방식도 유지됩니다.
 
 | 아이디 | 역할 | 연결/담당 | 화면에서 확인할 내용 |
 |---|---|---|---|
@@ -61,7 +61,7 @@ DEMO_DB_NAME=hyojasin_v3_verify ./v3_runtime/reset_demo_state.sh
 ### 3-1. 로그인 (`#/login`)
 
 - **실서버**: `POST /auth/login {username, password}` → Bearer 토큰, `GET /me`.
-- 역할 탭(어르신·보호자·담당 복지사·시연 관리자) + 로컬 시연 전용 통합 로그인(`admin`/`admin`, 선택한 역할의 대표 계정으로 매핑) + 시연 계정 빠른 로그인(로컬 전용) + 아이디·비밀번호 직접 로그인. 통합/빠른 로그인은 `v3_web_server.py`가 `LOCAL_UNIFIED_LOGIN=1`이고 요청 Host가 localhost/127.0.0.1일 때만 처리하며, Render 배포에서는 비활성화됩니다.
+- 역할 탭(어르신·보호자·담당 복지사·시연 관리자) + 시연 통합 로그인(아이디 `admin` + 선택한 역할의 대표 계정으로 매핑) + 시연 계정 빠른 로그인(로컬 전용) + 아이디·비밀번호 직접 로그인. `v3_web_server.py`가 로컬에서는 `LOCAL_UNIFIED_LOGIN=1` + localhost Host일 때 `admin`/`admin`을 처리하고, 공개 배포에서는 `UNIFIED_DEMO_LOGIN=1` + 강한 공통 비밀번호(`UNIFIED_DEMO_PASSWORD`, 미설정 시 `DEMO_PASSWORD`)를 검증합니다. 공개 환경에서 `admin`/`admin`은 거부됩니다.
 
 ### 3-2. 어르신 (`#/elder`)
 

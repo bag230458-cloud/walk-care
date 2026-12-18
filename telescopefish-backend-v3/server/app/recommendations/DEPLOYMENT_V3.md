@@ -22,7 +22,8 @@
 
 ### 웹
 - `V3_WEB_HOST`, `V3_WEB_PORT`, `V3_BACKEND_URL`, `apiBase`
-- **주의**: 현재 `web_v3/js/config.js`에 로컬 시연용 `demoPassword`와 계정 목록이 들어 있다. 공개 배포에서는 시연용 기본 비밀번호·예시 모드·관리자 초기화 기능을 제거하거나 접근 통제된 비공개 시연으로만 제공한다.
+- 시연 통합 로그인: 로컬은 `LOCAL_UNIFIED_LOGIN=1`(localhost Host에서만 `admin`/`admin` 허용), 공개 배포는 `UNIFIED_DEMO_LOGIN=1` + 강한 `UNIFIED_DEMO_PASSWORD`(미설정 시 `DEMO_PASSWORD`). `UNIFIED_DEMO_LOGIN=0` 또는 미설정이면 공개 통합 로그인이 비활성화된다.
+- **주의**: `web_v3/js/config.js`에는 비밀번호가 없으며 계정 목록만 있다. 공개 배포에서도 `admin`/`admin`은 거부되고, 시연 통합 로그인은 환경변수로 설정한 강한 공통 비밀번호를 입력한 참여자만 사용할 수 있다.
 
 ## 3. DB 연결·권한
 
@@ -54,6 +55,6 @@
 
 ## 6. 배포·공개 저장소에서 제외할 항목
 
-`v3_runtime/**`(env.sh, pgdata, 로그, pid, backups), `키*.txt`, 실제 `.env*`, `server/.venv/`, `telescopefish-backend-v3/gps/var/**`(SQLite 위치·배치, server.log, server.pid), 원본 센서·GPS 원문 데이터, `AI_RECORDS/**`, `.playwright-mcp/`, `.omo/`, `backup/`, `.git`/임시 dump/스크린샷 검증 산출물, `web_v3/js/config.js`의 시연 비밀번호·계정 기본값(배포용 빌드에서 제거·별도 주입).
+`v3_runtime/**`(env.sh, pgdata, 로그, pid, backups), `키*.txt`, 실제 `.env*`, `server/.venv/`, `telescopefish-backend-v3/gps/var/**`(SQLite 위치·배치, server.log, server.pid), 원본 센서·GPS 원문 데이터, `AI_RECORDS/**`, `.playwright-mcp/`, `.omo/`, `backup/`, `.git`/임시 dump/스크린샷 검증 산출물, 실제 시연 비밀번호·인증키.
 - `8014`는 인증 없는 위치 API가 있으므로 인터넷 공개·터널 금지. 사설 LAN 시험용으로만 둔다.
 - 시연용 로그인 기본값·예시 모드·모의 기능은 비공개 시연 접근 통제 뒤에만 두고 외부에 공개하지 않는다.
