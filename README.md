@@ -2,6 +2,8 @@
 
 > **파밍톤 28조 슬리피 팀** · 스마트 슬리퍼로 어르신의 걸음을 살피고, 활동 변화에서 복지서비스 추천·승인·신청까지 잇는 돌봄 서비스
 
+🔗 **배포 링크**: [https://hyojasin.onrender.com](https://hyojasin.onrender.com) (Render 무료 서버라 첫 접속 시 깨어나는 데 1분 정도 걸릴 수 있습니다)
+
 ![효자신 복지사 AI 추천 검토 화면](v3_runtime/screenshots/final_04_worker_review_ready.png)
 
 ## 1. 프로젝트 소개 및 서비스 개요
